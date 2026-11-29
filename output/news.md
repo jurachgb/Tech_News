@@ -1,124 +1,136 @@
 ﻿# Tech News Report
 
-> Gerado em: 28/11/2026 17:17 UTC | Total: 57 artigos
+> Gerado em: 29/11/2026 17:22 UTC | Total: 63 artigos
 
 ## Hacker News
 
-- **[Farewell](https://github.com/p-e-w/heretic/issues/601)** — Score: 780
+- **[Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)** — Score: 1443
   `Another`
-- **[Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)** — Score: 583
-  `security` `webdev`
-- **[Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)** — Score: 529
+- **[Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)** — Score: 974
+  `ai`
+- **[Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)** — Score: 541
+  `cloud` `webdev`
+- **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)** — Score: 536
+  `games` `webdev`
+- **[Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)** — Score: 457
+  `ai`
+- **[Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)** — Score: 439
+  `ai` `cloud`
+- **[Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)** — Score: 431
+  `Another`
+- **[PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)** — Score: 381
+  `opensource` `backend`
+- **[Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)** — Score: 214
+  `php` `webdev` `backend`
+- **[Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)** — Score: 193
+  `rust` `performance`
+- **[FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)** — Score: 180
   `ai` `performance`
-- **[The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)** — Score: 502
-  `games` `opensource`
-- **[GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)** — Score: 501
-  `ai`
-- **[Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)** — Score: 496
-  `webdev` `linux` `opensource`
-- **[Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)** — Score: 481
-  `ai` `security` `debugging`
-- **[Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)** — Score: 440
+- **[Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)** — Score: 158
+  `security`
+- **[Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)** — Score: 135
+  `hardware` `security`
+- **[The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)** — Score: 131
+  `hardware` `opensource`
+- **[Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)** — Score: 113
+  `opensource` `csharp` `dotnet` `microsoft`
+- **[Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)** — Score: 113
   `Another`
-- **[Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)** — Score: 353
-  `security` `webdev` `ai`
-- **[Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)** — Score: 342
-  `debugging` `career`
-- **[Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)** — Score: 237
+- **[Hacker Laws](https://github.com/dwmkerr/hacker-laws)** — Score: 102
+  `architecture` `security`
+- **[Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)** — Score: 91
   `Another`
-- **[Citroën Hydraulic System](https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html)** — Score: 234
-  `hardware`
-- **[Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)** — Score: 198
-  `cloud` `webdev` `architecture`
-- **[Paolo Soleri built a utopian eco-city in the Arizona desert](https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona)** — Score: 144
-  `architecture` `science`
-- **[GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)** — Score: 136
-  `security` `ai`
-- **[Diablo II](https://www.filfre.net/2026/11/diablo-ii/)** — Score: 136
-  `games`
-- **[Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)** — Score: 98
-  `frontend` `opensource`
-- **[Sydney Fire Ant Infestation](https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812)** — Score: 95
+- **[The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)** — Score: 88
+  `games` `science`
+- **[Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)** — Score: 80
+  `science` `performance`
+- **[An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)** — Score: 74
+  `webdev` `frontend`
+- **[Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)** — Score: 54
+  `ai` `cloud`
+- **[So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)** — Score: 52
+  `architecture` `ai`
+- **[Domes](https://www.shelterpub.com/domes)** — Score: 32
   `Another`
-- **[Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)** — Score: 77
-  `science` `ai`
-- **[Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)** — Score: 76
-  `ai` `architecture`
-- **[What Is the Metabolism-First Theory for the Origin of Life?](https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/)** — Score: 59
+- **[Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)** — Score: 29
+  `ai` `opensource`
+- **[Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)** — Score: 27
+  `cpp` `opensource` `games`
+- **[Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)** — Score: 11
+  `hardware` `opensource`
+- **[A portable SCTP userland stack](https://github.com/sctplab/usrsctp)** — Score: 10
+  `cpp` `opensource`
+- **[Study explains why radiation-triggered failures occur in electronics](https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/)** — Score: 9
+  `hardware` `science`
+- **[Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)** — Score: 4
   `science`
-- **[Signals](https://www.quarter--mile.com/Signals)** — Score: 51
-  `Another`
-- **[Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)** — Score: 48
-  `mobile`
-- **[Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)** — Score: 42
-  `ai` `architecture` `opensource`
-- **[IBM MVS 3.8j Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)** — Score: 25
-  `opensource` `architecture`
-- **[Skala by Bjango](https://bjango.com/mac/skala/)** — Score: 24
-  `mobile`
-- **[Swapping Jolt's sorted collections to a B+tree](https://yogthos.net/posts/2026-11-23-b+trees.html)** — Score: 23
-  `cpp` `performance` `architecture`
-- **[The Comprehensive Guide to Encrypted Inference with Tees](https://trynito.ai/blog/encrypted-inference-tees)** — Score: 16
-  `security` `ai`
-- **[Essential Reading in the Age of Math 2.0](https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/)** — Score: 11
-  `ai`
-- **[10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)** — Score: 7
-  `performance` `backend` `database`
 
 ## Dev.to
 
-- **[C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes](https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc)** — Score: 18
+- **[AI product video for e-commerce: what a 10-second clip really costs](https://dev.to/chet103cc/ai-product-video-for-e-commerce-what-a-10-second-clip-really-costs-4kgn)** — Score: 66
+  `seedance` `ai` `api` `productivity`
+- **[How to brief an AI video model: the six lines that decide the render](https://dev.to/chet103cc/how-to-brief-an-ai-video-model-the-six-lines-that-decide-the-render-2hlj)** — Score: 61
+  `video` `ai` `seedance` `tutorial`
+- **[Seedance 2.5 accepts a 30,000-character prompt. What that actually buys](https://dev.to/chet103cc/seedance-25-accepts-a-30000-character-prompt-what-that-actually-buys-3obc)** — Score: 45
+  `ai` `seedance` `video` `api`
+- **[Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.](https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5)** — Score: 40
+  `ai` `discuss` `programming` `beginners`
+- **[Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)](https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7)** — Score: 22
+  `discuss` `ai` `agents` `productivity`
+- **[C# 15 Unpacked: Collection Expressions Finally Take Arguments](https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm)** — Score: 16
   `microsoft` `dotnet` `csharp` `programming`
-- **[Stop Eating Your AI Coding Bill: Parsing Claude Code, Codex & Gemini Logs into Client Invoices (Zero-Dep TypeScript)](https://dev.to/danielneuron/stop-eating-your-ai-coding-bill-parsing-claude-code-codex-gemini-logs-into-client-invoices-551g)** — Score: 5
-  `opensource` `typescript` `cli` `ai`
-- **[Building The Wisp Family: Local Sub-30ms Code-Autocomplete Models Trained on One Mac](https://dev.to/philipjohnbasile/building-the-wisp-family-local-sub-30ms-code-autocomplete-models-trained-on-one-mac-4718)** — Score: 4
-  `ai` `machinelearning` `opensource` `programming`
-- **[I Ran a 500M-Parameter LLM on an ESP32-C3 Microcontroller](https://dev.to/borjanladinski/i-ran-a-500m-parameter-llm-on-an-esp32-c3-microcontroller-3gfh)** — Score: 2
-  `ai` `machinelearning` `python` `opensource`
-- **[How to tell if your agents need a message board](https://dev.to/reachjalil/how-to-tell-if-your-agents-need-a-message-board-177g)** — Score: 2
-  `ai` `agents` `mcp` `opensource`
-- **[6 Agent Failure Modes We Keep Hitting in Production (and How We Handle Them)](https://dev.to/jk576/6-agent-failure-modes-we-keep-hitting-in-production-and-how-we-handle-them-2a27)** — Score: 2
-  `ai` `opensource` `agents` `softwareengineering`
-- **[Reviewing AI‑generated C# before it hits production](https://dev.to/thedevankit/reviewing-ai-generated-cbefore-it-hits-production-3a06)** — Score: 1
-  `ai` `webdev` `dotnet` `javascript`
-- **[Stop Cursor Forgetting Your Database Schema (EF Core Guide)](https://dev.to/agentic_architect/stop-cursor-forgetting-your-database-schema-ef-core-guide-45io)** — Score: 1
-  `csharp` `dotnet` `cursor` `database`
-- **[How I built Casthop, an open-source live studio in the browser](https://dev.to/appverix/how-i-built-casthop-an-open-source-live-studio-in-the-browser-210h)** — Score: 1
-  `opensource` `webdev` `rust` `showdev`
-- **[I built a webhook inspector with replay and mocks, and almost shipped three security bugs](https://dev.to/ali_cf6b5e18547f5a5fbd326/i-built-a-webhook-inspector-with-replay-and-mocks-and-almost-shipped-three-security-bugs-29ll)** — Score: 1
-  `opensource` `security` `tools` `webdev`
-- **[My AI Agent Kept Pushing Broken Releases Without Asking—So I Built a Hardware Lock to Stop It (git-oops v1.2.1)](https://dev.to/hao610/my-ai-agent-kept-pushing-broken-releases-without-asking-so-i-built-a-hardware-lock-to-stop-it-2k85)** — Score: 1
-  `ai` `devops` `python` `opensource`
-- **[Vibelens: 2.8 MB Rust CLI that maps git diffs to a 3-hop blast-radius graph](https://dev.to/an1zy/vibelens-28-mb-rust-cli-that-maps-git-diffs-to-a-3-hop-blast-radius-graph-1h61)** — Score: 1
-  `ai` `git` `opensource` `rust`
-- **[Is Schema Comparison a Bottleneck When Upgrading a Multi-Tenant SaaS?](https://dev.to/jeff377/is-schema-comparison-a-bottleneck-when-upgrading-a-multi-tenant-saas-63j)** — Score: 0
-  `dotnet` `database` `saas` `architecture`
-- **[Rolling deploys without dropping live calls, running a Twilio Media Streams service on AKS](https://dev.to/tayyab_hafiz_dev_0/rolling-deploys-without-dropping-live-calls-running-a-twilio-media-streams-service-on-aks-583j)** — Score: 0
-  `cloud` `devops` `dotnet` `kubernetes`
-- **[Why your .NET AI request is slow: a segment-by-segment teardown](https://dev.to/karlmoriaty/why-your-net-ai-request-is-slow-a-segment-by-segment-teardown-5f4o)** — Score: 0
-  `dotnet` `ai` `observability` `performance`
-- **[Singleton, LINQ, and the bugs I found later in my C# library system](https://dev.to/ahmedgamaldev/singleton-linq-and-the-bugs-i-found-later-in-my-c-library-system-3db7)** — Score: 0
-  `architecture` `csharp` `dotnet` `oop`
-- **[Building an Interactive .slnx Dependency Graph Visualizer with Avalonia 12 and MSAGL](https://dev.to/__f5cd865bec2/building-an-interactive-slnx-dependency-graph-visualizer-with-avalonia-12-and-msagl-54me)** — Score: 0
-  `dotnet` `csharp` `avalonia` `opensource`
-- **[A parking system in C#: singleton, generics, and the ID rollback problem](https://dev.to/ahmedgamaldev/a-parking-system-in-c-singleton-generics-and-the-id-rollback-problem-3ce4)** — Score: 0
-  `architecture` `csharp` `dotnet` `softwaredevelopment`
-- **[From appsettings.json to a Visual YARP Control Plane with YARPad](https://dev.to/ante_maric_71495de0884566/from-appsettingsjson-to-a-visual-yarp-control-plane-with-yarpad-153m)** — Score: 0
-  `architecture` `backend` `csharp` `dotnet`
-- **[From Idea to Real Product, Leveraging MCP to Prepare Your Specification with IBM Bob](https://dev.to/berviantoleo/from-idea-to-real-product-leveraging-mcp-to-prepare-your-specification-with-ibm-bob-381n)** — Score: 0
-  `ai` `ibmbob` `mcp` `csharp`
-- **[Cursor for C# and .NET in 2026: Extensions, Debugging, Unity](https://dev.to/agentic_architect/cursor-for-c-and-net-in-2026-extensions-debugging-unity-1c9j)** — Score: 0
-  `csharp` `dotnet` `cursor` `unity3d`
-- **[.NET Framework 4.8 End of Life? Support Status and Migration to .NET 10](https://dev.to/netdevelopersindia/net-framework-48-end-of-life-support-status-and-migration-to-net-10-1a5l)** — Score: 0
-  `dotnet` `csharp` `dotnetframework` `migration`
-- **[ASP.NET Web Forms in 2026: Support Status and Migration to .NET 10](https://dev.to/netdevelopersindia/aspnet-web-forms-in-2026-support-status-and-migration-to-net-10-5af2)** — Score: 0
-  `dotnet` `csharp` `aspnet` `blazor`
-- **[CoreWCF: Move WCF Services to .NET 10, gRPC or Web API](https://dev.to/netdevelopersindia/corewcf-move-wcf-services-to-net-10-grpc-or-web-api-50ch)** — Score: 0
-  `dotnet` `csharp` `wcf` `grpc`
-- **[OAuth2 + OIDC Sign-In Across Platforms: One .NET Library for Every Provider](https://dev.to/jeff377/oauth2-oidc-sign-in-across-platforms-one-net-library-for-every-provider-5e7j)** — Score: 0
-  `dotnet` `oauth` `csharp` `security`
-- **[Hiding a Window from Screen Capture on Windows with SetWindowDisplayAffinity](https://dev.to/thecloudarchitect/hiding-a-window-from-screen-capture-on-windows-with-setwindowdisplayaffinity-34b4)** — Score: 0
-  `windows` `csharp` `cpp` `programming`
-- **[Bonooru Devlog #4: A window, three lights and a gamepad](https://dev.to/basteez/bonooru-devlog-4-a-window-three-lights-and-a-gamepad-2boh)** — Score: 0
-  `rust` `showdev` `embedded` `opensource`
+- **[Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.](https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e)** — Score: 16
+  `ai` `agents` `testing` `architecture`
+- **[Can AI agents maintain our software architecture documentation?](https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli)** — Score: 9
+  `ai` `tooling` `architecture` `productivity`
+- **[Beyond LLM-Generated Code: Hard Rule Checking with Quint and Lean](https://dev.to/nishikantaray/beyond-llm-generated-code-hard-rule-checking-with-quint-and-lean-40hi)** — Score: 8
+  `ai` `llm` `softwaredevelopment` `softwareengineering`
+- **[Node can finally mask WebSocket frames without a native addon](https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef)** — Score: 6
+  `node` `javascript` `performance` `webdev`
+- **[LAHORE · A City of Stories: I put a whole city on a tiny planet in the browser"](https://dev.to/abdullah_haroon_092cf10d3/lahore-a-city-of-stories-i-put-a-whole-city-on-a-tiny-planet-in-the-browser-1fe6)** — Score: 6
+  `cloudinary` `webdev` `threejs` `javascript`
+- **[Your screen can show colours brighter than #fff. CSS just can't ask for them](https://dev.to/safdarali25/your-screen-can-show-colours-brighter-than-fff-css-just-cant-ask-for-them-484n)** — Score: 6
+  `ai` `webdev` `javascript` `frontend`
+- **[I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me](https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c)** — Score: 5
+  `webdev` `javascript` `gamedev` `threejs`
+- **[A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome](https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k)** — Score: 3
+  `mcp` `debugging` `playwright` `webdev`
+- **[I'm an AI engineer in Egypt. Here's what I've actually built.](https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf)** — Score: 2
+  `ai` `machinelearning` `showdev` `career`
+- **[How I built an MCP tab that refuses to run what you didn't approve: a pinned command, a 16-char hash, and 0 silent executions](https://dev.to/krish_verma_77e28d3fd63ca/how-i-built-an-mcp-tab-that-refuses-to-run-what-you-didnt-approve-a-pinned-command-a-16-char-2748)** — Score: 1
+  `opensource` `ai` `showdev` `security`
+- **[My directory publishes 4,289 review counts. None of them is a review.](https://dev.to/li_yi_dcec96bf2647dec1b7e/my-directory-publishes-4289-review-counts-none-of-them-is-a-review-45e)** — Score: 1
+  `ai` `webdev` `seo` `datascience`
+- **[I killed my Python worker with kill -9. The job still finished.](https://dev.to/bzucker4/i-killed-my-python-worker-with-kill-9-the-job-still-finished-7no)** — Score: 1
+  `webdev` `python` `productivity` `programming`
+- **[Render vs Railway free tiers: they both sleep, for opposite reasons (measured)](https://dev.to/leksitech/render-vs-railway-free-tiers-they-both-sleep-for-opposite-reasons-measured-5a7d)** — Score: 1
+  `webdev` `devops` `node` `backend`
+- **[We built an A/B testing agent you can text, and taught it not to overclaim](https://dev.to/prxmy/we-built-an-ab-testing-agent-you-can-text-and-taught-it-not-to-overclaim-5fk2)** — Score: 1
+  `ai` `webdev` `hackathon` `featureflags`
+- **[React Meets Broadcast TV: Building Interactive Apps for Smart TVs](https://dev.to/paulinhoprado/react-meets-broadcast-tv-building-interactive-apps-for-smart-tvs-3eg3)** — Score: 1
+  `react` `smarttv` `webdev` `architecture`
+- **[Syntax Highlighting in Blazor with No JavaScript. The Story Behind Prismizor](https://dev.to/j_sakamoto/syntax-highlighting-in-blazor-with-no-javascript-the-story-behind-prismizor-1ohl)** — Score: 0
+  `blazor` `dotnet` `csharp` `opensource`
+- **[I fine-tuned a 270M model to read receipts as well as a 3 GB one (free Colab GPU, fictional data, C# test)](https://dev.to/gabby_gill_23c85a86800564/i-fine-tuned-a-270m-model-to-read-receipts-as-well-as-a-3-gb-one-free-colab-gpu-fictional-data-3f)** — Score: 0
+  `machinelearning` `dotnet` `opensource` `ai`
+- **[The MudBlazor components I kept rewriting for every app — now in one package](https://dev.to/haloffame99/the-mudblazor-components-i-kept-rewriting-for-every-app-now-in-one-package-7np)** — Score: 0
+  `dotnet` `blazor` `csharp` `showdev`
+- **[Audiola — a cross-platform audio studio (arrange, separate, remix, master)](https://dev.to/haloffame99/audiola-a-cross-platform-audio-studio-arrange-separate-remix-master-1ep1)** — Score: 0
+  `showdev` `dotnet` `audio` `music`
+- **[Run any GitHub repo with one command — I built QuickRun](https://dev.to/haloffame99/run-any-github-repo-with-one-command-i-built-quickrun-24lh)** — Score: 0
+  `dotnet` `github` `productivity` `showdev`
+- **[Why I split a simulation engine from its renderer (and what it bought me)](https://dev.to/livexdonovan/why-i-split-a-simulation-engine-from-its-renderer-and-what-it-bought-me-25h0)** — Score: 0
+  `simulation` `architecture` `opensource` `dotnet`
+- **[Squirix speaks a second language](https://dev.to/alexander-efremov/squirix-speaks-a-second-language-5fi2)** — Score: 0
+  `csharp` `database` `dotnet`
+- **[AuralizeBlazor — real-time audio visualizations for Blazor, wrapped from audioMotion-analyzer](https://dev.to/haloffame99/auralizeblazor-real-time-audio-visualizations-for-blazor-wrapped-from-audiomotion-analyzer-2812)** — Score: 0
+  `dotnet` `blazor` `csharp` `showdev`
+- **[Rename your models, keep the HTTP contract](https://dev.to/zero_heartbeat_06a3625d7a/rename-your-models-keep-the-http-contract-19lp)** — Score: 0
+  `nebula` `obfuscation` `dotnet` `deepdive`
+- **[Accept crypto payments in ASP.NET Core](https://dev.to/moonvex/accept-crypto-payments-in-aspnet-core-a72)** — Score: 0
+  `csharp` `dotnet` `webdev` `tutorial`
+- **[Adapter (Design Patterns)](https://dev.to/divakarupadhyay/adapter-design-patterns-29p3)** — Score: 0
+  `dotnet` `csharp` `tutorial` `interview`
+- **[How a yield return iterator decompiles](https://dev.to/zero_heartbeat_06a3625d7a/how-a-yield-return-iterator-decompiles-2cg0)** — Score: 0
+  `glass` `decompilation` `csharp` `il`
 
