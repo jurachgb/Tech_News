@@ -1,138 +1,98 @@
 ﻿# Tech News Report
 
-> Gerado em: 02/12/2026 06:27 UTC | Total: 64 artigos
+> Gerado em: 03/12/2026 10:54 UTC | Total: 44 artigos
 
 ## Hacker News
 
-- **[Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)** — Score: 1546
-  `Another`
-- **[Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)** — Score: 1275
-  `ai` `opensource`
-- **[Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)** — Score: 560
+- **[NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)** — Score: 2312
   `security` `architecture`
-- **[Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)** — Score: 533
-  `python` `ai` `performance`
-- **[Advent of Code 2026](https://adventofcode.com/)** — Score: 468
-  `Another`
-- **[Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)** — Score: 370
-  `ai` `performance`
-- **[Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)** — Score: 340
-  `science`
-- **[ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)** — Score: 293
-  `webdev` `backend`
-- **[CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)** — Score: 218
-  `ai` `science`
-- **[Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)** — Score: 215
-  `science`
-- **[Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)** — Score: 206
+- **[What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)** — Score: 928
   `security`
-- **[Amazon S3 now supports reading parts of multipart uploads in progress](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/)** — Score: 186
-  `cloud` `backend` `architecture`
-- **[Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)** — Score: 161
-  `ai` `science`
-- **[TCP/IP over the air with LinHT](https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/)** — Score: 145
-  `hardware` `linux`
-- **[Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini)** — Score: 113
-  `ai`
-- **[Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)** — Score: 103
-  `opensource` `games`
-- **[Z2RAM Claims SRAM Memory Speeds at Much Greater Density](https://spectrum.ieee.org/sram-memory-z2ram)** — Score: 103
-  `hardware` `science`
-- **[The cost of a story, and how it’s gone since we removed the paywall](https://www.sltrib.com/annual-report-2026/)** — Score: 102
-  `career`
-- **[Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)** — Score: 97
+- **[Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)** — Score: 824
+  `security` `ai`
+- **[Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)** — Score: 749
   `ai` `opensource`
-- **[OpenMono: The open-source mono font](https://openmono.com/)** — Score: 82
-  `opensource`
-- **[Show HN: Gully Cricket](https://varun.ca/gully-cricket/)** — Score: 67
+- **[The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)** — Score: 520
+  `webdev` `career`
+- **[Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)** — Score: 475
+  `cloud` `hardware` `architecture`
+- **[Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)** — Score: 355
+  `security` `architecture`
+- **[Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)** — Score: 243
+  `rust` `performance`
+- **[Laravel Go](https://github.com/laravel/go)** — Score: 238
+  `php` `webdev`
+- **[Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)** — Score: 234
+  `games`
+- **[The Michigan Left is a clever highway fix for cutting left-turn crashes](https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/)** — Score: 231
   `Another`
-- **[So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)](https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268)** — Score: 66
+- **[After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)** — Score: 225
+  `robotics` `hardware`
+- **[B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)** — Score: 204
   `Another`
-- **[TinyGo 0.45.0 Released](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)** — Score: 64
-  `go` `opensource`
-- **[Finding your ISP router's credentials](https://xetera.dev/article/finding-your-isp-routers-credentials)** — Score: 58
-  `hardware` `security`
-- **[Show HN: Learn Japanese kanji by understanding their parts](https://p.migdal.pl/kanly/)** — Score: 48
+- **[The E-ink Computing Challenge](https://riddle.press/the-e-ink-computing-challenge/)** — Score: 184
+  `hardware` `linux`
+- **[Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)** — Score: 169
+  `security` `linux` `backend`
+- **[AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)** — Score: 167
+  `ai` `architecture` `career`
+- **[Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools)** — Score: 140
+  `opensource` `games`
+- **[Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)** — Score: 133
+  `ai` `security`
+- **[Navigating Stanisław Lem](https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/)** — Score: 87
   `Another`
-- **[Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)** — Score: 36
-  `ai` `architecture`
-- **[Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers](https://www.microcontroland.org/en/projet.html)** — Score: 29
-  `hardware` `robotics`
-- **[Show HN: Open-Source Tour of Python](https://tourofpython.dev)** — Score: 10
-  `python` `opensource`
-- **[Cyclospora Forever?](https://ambrook.com/offrange/crops/cyclospora-forever)** — Score: 10
+- **[Why the NSA Wants You to Hurry](https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/)** — Score: 82
+  `security`
+- **[HTML esoterica – en-GB vs. en_GB](https://www.htmhell.dev/adventcalendar/2026/1/)** — Score: 72
+  `webdev`
+- **[Dfdu: Fast disk usage browser for the terminal and desktop](https://github.com/jordond/dfdu)** — Score: 64
+  `linux` `performance` `opensource`
+- **[Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)** — Score: 40
+  `performance` `opensource`
+- **[Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)** — Score: 36
+  `devops` `backend` `opensource`
+- **[Magical tales have a longer history than previously suspected: research (2016)](https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/)** — Score: 23
   `Another`
-- **[Native regions: a borrow-checked sublanguage inside Clojure](https://yogthos.net/posts/2026-11-28-native-regions.html)** — Score: 5
-  `rust` `architecture` `performance`
+- **[Memory Safety for Skeptics – Queue](https://queue.acm.org/doi/10.1145/3773095)** — Score: 16
+  `rust` `security` `backend`
+- **[Optimizing Decision Models by Asking Side Questions](https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html)** — Score: 8
+  `architecture` `performance`
+- **[Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/)** — Score: 5
+  `database` `opensource`
+- **[Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/)** — Score: 1
+  `career`
 
 ## Dev.to
 
-- **[The Third Cup: Where Do I Go From Here?](https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d)** — Score: 48
-  `career` `discuss` `programming` `webdev`
-- **[One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj)** — Score: 35
-  `ai` `security` `startup` `webdev`
-- **[Advent of DevOps and Advent of Postgres 2026: One Small, Real Problem a Day This December](https://dev.to/devopsdaily/advent-of-devops-and-advent-of-postgres-2026-one-small-real-problem-a-day-this-december-5ce6)** — Score: 11
-  `devops` `postgres` `sql` `learning`
-- **[AI+SQLazy: From SQL Novice to Expert](https://dev.to/esproc_spl/aisqlazy-from-sql-novice-to-expert-4nfc)** — Score: 11
-  `ai` `programming` `sql` `devops`
-- **[How Does a Background Job Know the Database Is Busy?](https://dev.to/mrviduus/how-does-a-background-job-know-the-database-is-busy-1235)** — Score: 7
-  `dotnet` `database` `backend` `performance`
-- **[Turn an Event Poster into a Reviewable Draft with Chrome's Prompt API](https://dev.to/gde/turn-an-event-poster-into-a-reviewable-draft-with-chromes-prompt-api-27kk)** — Score: 7
-  `ai` `typescript` `webdev` `api`
-- **[Pointing two hundred connections at a managed Postgres connection pool](https://dev.to/remdore/pointing-two-hundred-connections-at-a-managed-postgres-connection-pool-1af3)** — Score: 7
-  `postgres` `digitalocean` `database` `devops`
-- **[Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us](https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f)** — Score: 6
-  `googlecloud` `postgres` `devops` `architecture`
-- **[Rate Limiting and Queuing Long AI Jobs in Next.js with Upstash Redis and QStash](https://dev.to/dumebii/rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstash-redis-and-qstash-4a8a)** — Score: 5
-  `ai` `webdev` `javascript` `tutorial`
-- **[I Built a Private ChatGPT with LibreChat, LiteLLM and Bedrock. Here Are the Bugs That Bit Me](https://dev.to/abhaygawade/i-built-a-private-chatgpt-with-librechat-litellm-and-bedrock-here-are-the-bugs-that-bit-me-apa)** — Score: 5
-  `ai` `aws` `devops` `opensource`
-- **[Docker Security Dispatch — Issue 9: From Containers to Contain 🐳](https://dev.to/docker/docker-security-dispatch-issue-9-from-containers-to-contain-27hd)** — Score: 5
-  `docker` `security` `devops` `ai`
-- **[Run Claude Code in a DigitalOcean Sandbox from TypeScript, Then Check Its Work](https://dev.to/devopsdaily/run-claude-code-in-a-digitalocean-sandbox-from-typescript-then-check-its-work-3f0k)** — Score: 5
-  `devops` `digitalocean` `aiagents` `ai`
-- **[Your Agent's Worker Died Mid-Run. What Ran Twice?](https://dev.to/kristinz/your-agents-worker-died-mid-run-what-ran-twice-3gi)** — Score: 3
-  `llm` `agents` `webdev` `typescript`
-- **[Profiling GDScript Hot Paths in Godot 4: When to Move Code to C# or GDExtension](https://dev.to/juegostudiosofficial/profiling-gdscript-hot-paths-in-godot-4-when-to-move-code-to-c-or-gdextension-2784)** — Score: 2
-  `godot` `gamedev` `performance` `csharp`
-- **[AI Coding Tip 043 - Stop Speeding Up the Wrong Step](https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp)** — Score: 2
-  `ai` `webdev` `productivity` `programming`
-- **[Stitchform: stitching a paper form back together in the browser](https://dev.to/himanshu_748/stitchform-stitching-a-paper-form-back-together-in-the-browser-16g2)** — Score: 2
-  `kiro` `hackathon` `webdev` `a11y`
-- **[The webhook nobody signs](https://dev.to/lawaloyinlola/the-webhook-nobody-signs-1bpp)** — Score: 1
-  `security` `appsec` `webdev` `nestjs`
-- **[Schema markup is everywhere. It still doesn't predict AI citations. Here's what it does do.](https://dev.to/juanauriti/schema-markup-is-everywhere-it-still-doesnt-predict-ai-citations-heres-what-it-does-do-24lg)** — Score: 1
-  `ai` `webdev` `analytics` `showdev`
-- **[Two stores, one truth: building a reconciliation worker that keeps Druid and SQL in sync without hurting either](https://dev.to/ibadahmedkhan/two-stores-one-truth-building-a-reconciliation-worker-that-keeps-druid-and-sql-in-sync-without-aph)** — Score: 0
-  `dataengineering` `dotnet` `architecture` `kafka`
-- **[Result Pattern vs Exceptions no .NET: Por que não usar `throw` em regras de negócio (+ Benchmark)](https://dev.to/thaylon_lopes/result-pattern-vs-exceptions-no-net-por-que-nao-usar-throw-em-regras-de-negocio-benchmark-51g3)** — Score: 0
-  `dotnet` `csharp` `performance` `architecture`
-- **[Background e-mail jobs that never send twice](https://dev.to/vinclora/background-e-mail-jobs-that-never-send-twice-e4j)** — Score: 0
-  `dotnet` `csharp` `postgres` `architecture`
-- **[Cold starts are a latency budget problem: what a 9-second first request taught me about production AI agents](https://dev.to/ibadahmedkhan/cold-starts-are-a-latency-budget-problem-what-a-9-second-first-request-taught-me-about-production-29nh)** — Score: 0
-  `dotnet` `performance` `sre` `ai`
-- **[From .NET 10 to .NET 11 on a production MAUI app: CoreCLR, ReadyToRun and NativeAOT measured on three real phones](https://dev.to/danardelean/from-net-10-to-net-11-on-a-production-maui-app-coreclr-readytorun-and-nativeaot-measured-on-ko)** — Score: 0
-  `dotnet` `maui` `android` `ios`
-- **[One Service, Two Runtimes, Measured](https://dev.to/stepinto/one-service-two-runtimes-measured-d6k)** — Score: 0
-  `go` `dotnet` `csharp` `benchmarks`
-- **[How to Write Your ASP.NET Core OpenAPI Document on Every Build](https://dev.to/dennyriedl/how-to-write-your-aspnet-core-openapi-document-on-every-build-2819)** — Score: 0
-  `dotnet` `csharp` `aspnetcore` `openapi`
-- **[What KIP-16's Two ZK Modes Mean for .NET Developers (NKaspa FAQ)](https://dev.to/lifeme2027/what-kip-16s-two-zk-modes-mean-for-net-developers-nkaspa-faq-37oe)** — Score: 0
-  `blockchain` `dotnet` `csharp` `kaspa`
-- **[Revisiting PayPal Integration the .NET Way](https://dev.to/peterwurzinger/revisiting-paypal-integration-the-net-way-nb2)** — Score: 0
-  `dotnet` `csharp` `security` `webdev`
-- **[I built a Windows tray app that rewrites my lazy AI prompts. Here's how it works](https://dev.to/ghayyurabbas/i-built-a-windows-tray-app-that-rewrites-my-lazy-ai-prompts-heres-how-it-works-10m2)** — Score: 0
-  `ai` `csharp` `opensource` `productivity`
-- **[Why I Rewrote a 966k-Line AI-Built Rust Codebase in C#](https://dev.to/keanjix/why-i-rewrote-a-966k-line-ai-built-rust-codebase-in-c-58l0)** — Score: 0
-  `ai` `rust` `csharp` `programming`
-- **[Move your MVC 5 bundles to ASP.NET Core without changing a single URL](https://dev.to/cadamsmith/move-your-mvc-5-bundles-to-aspnet-core-without-changing-a-single-url-pc6)** — Score: 0
-  `dotnet` `aspnetcore` `csharp` `webdev`
-- **[🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖](https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3)** — Score: 0
-  `portfolio` `webdev` `ai` `react`
-- **[How do I give a coding agent scoped access to a cloud account without a full-access API token?](https://dev.to/digitalocean/how-do-i-give-a-coding-agent-scoped-access-to-a-cloud-account-without-a-full-access-api-token-4fhg)** — Score: 0
-  `ai` `security` `devops` `tutorial`
-- **[The screwdriver did not fail. The handoff did.](https://dev.to/mashiah/the-screwdriver-did-not-fail-the-handoff-did-14lj)** — Score: 0
-  `engineering` `devops` `career` `learning`
-- **[From pm2 to Kubernetes, and why I came back to Docker Swarm](https://dev.to/romainlanz/my-deployment-journey-from-pm2-to-kubernetes-4bn2)** — Score: 0
-  `docker` `devops` `selfhosted` `showdev`
+- **[AddWithValue Looked Harmless. My Index Disagreed](https://dev.to/umerfarooqofficial/addwithvalue-looked-harmless-my-index-disagreed-2id3)** — Score: 6
+  `csharp` `dotnet` `sql` `performance`
+- **[Housecall Pro API keys have no scopes, so your .NET service has to supply them](https://dev.to/tayyab_hafiz_dev_0/housecall-pro-api-keys-have-no-scopes-so-your-net-service-has-to-supply-them-51ed)** — Score: 1
+  `api` `azure` `dotnet` `security`
+- **[Invoicing software is mostly not about invoices: six things .NET gets wrong about money](https://dev.to/h2jtech/invoicing-software-is-mostly-not-about-invoices-six-things-net-gets-wrong-about-money-324f)** — Score: 0
+  `dotnet` `csharp` `webdev` `programming`
+- **[Como saber se o seu agente de IA funciona: avaliação de agentes em .NET](https://dev.to/hgmauri/como-saber-se-o-seu-agente-de-ia-funciona-avaliacao-de-agentes-em-net-5a0k)** — Score: 0
+  `dotnet` `ai` `testing` `azure`
+- **[Text-to-SQL in C# with ASP.NET Core and SQL Server](https://dev.to/aiengfoundry/text-to-sql-in-c-with-aspnet-core-and-sql-server-4ca0)** — Score: 0
+  `dotnet` `csharp` `ai` `sql`
+- **[RePaint: What If React Rendered to GPU Layers Instead of the HTML DOM?](https://dev.to/neperisearch/repaint-what-if-react-rendered-to-gpu-layers-instead-of-the-html-dom-3o8d)** — Score: 0
+  `webgl` `webassembly` `dotnet` `opensource`
+- **[Pin legacy .NET pricing with a golden master before an AI agent touches it](https://dev.to/qmmughal/pin-legacy-net-pricing-with-a-golden-master-before-an-ai-agent-touches-it-i2)** — Score: 0
+  `dotnet` `testing` `ai` `csharp`
+- **[Max(-1, 500) = 500 and other small C# bugs](https://dev.to/mehdimohseni82/max-1-500-500-and-other-small-c-bugs-3p1l)** — Score: 0
+  `dotnet` `csharp` `aspnetcore` `azure`
+- **[Validating an Indian GSTIN in C# (format + checksum)](https://dev.to/solverteam_2bfcd15809a73c/validating-an-indian-gstin-in-c-format-checksum-3a1a)** — Score: 0
+  `csharp` `dotnet` `programming` `tutorial`
+- **[I Spoke at .NET Conf Pune 2026: Notes on Building AI Agents That Actually Ship](https://dev.to/sidhantpande222/i-spoke-at-net-conf-pune-2026-notes-on-building-ai-agents-that-actually-ship-4cfh)** — Score: 0
+  `dotnet` `ai` `agents` `conference`
+- **[Syncing Quickbase to Azure SQL with Azure Functions](https://dev.to/itshrini/syncing-quickbase-to-azure-sql-with-azure-functions-538o)** — Score: 0
+  `dotnet` `csharp` `azure` `quickbase`
+- **[WebRTC Video Call Between a .NET MAUI App and a Browser, with No Media Server](https://dev.to/roman_miniailovvisiofor/webrtc-video-call-between-a-net-maui-app-and-a-browser-with-no-media-server-18lj)** — Score: 0
+  `dotnet` `csharp` `webrtc` `maui`
+- **[Blazor WebAssembly End to End: A Book Shop, Shared State, EventCallback and a Full CRUD Client (No JavaScript)](https://dev.to/faith_in_errors_/blazor-webassembly-end-to-end-a-book-shop-shared-state-eventcallback-and-a-full-crud-client-no-3mdk)** — Score: 0
+  `blazor` `dotnet` `csharp` `webassembly`
+- **[Cleaning Up an ASP.NET Core REST API with DTOs, AutoMapper and a Tiny BI Endpoint](https://dev.to/faith_in_errors_/cleaning-up-an-aspnet-core-rest-api-with-dtos-automapper-and-a-tiny-bi-endpoint-3gpk)** — Score: 0
+  `dotnet` `csharp` `webapi` `beginners`
+- **[App Center Analytics and Diagnostics end in March 2027: here's where to move](https://dev.to/marcojak/app-center-analytics-and-diagnostics-end-in-march-2027-heres-where-to-move-20km)** — Score: 0
+  `dotnet` `maui` `csharp` `mobile`
 
