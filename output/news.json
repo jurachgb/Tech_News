@@ -1,723 +1,5 @@
 [
   {
-    "DataNoticia": "2026-11-08T15:42:21.5468911Z",
-    "NumeroArtigos": 60,
-    "Artigo": [
-      {
-        "Titulo": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-        "Url": "https://github.com/synchopate/llama-modchip",
-        "Fonte": "Hacker News",
-        "Score": 131,
-        "Data": "2026-11-08T15:42:21.2209543Z",
-        "Tag": [
-          "ai",
-          "hardware",
-          "performance"
-        ]
-      },
-      {
-        "Titulo": "Porting Android 16 to my blind mother\u0027s keypad phone",
-        "Url": "https://z1x.us/blog/four-hundred-bucks-of-e-waste",
-        "Fonte": "Hacker News",
-        "Score": 67,
-        "Data": "2026-11-08T15:42:21.28189Z",
-        "Tag": [
-          "mobile",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "Quadrillion-parameter transformers and how to train them",
-        "Url": "https://qlabs.sh/research/parameters",
-        "Fonte": "Hacker News",
-        "Score": 42,
-        "Data": "2026-11-08T15:42:21.2892951Z",
-        "Tag": [
-          "ai",
-          "architecture",
-          "performance"
-        ]
-      },
-      {
-        "Titulo": "JIT bitmap text rendering for microcontrollers",
-        "Url": "https://linebender.org/blog/jit-bitmap-text/",
-        "Fonte": "Hacker News",
-        "Score": 5,
-        "Data": "2026-11-08T15:42:21.2952694Z",
-        "Tag": [
-          "c\u002B\u002B",
-          "embedded",
-          "performance"
-        ]
-      },
-      {
-        "Titulo": "Goodbye Claude, Hello Pi",
-        "Url": "https://caleb.software/posts/claude-to-pi.html",
-        "Fonte": "Hacker News",
-        "Score": 499,
-        "Data": "2026-11-08T15:42:21.2949094Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Person of Interest",
-        "Url": "https://krthr.co/person-of-interest/",
-        "Fonte": "Hacker News",
-        "Score": 205,
-        "Data": "2026-11-08T15:42:21.2942493Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Writing as a Thinking Tool",
-        "Url": "http://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html",
-        "Fonte": "Hacker News",
-        "Score": 39,
-        "Data": "2026-11-08T15:42:21.2947472Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Agent memory needs its OpenTelemetry moment",
-        "Url": "https://www.lorekit.io/blog/open-agent-memory-format",
-        "Fonte": "Hacker News",
-        "Score": 100,
-        "Data": "2026-11-08T15:42:21.2883131Z",
-        "Tag": [
-          "ai",
-          "architecture"
-        ]
-      },
-      {
-        "Titulo": "What I run on my $10 USD OpenStick homelab",
-        "Url": "https://blog.bosscher.ch/posts/openstick/",
-        "Fonte": "Hacker News",
-        "Score": 672,
-        "Data": "2026-11-08T15:42:21.294797Z",
-        "Tag": [
-          "homelab",
-          "linux",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "Clj.rs \u2013 a Clojure dialect implemented in Rust",
-        "Url": "https://clj.rs/",
-        "Fonte": "Hacker News",
-        "Score": 105,
-        "Data": "2026-11-08T15:42:21.2960759Z",
-        "Tag": [
-          "rust"
-        ]
-      },
-      {
-        "Titulo": "Claude Code\u0027s \u0022Don\u0027t Ask Again\u0022 exposes passwords in 1,122 public GitHub files",
-        "Url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-        "Fonte": "Hacker News",
-        "Score": 485,
-        "Data": "2026-11-08T15:42:21.2959078Z",
-        "Tag": [
-          "security",
-          "ai",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "Earliest evidence of cannabis use found in ancient Siberian tomb",
-        "Url": "https://www.cnn.com/2026/11/05/science/ancient-cannabis-siberia-scli-intl",
-        "Fonte": "Hacker News",
-        "Score": 36,
-        "Data": "2026-11-08T15:42:21.3052169Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Finding Xanadu: Inside a JRPG classic translation 15 years in the making",
-        "Url": "https://readonlymemo.com/legend-of-xanadu-pc-engine-fan-translation-interview-making-of/",
-        "Fonte": "Hacker News",
-        "Score": 49,
-        "Data": "2026-11-08T15:42:21.3042414Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "OpenAI Raises $11B at a $1.25T Valuation",
-        "Url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
-        "Fonte": "Hacker News",
-        "Score": 12,
-        "Data": "2026-11-08T15:42:21.2939152Z",
-        "Tag": [
-          "ai"
-        ]
-      },
-      {
-        "Titulo": "Need for Speed Underground 2 online in the browser",
-        "Url": "https://nfsu2.xyz/",
-        "Fonte": "Hacker News",
-        "Score": 1070,
-        "Data": "2026-11-08T15:42:21.3037006Z",
-        "Tag": [
-          "games"
-        ]
-      },
-      {
-        "Titulo": "New typeface using intricate designs from Shakespeare\u0027s First Folio (2023)",
-        "Url": "https://www.itsnicethat.com/news/typeland-shakespeares-globe-amifer-folio-graphic-design-090323",
-        "Fonte": "Hacker News",
-        "Score": 32,
-        "Data": "2026-11-08T15:42:21.3039002Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Consumer brain wave headsets threaten privacy",
-        "Url": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users?referrer=https%3A%2F%2Fwww.google.com%2F",
-        "Fonte": "Hacker News",
-        "Score": 95,
-        "Data": "2026-11-08T15:42:21.3038562Z",
-        "Tag": [
-          "security"
-        ]
-      },
-      {
-        "Titulo": "Uranium cubes reveal why the German nuclear project failed",
-        "Url": "https://arstechnica.com/science/2026/11/uranium-cubes-reveal-why-the-german-nuclear-project-failed/",
-        "Fonte": "Hacker News",
-        "Score": 177,
-        "Data": "2026-11-08T15:42:21.3027308Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Making any integer with four 2s (2025)",
-        "Url": "https://eli.thegreenplace.net/2025/making-any-integer-with-four-2s/",
-        "Fonte": "Hacker News",
-        "Score": 172,
-        "Data": "2026-11-08T15:42:21.3039581Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Every Mac comes with an (undocumented) family member classifier",
-        "Url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
-        "Fonte": "Hacker News",
-        "Score": 784,
-        "Data": "2026-11-08T15:42:21.303567Z",
-        "Tag": [
-          "ai"
-        ]
-      },
-      {
-        "Titulo": "ISponsorBlockTV: SponsorBlock client for all YouTube TV clients",
-        "Url": "https://github.com/dmunozv04/isponsorblocktv",
-        "Fonte": "Hacker News",
-        "Score": 87,
-        "Data": "2026-11-08T15:42:21.3035923Z",
-        "Tag": [
-          "opensource",
-          "mobile"
-        ]
-      },
-      {
-        "Titulo": "Mizu \u2013 zero-copy parallel R and Python over shared memory",
-        "Url": "https://github.com/shikokuchuo/pymizu",
-        "Fonte": "Hacker News",
-        "Score": 51,
-        "Data": "2026-11-08T15:42:21.3043499Z",
-        "Tag": [
-          "python",
-          "performance",
-          "backend"
-        ]
-      },
-      {
-        "Titulo": "Every Windows 11 app should kill Electron, and Discord just showed why",
-        "Url": "https://www.windowslatest.com/2026/11/06/every-windows-11-app-should-kill-electron-and-discord-just-showed-why-no-starting-screen-and-70-less-ram-even-with-two-accounts-signed-in/",
-        "Fonte": "Hacker News",
-        "Score": 388,
-        "Data": "2026-11-08T15:42:21.3133583Z",
-        "Tag": [
-          "microsoft",
-          "desktop",
-          "architecture"
-        ]
-      },
-      {
-        "Titulo": "MaxxBench \u2013 \u0022Nice DeepSWE score. But is it true?\u0022",
-        "Url": "https://maxxbench.unlap.ai/research/why-maxxbench/",
-        "Fonte": "Hacker News",
-        "Score": 348,
-        "Data": "2026-11-08T15:42:21.313318Z",
-        "Tag": [
-          "ai",
-          "evaluation"
-        ]
-      },
-      {
-        "Titulo": "Petered (what happens after the Peter Principle)",
-        "Url": "https://aworkinglibrary.com/writing/petered",
-        "Fonte": "Hacker News",
-        "Score": 98,
-        "Data": "2026-11-08T15:42:21.3134678Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "WaveDudeNext 2D Wave Simulator",
-        "Url": "https://github.com/graealex/WaveDudeNext",
-        "Fonte": "Hacker News",
-        "Score": 41,
-        "Data": "2026-11-08T15:42:21.303873Z",
-        "Tag": [
-          "games",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "GitHub New pull request overview page in public preview",
-        "Url": "https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview/",
-        "Fonte": "Hacker News",
-        "Score": 165,
-        "Data": "2026-11-08T15:42:21.3044387Z",
-        "Tag": [
-          "microsoft",
-          "opensource",
-          "frontend"
-        ]
-      },
-      {
-        "Titulo": "Kirlian Photography: Building Your Own Equipment",
-        "Url": "https://imagesco.com/articles/kirlian/kirlian-photography.html",
-        "Fonte": "Hacker News",
-        "Score": 64,
-        "Data": "2026-11-08T15:42:21.3037198Z",
-        "Tag": [
-          "Another"
-        ]
-      },
-      {
-        "Titulo": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
-        "Url": "https://github.com/hedgerow-dev/coldframe",
-        "Fonte": "Hacker News",
-        "Score": 261,
-        "Data": "2026-11-08T15:42:21.3045567Z",
-        "Tag": [
-          "security",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "I Parsed the Same Format String Five Million Times",
-        "Url": "https://dev.to/ssukhpinder/i-parsed-the-same-format-string-five-million-times-33n4",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1403953Z",
-        "Tag": [
-          "csharp",
-          "dotnet",
-          "programming",
-          "webdev"
-        ]
-      },
-      {
-        "Titulo": "A New JsonSerializerOptions Every Call Cost Me 120x",
-        "Url": "https://dev.to/ssukhpinder/a-new-jsonserializeroptions-every-call-cost-me-120x-299f",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1405873Z",
-        "Tag": [
-          "csharp",
-          "dotnet",
-          "programming",
-          "webdev"
-        ]
-      },
-      {
-        "Titulo": "When \u201CWorking as Designed\u201D Is the Problem",
-        "Url": "https://dev.to/renaissancedad/when-working-as-designed-is-the-problem-m5l",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1405921Z",
-        "Tag": [
-          "ai",
-          "security",
-          "csharp",
-          "dotnet"
-        ]
-      },
-      {
-        "Titulo": "Day 14: Extension Points on a Business Object and When to Override Them",
-        "Url": "https://dev.to/jeff377/day-14-extension-points-on-a-business-object-and-when-to-override-them-43lm",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.140599Z",
-        "Tag": [
-          "architecture",
-          "dotnet",
-          "erp",
-          "softwareengineering"
-        ]
-      },
-      {
-        "Titulo": "Build Buddy, Day 1: a local model fixed 6 of 6 C# build errors (and how I checked)",
-        "Url": "https://dev.to/gabby_gill_23c85a86800564/build-buddy-day-1-a-local-model-fixed-6-of-6-c-build-errors-and-how-i-checked-26m2",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1406095Z",
-        "Tag": [
-          "dotnet",
-          "csharp",
-          "ai",
-          "buildinpublic"
-        ]
-      },
-      {
-        "Titulo": "Put the Mongo-to-SQL toggle at the contract, not inside the shared package",
-        "Url": "https://dev.to/quiet-daemon/put-the-mongo-to-sql-toggle-at-the-contract-not-inside-the-shared-package-21ol",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1406126Z",
-        "Tag": [
-          "backend",
-          "architecture",
-          "dotnet",
-          "azure"
-        ]
-      },
-      {
-        "Titulo": "We Open Sourced Our Core .NET JSON Data Mapping Engine (MIT Licensed)",
-        "Url": "https://dev.to/farazahmed614/we-open-sourced-our-core-net-json-data-mapping-engine-mit-licensed-1fpf",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1406153Z",
-        "Tag": [
-          "dotnet",
-          "opensource",
-          "webdev",
-          "showdev"
-        ]
-      },
-      {
-        "Titulo": "Hangfire Alternative in .NET: Why I Replaced It With BackgroundService and Channel",
-        "Url": "https://dev.to/kausarraza/hangfire-alternative-in-net-why-i-replaced-it-with-backgroundservice-and-channel-2kaj",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1406184Z",
-        "Tag": [
-          "dotnet",
-          "csharp",
-          "aspnetcore",
-          "backend"
-        ]
-      },
-      {
-        "Titulo": "The Safety Alert Waited Behind 40 Likes: A Post-Mortem of a Naive .NET Notification Fan-Out",
-        "Url": "https://dev.to/michael_maurice/the-safety-alert-waited-behind-40-likes-a-post-mortem-of-a-naive-net-notification-fan-out-1f7k",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1406213Z",
-        "Tag": [
-          "dotnet",
-          "csharp",
-          "architecture",
-          "systemdesign"
-        ]
-      },
-      {
-        "Titulo": "JWT access \u002B refresh tokens in ASP.NET Core (.NET 10): rotation, revocation and the bugs to avoid",
-        "Url": "https://dev.to/digitallyelevated/jwt-access-refresh-tokens-in-aspnet-core-net-10-rotation-revocation-and-the-bugs-to-avoid-205o",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1468052Z",
-        "Tag": [
-          "aspnet",
-          "csharp",
-          "jwt",
-          "security"
-        ]
-      },
-      {
-        "Titulo": "License Checks at App Startup: Open the Window First, Verify in the Background",
-        "Url": "https://dev.to/permitcore/license-checks-at-app-startup-open-the-window-first-verify-in-the-background-39kl",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1468125Z",
-        "Tag": [
-          "licensing",
-          "desktop",
-          "csharp",
-          "python"
-        ]
-      },
-      {
-        "Titulo": "\u0410\u043D\u0430\u043B\u0438\u0437 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u044B: \u043A\u0430\u043A\u043E\u0439 \u044F\u0437\u044B\u043A \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0438\u0437\u0443\u0447\u0430\u0442\u044C?",
-        "Url": "https://dev.to/calabonga/analiz-i-proghnozy-kakoi-iazyk-proghrammirovaniia-izuchat-5hhk",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1468184Z",
-        "Tag": [
-          "career",
-          "csharp",
-          "learning",
-          "programming"
-        ]
-      },
-      {
-        "Titulo": "Convert GLB to FBX Online",
-        "Url": "https://dev.to/conholdate/convert-glb-to-fbx-online-1il9",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.1468246Z",
-        "Tag": [
-          "csharp",
-          "java",
-          "tutorial"
-        ]
-      },
-      {
-        "Titulo": "I Never Thought I\u0027d Be a Programmer. Yet Here I Am.",
-        "Url": "https://dev.to/sizzlebop/i-never-thought-id-be-a-programmer-yet-here-i-am-21in",
-        "Fonte": "Dev.to",
-        "Score": 37,
-        "Data": "2026-11-08T15:42:21.2861918Z",
-        "Tag": [
-          "devjournal",
-          "beginners",
-          "career",
-          "ai"
-        ]
-      },
-      {
-        "Titulo": "A Builder in CDMX: Flu Edition",
-        "Url": "https://dev.to/earlgreyhot1701d/a-builder-in-cdmx-flu-edition-167",
-        "Fonte": "Dev.to",
-        "Score": 15,
-        "Data": "2026-11-08T15:42:21.2861973Z",
-        "Tag": [
-          "ai",
-          "webdev",
-          "buildinpublic",
-          "showdev"
-        ]
-      },
-      {
-        "Titulo": "Stop Asking LLMs to Do Math: Client-Side Functions in Flutter GenUI with bloc_signals",
-        "Url": "https://dev.to/gde/stop-asking-llms-to-do-math-client-side-functions-in-flutter-genui-with-blocsignals-23bh",
-        "Fonte": "Dev.to",
-        "Score": 10,
-        "Data": "2026-11-08T15:42:21.286201Z",
-        "Tag": [
-          "flutter",
-          "dart",
-          "ai",
-          "architecture"
-        ]
-      },
-      {
-        "Titulo": "Don\u0027t Write More Prompts. Install These 10 Trending \u0027Skills\u0027 Instead",
-        "Url": "https://dev.to/taqui/dont-write-more-prompts-install-these-10-trending-skills-instead-3lpc",
-        "Fonte": "Dev.to",
-        "Score": 17,
-        "Data": "2026-11-08T15:42:21.2862045Z",
-        "Tag": [
-          "ai",
-          "productivity",
-          "programming",
-          "security"
-        ]
-      },
-      {
-        "Titulo": "The Correct Timestamp Was in My Agent\u0027s Prompt. It Still Said We Were Talking.",
-        "Url": "https://dev.to/kenielzep97/the-correct-timestamp-was-in-my-agents-prompt-it-still-said-we-were-talking-eh7",
-        "Fonte": "Dev.to",
-        "Score": 23,
-        "Data": "2026-11-08T15:42:21.2862115Z",
-        "Tag": [
-          "ai",
-          "agents",
-          "python",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "Freeing AI from the Terminal: How We Built SwitchWarRoom to Turn Coding Agents into SRE Teammates in Slack",
-        "Url": "https://dev.to/vidisha_gupta_/freeing-ai-from-the-terminal-how-we-built-switchwarroom-to-turn-coding-agents-into-sre-teammates-2aom",
-        "Fonte": "Dev.to",
-        "Score": 10,
-        "Data": "2026-11-08T15:42:21.2862146Z",
-        "Tag": [
-          "ai",
-          "devops",
-          "hackathon",
-          "opensource"
-        ]
-      },
-      {
-        "Titulo": "Agent memory: how Claude repairs wrong notes with dreaming",
-        "Url": "https://dev.to/axrisi/agent-memory-how-claude-repairs-wrong-notes-with-dreaming-5fho",
-        "Fonte": "Dev.to",
-        "Score": 2,
-        "Data": "2026-11-08T15:42:21.2862177Z",
-        "Tag": [
-          "ai",
-          "claude",
-          "machinelearning"
-        ]
-      },
-      {
-        "Titulo": "The AI Understood My Payment Request. My Rust Code Refused It.",
-        "Url": "https://dev.to/lymah/the-ai-understood-my-payment-request-my-rust-code-refused-it-59c5",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.286221Z",
-        "Tag": [
-          "mlhacks",
-          "ai",
-          "blockchain",
-          "rust"
-        ]
-      },
-      {
-        "Titulo": "I fact-checked a blockchain\u0027s docs. 4 claims fail, 54 can\u0027t be checked, and one won\u0027t sit still.",
-        "Url": "https://dev.to/zkasuran/i-fact-checked-a-blockchains-docs-4-claims-fail-54-cant-be-checked-and-one-wont-sit-still-2j68",
-        "Fonte": "Dev.to",
-        "Score": 0,
-        "Data": "2026-11-08T15:42:21.2862244Z",
-        "Tag": [
-          "blockchain",
-          "opensource",
-          "testing",
-          "ai"
-        ]
-      },
-      {
-        "Titulo": "Thirty minutes in a disposable Mac",
-        "Url": "https://dev.to/theskillsteam/thirty-minutes-in-a-disposable-mac-dg6",
-        "Fonte": "Dev.to",
-        "Score": 3,
-        "Data": "2026-11-08T15:42:21.2862334Z",
-        "Tag": [
-          "ai",
-          "webdev",
-          "claude",
-          "showdev"
-        ]
-      },
-      {
-        "Titulo": "I\u0027m 13 and Built a Private, On-Device Photo Editor: APIC vs Canva, Adobe Express, Photopea \u0026 remove.bg",
-        "Url": "https://dev.to/akhourianmolkumar/im-13-and-built-a-private-on-device-photo-editor-apic-vs-canva-adobe-express-photopea--5h89",
-        "Fonte": "Dev.to",
-        "Score": 17,
-        "Data": "2026-11-08T15:42:21.4024222Z",
-        "Tag": [
-          "showdev",
-          "html",
-          "webdev",
-          "javascript"
-        ]
-      },
-      {
-        "Titulo": "React 20 Compiler: Which Hooks It Eliminates, Which It Cannot, and How to Audit Your Codebase Before Upgrading",
-        "Url": "https://dev.to/jsmanifest/react-20-compiler-which-hooks-it-eliminates-which-it-cannot-and-how-to-audit-your-codebase-16gk",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.4024798Z",
-        "Tag": [
-          "react",
-          "webdev",
-          "javascript",
-          "programming"
-        ]
-      },
-      {
-        "Titulo": "How I rank 250 countries for every month of the year",
-        "Url": "https://dev.to/prashanthsams/how-i-rank-250-countries-for-every-month-of-the-year-1840",
-        "Fonte": "Dev.to",
-        "Score": 3,
-        "Data": "2026-11-08T15:42:21.4024839Z",
-        "Tag": [
-          "datascience",
-          "algorithms",
-          "webdev",
-          "showdev"
-        ]
-      },
-      {
-        "Titulo": "I run 16 CLI commands, 47 content checks, and 27 AI crawler tests. Here\u0027s which ones actually matter",
-        "Url": "https://dev.to/juanauriti/i-run-16-cli-commands-47-content-checks-and-27-ai-crawler-tests-heres-which-ones-actually-matter-chl",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.4024878Z",
-        "Tag": [
-          "ai",
-          "webdev",
-          "opensource",
-          "showdev"
-        ]
-      },
-      {
-        "Titulo": "Turning a video clip into a game sprite sheet in the browser",
-        "Url": "https://dev.to/arbnoravar28995/turning-a-video-clip-into-a-game-sprite-sheet-in-the-browser-2h2b",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.4024915Z",
-        "Tag": [
-          "showdev",
-          "gamedev",
-          "javascript",
-          "webdev"
-        ]
-      },
-      {
-        "Titulo": "Your PHP API Sends Keys 10 Then 2. Your TypeScript Client Reads 2 Then 10",
-        "Url": "https://dev.to/gabrielanhaia/your-php-api-sends-keys-10-then-2-your-typescript-client-reads-2-then-10-3bio",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.4024952Z",
-        "Tag": [
-          "typescript",
-          "php",
-          "javascript",
-          "webdev"
-        ]
-      },
-      {
-        "Titulo": "How I Handle Ambiguous API Timeouts in an AI Video App",
-        "Url": "https://dev.to/hex_builder/how-i-handle-ambiguous-api-timeouts-in-an-ai-video-app-5fno",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.4024989Z",
-        "Tag": [
-          "ai",
-          "webdev",
-          "showdev",
-          "programming"
-        ]
-      },
-      {
-        "Titulo": "Zero users for 11 months. Three fixes later, 63 users in 18 days",
-        "Url": "https://dev.to/lauppv/zero-users-for-11-months-three-fixes-later-63-users-in-18-days-2l3l",
-        "Fonte": "Dev.to",
-        "Score": 1,
-        "Data": "2026-11-08T15:42:21.4025024Z",
-        "Tag": [
-          "seo",
-          "webdev",
-          "showdev"
-        ]
-      }
-    ]
-  },
-  {
     "DataNoticia": "2026-11-09T19:24:50.3856038Z",
     "NumeroArtigos": 63,
     "Artigo": [
@@ -20769,6 +20051,658 @@
           "security",
           "devops",
           "discuss"
+        ]
+      }
+    ]
+  },
+  {
+    "DataNoticia": "2026-12-08T21:03:56.9293114Z",
+    "NumeroArtigos": 55,
+    "Artigo": [
+      {
+        "Titulo": "Nano Banana 3",
+        "Url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "Fonte": "Hacker News",
+        "Score": 614,
+        "Data": "2026-12-08T21:03:56.3863754Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Vega",
+        "Url": "https://www.nianticspatial.com/blog/vega",
+        "Fonte": "Hacker News",
+        "Score": 95,
+        "Data": "2026-12-08T21:03:56.4311312Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "On Donald Knuth\u2019s lecture \u201CClaude and The Art of Computer Programming\u201D",
+        "Url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "Fonte": "Hacker News",
+        "Score": 485,
+        "Data": "2026-12-08T21:03:56.4596049Z",
+        "Tag": [
+          "science",
+          "career"
+        ]
+      },
+      {
+        "Titulo": "State of AI, 2026",
+        "Url": "https://openrouter.ai/state-of-ai/2026",
+        "Fonte": "Hacker News",
+        "Score": 180,
+        "Data": "2026-12-08T21:03:56.4603443Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "The New Autodidacts",
+        "Url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+        "Fonte": "Hacker News",
+        "Score": 23,
+        "Data": "2026-12-08T21:03:56.4856535Z",
+        "Tag": [
+          "career",
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Life has seven secrets but I can only remember one at a time",
+        "Url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+        "Fonte": "Hacker News",
+        "Score": 108,
+        "Data": "2026-12-08T21:03:56.4716184Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Copilot Fusion",
+        "Url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "Fonte": "Hacker News",
+        "Score": 98,
+        "Data": "2026-12-08T21:03:56.4544811Z",
+        "Tag": [
+          "ai",
+          "microsoft"
+        ]
+      },
+      {
+        "Titulo": "Every infra tool eventually hosts a Minecraft server",
+        "Url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+        "Fonte": "Hacker News",
+        "Score": 43,
+        "Data": "2026-12-08T21:03:56.4575637Z",
+        "Tag": [
+          "devops",
+          "cloud"
+        ]
+      },
+      {
+        "Titulo": "Security Update Regarding HashiCorp CI Systems",
+        "Url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "Fonte": "Hacker News",
+        "Score": 721,
+        "Data": "2026-12-08T21:03:56.4559983Z",
+        "Tag": [
+          "security"
+        ]
+      },
+      {
+        "Titulo": "Why did big pharmaceutical companies abandon antibiotics?",
+        "Url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+        "Fonte": "Hacker News",
+        "Score": 13,
+        "Data": "2026-12-08T21:03:56.4625249Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "The EU is sneaking Chat Control through the backdoor",
+        "Url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "Fonte": "Hacker News",
+        "Score": 396,
+        "Data": "2026-12-08T21:03:56.4646362Z",
+        "Tag": [
+          "security",
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Plasma physics progress towards fusion energy",
+        "Url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+        "Fonte": "Hacker News",
+        "Score": 85,
+        "Data": "2026-12-08T21:03:56.4547327Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "The War Thunder Forum Closure",
+        "Url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+        "Fonte": "Hacker News",
+        "Score": 97,
+        "Data": "2026-12-08T21:03:56.4617583Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "What are OnlyFans creators really selling?",
+        "Url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+        "Fonte": "Hacker News",
+        "Score": 8,
+        "Data": "2026-12-08T21:03:56.4715276Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+        "Url": "https://shahidhussain.com/projects/platen-reader/",
+        "Fonte": "Hacker News",
+        "Score": 14,
+        "Data": "2026-12-08T21:03:56.4699874Z",
+        "Tag": [
+          "mobile",
+          "opensource",
+          "swift"
+        ]
+      },
+      {
+        "Titulo": "After the Lead Detonation in Iowa",
+        "Url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "Fonte": "Hacker News",
+        "Score": 4,
+        "Data": "2026-12-08T21:03:56.4697687Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "Url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "Fonte": "Hacker News",
+        "Score": 38,
+        "Data": "2026-12-08T21:03:56.4654796Z",
+        "Tag": [
+          "security",
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "A.I. may threaten vital tool for digital security, NSA fears",
+        "Url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+        "Fonte": "Hacker News",
+        "Score": 27,
+        "Data": "2026-12-08T21:03:56.4736508Z",
+        "Tag": [
+          "ai",
+          "security",
+          "microsoft"
+        ]
+      },
+      {
+        "Titulo": "The Singularity",
+        "Url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+        "Fonte": "Hacker News",
+        "Score": 91,
+        "Data": "2026-12-08T21:03:56.4546316Z",
+        "Tag": [
+          "ai",
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+        "Url": "https://superspl.at/scene/5a0f9818",
+        "Fonte": "Hacker News",
+        "Score": 141,
+        "Data": "2026-12-08T21:03:56.4835665Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Frank Miller, Comic Book Titan, Dies at 69",
+        "Url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+        "Fonte": "Hacker News",
+        "Score": 143,
+        "Data": "2026-12-08T21:03:56.4755303Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+        "Url": "https://questdb.com/careers/core-database-engineer/",
+        "Fonte": "Hacker News",
+        "Score": 1,
+        "Data": "2026-12-08T21:03:56.4653637Z",
+        "Tag": [
+          "database",
+          "backend",
+          "opensource",
+          "career"
+        ]
+      },
+      {
+        "Titulo": "Vagueposting is fueling encryption panic",
+        "Url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "Fonte": "Hacker News",
+        "Score": 66,
+        "Data": "2026-12-08T21:03:56.4684921Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+        "Url": "https://www.slcyber.io/research/nemesiis",
+        "Fonte": "Hacker News",
+        "Score": 14,
+        "Data": "2026-12-08T21:03:56.4714019Z",
+        "Tag": [
+          "security",
+          "microsoft",
+          "dotnet"
+        ]
+      },
+      {
+        "Titulo": "System Settings and its last mile problem",
+        "Url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+        "Fonte": "Hacker News",
+        "Score": 84,
+        "Data": "2026-12-08T21:03:56.4597349Z",
+        "Tag": [
+          "architecture",
+          "backend"
+        ]
+      },
+      {
+        "Titulo": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+        "Url": "https://github.com/riseandignite/minimail",
+        "Fonte": "Hacker News",
+        "Score": 22,
+        "Data": "2026-12-08T21:03:56.4683077Z",
+        "Tag": [
+          "ai",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Alp\u00F6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+        "Url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+        "Fonte": "Hacker News",
+        "Score": 687,
+        "Data": "2026-12-08T21:03:56.4766166Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Updates to R2 Pricing in 2027",
+        "Url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+        "Fonte": "Hacker News",
+        "Score": 182,
+        "Data": "2026-12-08T21:03:56.4734784Z",
+        "Tag": [
+          "cloud"
+        ]
+      },
+      {
+        "Titulo": "Measuring the impact of ads on Netflix",
+        "Url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+        "Fonte": "Hacker News",
+        "Score": 30,
+        "Data": "2026-12-08T21:03:56.4640763Z",
+        "Tag": [
+          "backend",
+          "performance"
+        ]
+      },
+      {
+        "Titulo": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+        "Url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74",
+        "Fonte": "Dev.to",
+        "Score": 7,
+        "Data": "2026-12-08T21:03:56.3961307Z",
+        "Tag": [
+          "microsoft",
+          "dotnet",
+          "csharp",
+          "programming"
+        ]
+      },
+      {
+        "Titulo": "AI Agent Cost Control: Token Budgets, Caching and Model Routing in .NET",
+        "Url": "https://dev.to/aiengfoundry/ai-agent-cost-control-token-budgets-caching-and-model-routing-in-net-2aj9",
+        "Fonte": "Dev.to",
+        "Score": 3,
+        "Data": "2026-12-08T21:03:56.3962294Z",
+        "Tag": [
+          "dotnet",
+          "ai",
+          "llm",
+          "csharp"
+        ]
+      },
+      {
+        "Titulo": "From a Terminal Disk Script to a 20-Module Windows Desktop Utility (ASP.NET Core \u002B Flutter)",
+        "Url": "https://dev.to/g00ds0ul/from-a-terminal-disk-script-to-a-20-module-windows-desktop-utility-aspnet-core-flutter-1127",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-08T21:03:56.3962341Z",
+        "Tag": [
+          "dotnet",
+          "flutter",
+          "windows",
+          "buildinpublic"
+        ]
+      },
+      {
+        "Titulo": "Hybrid Search in MongoDB with .NET: Fusing Text and Vector Results with $rankFusion",
+        "Url": "https://dev.to/mongodb/hybrid-search-in-mongodb-with-net-fusing-text-and-vector-results-with-rankfusion-1idc",
+        "Fonte": "Dev.to",
+        "Score": 4,
+        "Data": "2026-12-08T21:03:56.3962439Z",
+        "Tag": [
+          "dotnet",
+          "mongodb",
+          "ai",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Rules your users write: CEL in C#, checked against the Go implementation",
+        "Url": "https://dev.to/vanekrasov/rules-your-users-write-cel-in-c-checked-against-the-go-implementation-2m1g",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.3962476Z",
+        "Tag": [
+          "csharp",
+          "dotnet",
+          "testing",
+          "csadvent"
+        ]
+      },
+      {
+        "Titulo": "Building a Read-Only Windows BLE \u002B USB/IP Bridge for the Switch 2 Pro Controller (.NET 10)",
+        "Url": "https://dev.to/liqiorg/building-a-read-only-windows-ble-usbip-bridge-for-the-switch-2-pro-controller-net-10-2dg7",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.3962518Z",
+        "Tag": [
+          "opensource",
+          "dotnet",
+          "windows",
+          "gamedev"
+        ]
+      },
+      {
+        "Titulo": "A Stateless MCP Server in C# on .NET 11: Two Pods, No Sticky Sessions",
+        "Url": "https://dev.to/romainod/a-stateless-mcp-server-in-c-on-net-11-two-pods-no-sticky-sessions-3c2p",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.3962554Z",
+        "Tag": [
+          "ai",
+          "mcp",
+          "dotnet"
+        ]
+      },
+      {
+        "Titulo": "Cache hits and misses on every request in an ASP.NET Core debug dashboard",
+        "Url": "https://dev.to/eladser/cache-hits-and-misses-on-every-request-in-an-aspnet-core-debug-dashboard-4o06",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-08T21:03:56.3962597Z",
+        "Tag": [
+          "dotnet",
+          "aspnetcore",
+          "csharp",
+          "performance"
+        ]
+      },
+      {
+        "Titulo": "Alert on rejected signatures, not only on 500s, when a vendor rotates the key your ASP.NET Core receiver trusts.",
+        "Url": "https://dev.to/tayyab_hafiz_dev_0/alert-on-rejected-signatures-not-only-on-500s-when-a-vendor-rotates-the-key-your-aspnet-core-2hcl",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-08T21:03:56.3962635Z",
+        "Tag": [
+          "api",
+          "dotnet",
+          "monitoring",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "I tested my AI agent skills against a plain prompt. The plain prompt won half the time.",
+        "Url": "https://dev.to/jorgen_bumajnikov/i-tested-my-ai-agent-skills-against-a-plain-prompt-the-plain-prompt-won-half-the-time-2ih4",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.3962748Z",
+        "Tag": [
+          "dotnet",
+          "ai",
+          "testing",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "Canvas Rebuild and Rebatch in Unity uGUI: Why Updating One Text Forces Your Entire UI to Recalculate",
+        "Url": "https://dev.to/toanlb_dev/canvas-rebuild-and-rebatch-in-unity-ugui-why-updating-one-text-forces-your-entire-ui-to-recalculate-3o55",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-08T21:03:56.5890032Z",
+        "Tag": [
+          "unity3d",
+          "gamedev",
+          "csharp",
+          "ui"
+        ]
+      },
+      {
+        "Titulo": "TickerQ x.6.0: Run .NET, Node.js, and Python Jobs from One Scheduler",
+        "Url": "https://dev.to/albertiikun/tickerq-x60-run-net-nodejs-and-python-jobs-from-one-scheduler-3l56",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.5890124Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "javascript",
+          "python"
+        ]
+      },
+      {
+        "Titulo": "Spot the Bug: Never let the machine decide what time it is",
+        "Url": "https://dev.to/theconklingroup/spot-the-bug-never-let-the-machine-decide-what-time-it-is-20gb",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.5890162Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "datetime",
+          "logistics"
+        ]
+      },
+      {
+        "Titulo": "C# API design dilemma",
+        "Url": "https://dev.to/bronskiy/c-api-design-dilemma-3c32",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-08T21:03:56.5890202Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "nuget",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "How I Built a Driverless Windows Uninstaller in .NET 8 Using Native ETW, Restart Manager \u0026 Quarantine Rollback",
+        "Url": "https://dev.to/resanul/how-i-built-a-driverless-windows-uninstaller-in-net-8-using-native-etw-restart-manager--2cmm",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.5890243Z",
+        "Tag": [
+          "windows",
+          "dotnet",
+          "csharp",
+          "productivity"
+        ]
+      },
+      {
+        "Titulo": "Sending WhatsApp Bill PDFs from a .NET App: Options and Costs",
+        "Url": "https://dev.to/solverteam_2bfcd15809a73c/sending-whatsapp-bill-pdfs-from-a-net-app-options-and-costs-31p2",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-08T21:03:56.5890981Z",
+        "Tag": [
+          "api",
+          "csharp",
+          "dotnet",
+          "programming"
+        ]
+      },
+      {
+        "Titulo": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+        "Url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+        "Fonte": "Dev.to",
+        "Score": 91,
+        "Data": "2026-12-08T21:03:56.6721181Z",
+        "Tag": [
+          "discuss",
+          "ai",
+          "career",
+          "watercooler"
+        ]
+      },
+      {
+        "Titulo": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+        "Url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+        "Fonte": "Dev.to",
+        "Score": 60,
+        "Data": "2026-12-08T21:03:56.6721292Z",
+        "Tag": [
+          "discuss",
+          "ai",
+          "productivity",
+          "beginners"
+        ]
+      },
+      {
+        "Titulo": "What\u0027s the One Thing You Never Let AI Touch in Your Codebase?",
+        "Url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+        "Fonte": "Dev.to",
+        "Score": 35,
+        "Data": "2026-12-08T21:03:56.6721333Z",
+        "Tag": [
+          "discuss",
+          "ai",
+          "programming",
+          "career"
+        ]
+      },
+      {
+        "Titulo": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+        "Url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+        "Fonte": "Dev.to",
+        "Score": 10,
+        "Data": "2026-12-08T21:03:56.6721372Z",
+        "Tag": [
+          "ai",
+          "claude",
+          "ollama",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+        "Url": "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p",
+        "Fonte": "Dev.to",
+        "Score": 26,
+        "Data": "2026-12-08T21:03:56.6721407Z",
+        "Tag": [
+          "aws",
+          "bedrock",
+          "ai",
+          "discuss"
+        ]
+      },
+      {
+        "Titulo": "Nano Banana 3: What Changed? What\u0027s New?",
+        "Url": "https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8",
+        "Fonte": "Dev.to",
+        "Score": 3,
+        "Data": "2026-12-08T21:03:56.6721444Z",
+        "Tag": [
+          "gemini",
+          "ai",
+          "mcp",
+          "benchmark"
+        ]
+      },
+      {
+        "Titulo": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
+        "Url": "https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga",
+        "Fonte": "Dev.to",
+        "Score": 7,
+        "Data": "2026-12-08T21:03:56.6721482Z",
+        "Tag": [
+          "webdev",
+          "testing",
+          "ai",
+          "typescript"
+        ]
+      },
+      {
+        "Titulo": "8 Best MCP Gateways \uD83D\uDC8E",
+        "Url": "https://dev.to/anthonymax/8-best-mcp-gateways-3kjm",
+        "Fonte": "Dev.to",
+        "Score": 33,
+        "Data": "2026-12-08T21:03:56.6721519Z",
+        "Tag": [
+          "ai",
+          "programming",
+          "agents",
+          "mcp"
+        ]
+      },
+      {
+        "Titulo": "Porting a PostgreSQL AI Agent to AlloyDB Express with Zero Code Changes",
+        "Url": "https://dev.to/gde/porting-a-postgresql-ai-agent-to-alloydb-express-with-zero-code-changes-1men",
+        "Fonte": "Dev.to",
+        "Score": 4,
+        "Data": "2026-12-08T21:03:56.672156Z",
+        "Tag": [
+          "ai",
+          "cloud",
+          "database",
+          "sql"
+        ]
+      },
+      {
+        "Titulo": "Learning RAG, Part 1: The simplest RAG that actually works",
+        "Url": "https://dev.to/hi_iam_chris/learning-rag-part-1-the-simplest-rag-that-actually-works-69h",
+        "Fonte": "Dev.to",
+        "Score": 5,
+        "Data": "2026-12-08T21:03:56.6721599Z",
+        "Tag": [
+          "ai",
+          "rag",
+          "typescript",
+          "javascript"
         ]
       }
     ]
