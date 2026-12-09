@@ -1,120 +1,100 @@
 ﻿# Tech News Report
 
-> Gerado em: 08/12/2026 21:03 UTC | Total: 55 artigos
+> Gerado em: 09/12/2026 23:50 UTC | Total: 45 artigos
 
 ## Hacker News
 
-- **[Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)** — Score: 721
+- **[Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)** — Score: 741
+  `rust` `ai` `opensource`
+- **[The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)** — Score: 624
   `security`
-- **[Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)** — Score: 687
-  `science`
-- **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** — Score: 614
-  `Another`
-- **[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)** — Score: 485
-  `science` `career`
-- **[The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)** — Score: 396
-  `security` `ai`
-- **[Updates to R2 Pricing in 2027](https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/)** — Score: 182
-  `cloud`
-- **[State of AI, 2026](https://openrouter.ai/state-of-ai/2026)** — Score: 180
+- **[Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197)** — Score: 487
+  `ai` `opensource`
+- **[Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)** — Score: 458
   `ai`
-- **[Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)** — Score: 143
-  `Another`
-- **[Show HN: Gaussian Splat of a Blue Morpho Didius](https://superspl.at/scene/5a0f9818)** — Score: 141
+- **[HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)** — Score: 364
+  `security` `cloud`
+- **[The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)** — Score: 348
+  `games` `performance`
+- **[LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)** — Score: 310
+  `opensource` `linux`
+- **[Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)** — Score: 265
+  `ai` `security`
+- **[After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)** — Score: 205
   `science`
-- **[Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)** — Score: 108
-  `Another`
-- **[Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)** — Score: 98
-  `ai` `microsoft`
-- **[The War Thunder Forum Closure](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)** — Score: 97
-  `Another`
-- **[Vega](https://www.nianticspatial.com/blog/vega)** — Score: 95
-  `Another`
-- **[The Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16037)** — Score: 91
-  `ai` `science`
-- **[Plasma physics progress towards fusion energy](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)** — Score: 85
+- **[SwiftCrossUI](https://swiftcrossui.dev)** — Score: 157
+  `swift` `mobile` `opensource`
+- **[Proofs for Free](https://elm-lang.org/news/proofs-for-free)** — Score: 146
+  `science` `architecture`
+- **[Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)** — Score: 138
+  `security` `science`
+- **[Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)** — Score: 131
+  `linux` `opensource`
+- **[Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/)** — Score: 113
+  `security`
+- **[Understanding the VP ≠ VNP Proof](https://www.daniellowengrub.com/blog/2026/11/29/vnp)** — Score: 113
   `science`
-- **[System Settings and its last mile problem](https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/)** — Score: 84
-  `architecture` `backend`
-- **[Vagueposting is fueling encryption panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)** — Score: 66
+- **[How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)** — Score: 112
+  `ai` `cloud`
+- **[GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)** — Score: 107
+  `opensource` `rust`
+- **[We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)** — Score: 102
   `Another`
-- **[Every infra tool eventually hosts a Minecraft server](https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/)** — Score: 43
-  `devops` `cloud`
-- **[Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)** — Score: 38
-  `security` `ai`
-- **[Measuring the impact of ads on Netflix](https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d)** — Score: 30
-  `backend` `performance`
-- **[A.I. may threaten vital tool for digital security, NSA fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ)** — Score: 27
-  `ai` `security` `microsoft`
-- **[The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)** — Score: 23
-  `career` `science`
-- **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** — Score: 22
-  `ai` `webdev`
-- **[Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac](https://shahidhussain.com/projects/platen-reader/)** — Score: 14
-  `mobile` `opensource` `swift`
-- **[NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET](https://www.slcyber.io/research/nemesiis)** — Score: 14
-  `security` `microsoft` `dotnet`
-- **[Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)** — Score: 13
+- **[Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]](https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf)** — Score: 93
+  `science` `hardware`
+- **[Solving the K8s-1M Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)** — Score: 75
+  `devops` `cloud` `architecture`
+- **[Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)** — Score: 63
+  `security` `microsoft`
+- **[Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html)** — Score: 42
   `science`
-- **[What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling)** — Score: 8
-  `Another`
-- **[After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)** — Score: 4
-  `Another`
-- **[QuestDB (YC S20) Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/)** — Score: 1
-  `database` `backend` `opensource` `career`
+- **[Nvidia 10Q](https://www.sec.gov/edgar/browse/?CIK=1045810)** — Score: 41
+  `hardware` `ai`
+- **[.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)** — Score: 32
+  `dotnet` `security` `microsoft`
+- **[Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)** — Score: 20
+  `ai`
+- **[Show HN: NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication)** — Score: 17
+  `security` `mobile`
+- **[Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)** — Score: 13
+  `ai` `rust` `backend`
+- **[Show HN: A modeling kernel for architecture based on paper surfaces, built solo](https://commonplace-technologies.github.io/kernel/testbed/)** — Score: 13
+  `architecture` `opensource`
+- **[Bluefin goes distroless, rebuilt on GNOME OS from source](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)** — Score: 4
+  `linux` `opensource`
 
 ## Dev.to
 
-- **[Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)](https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1)** — Score: 91
-  `discuss` `ai` `career` `watercooler`
-- **[The Third Cup: 30 Seconds to Write, 3 Hours to Debug](https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om)** — Score: 60
-  `discuss` `ai` `productivity` `beginners`
-- **[What's the One Thing You Never Let AI Touch in Your Codebase?](https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken)** — Score: 35
-  `discuss` `ai` `programming` `career`
-- **[8 Best MCP Gateways 💎](https://dev.to/anthonymax/8-best-mcp-gateways-3kjm)** — Score: 33
-  `ai` `programming` `agents` `mcp`
-- **[Amazon Ergo Review: Fast, Open and Cheap for Coding Agents](https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p)** — Score: 26
-  `aws` `bedrock` `ai` `discuss`
-- **[Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions](https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h)** — Score: 10
-  `ai` `claude` `ollama` `opensource`
-- **[C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method](https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74)** — Score: 7
-  `microsoft` `dotnet` `csharp` `programming`
-- **[One WebMCP Test Made Two Tool Calls. What Should the Report Count?](https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga)** — Score: 7
-  `webdev` `testing` `ai` `typescript`
-- **[Learning RAG, Part 1: The simplest RAG that actually works](https://dev.to/hi_iam_chris/learning-rag-part-1-the-simplest-rag-that-actually-works-69h)** — Score: 5
-  `ai` `rag` `typescript` `javascript`
-- **[Hybrid Search in MongoDB with .NET: Fusing Text and Vector Results with $rankFusion](https://dev.to/mongodb/hybrid-search-in-mongodb-with-net-fusing-text-and-vector-results-with-rankfusion-1idc)** — Score: 4
-  `dotnet` `mongodb` `ai` `webdev`
-- **[Porting a PostgreSQL AI Agent to AlloyDB Express with Zero Code Changes](https://dev.to/gde/porting-a-postgresql-ai-agent-to-alloydb-express-with-zero-code-changes-1men)** — Score: 4
-  `ai` `cloud` `database` `sql`
-- **[AI Agent Cost Control: Token Budgets, Caching and Model Routing in .NET](https://dev.to/aiengfoundry/ai-agent-cost-control-token-budgets-caching-and-model-routing-in-net-2aj9)** — Score: 3
-  `dotnet` `ai` `llm` `csharp`
-- **[Nano Banana 3: What Changed? What's New?](https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8)** — Score: 3
-  `gemini` `ai` `mcp` `benchmark`
-- **[From a Terminal Disk Script to a 20-Module Windows Desktop Utility (ASP.NET Core + Flutter)](https://dev.to/g00ds0ul/from-a-terminal-disk-script-to-a-20-module-windows-desktop-utility-aspnet-core-flutter-1127)** — Score: 1
-  `dotnet` `flutter` `windows` `buildinpublic`
-- **[Cache hits and misses on every request in an ASP.NET Core debug dashboard](https://dev.to/eladser/cache-hits-and-misses-on-every-request-in-an-aspnet-core-debug-dashboard-4o06)** — Score: 1
-  `dotnet` `aspnetcore` `csharp` `performance`
-- **[Alert on rejected signatures, not only on 500s, when a vendor rotates the key your ASP.NET Core receiver trusts.](https://dev.to/tayyab_hafiz_dev_0/alert-on-rejected-signatures-not-only-on-500s-when-a-vendor-rotates-the-key-your-aspnet-core-2hcl)** — Score: 1
-  `api` `dotnet` `monitoring` `security`
-- **[Canvas Rebuild and Rebatch in Unity uGUI: Why Updating One Text Forces Your Entire UI to Recalculate](https://dev.to/toanlb_dev/canvas-rebuild-and-rebatch-in-unity-ugui-why-updating-one-text-forces-your-entire-ui-to-recalculate-3o55)** — Score: 1
-  `unity3d` `gamedev` `csharp` `ui`
-- **[C# API design dilemma](https://dev.to/bronskiy/c-api-design-dilemma-3c32)** — Score: 1
-  `dotnet` `csharp` `nuget` `opensource`
-- **[Rules your users write: CEL in C#, checked against the Go implementation](https://dev.to/vanekrasov/rules-your-users-write-cel-in-c-checked-against-the-go-implementation-2m1g)** — Score: 0
-  `csharp` `dotnet` `testing` `csadvent`
-- **[Building a Read-Only Windows BLE + USB/IP Bridge for the Switch 2 Pro Controller (.NET 10)](https://dev.to/liqiorg/building-a-read-only-windows-ble-usbip-bridge-for-the-switch-2-pro-controller-net-10-2dg7)** — Score: 0
-  `opensource` `dotnet` `windows` `gamedev`
-- **[A Stateless MCP Server in C# on .NET 11: Two Pods, No Sticky Sessions](https://dev.to/romainod/a-stateless-mcp-server-in-c-on-net-11-two-pods-no-sticky-sessions-3c2p)** — Score: 0
-  `ai` `mcp` `dotnet`
-- **[I tested my AI agent skills against a plain prompt. The plain prompt won half the time.](https://dev.to/jorgen_bumajnikov/i-tested-my-ai-agent-skills-against-a-plain-prompt-the-plain-prompt-won-half-the-time-2ih4)** — Score: 0
-  `dotnet` `ai` `testing` `opensource`
-- **[TickerQ x.6.0: Run .NET, Node.js, and Python Jobs from One Scheduler](https://dev.to/albertiikun/tickerq-x60-run-net-nodejs-and-python-jobs-from-one-scheduler-3l56)** — Score: 0
-  `dotnet` `csharp` `javascript` `python`
-- **[Spot the Bug: Never let the machine decide what time it is](https://dev.to/theconklingroup/spot-the-bug-never-let-the-machine-decide-what-time-it-is-20gb)** — Score: 0
-  `dotnet` `csharp` `datetime` `logistics`
-- **[How I Built a Driverless Windows Uninstaller in .NET 8 Using Native ETW, Restart Manager & Quarantine Rollback](https://dev.to/resanul/how-i-built-a-driverless-windows-uninstaller-in-net-8-using-native-etw-restart-manager--2cmm)** — Score: 0
-  `windows` `dotnet` `csharp` `productivity`
-- **[Sending WhatsApp Bill PDFs from a .NET App: Options and Costs](https://dev.to/solverteam_2bfcd15809a73c/sending-whatsapp-bill-pdfs-from-a-net-app-options-and-costs-31p2)** — Score: 0
-  `api` `csharp` `dotnet` `programming`
+- **[Reinventando a Roda: criando um gerador embeddings do zero em C#](https://dev.to/angelobelchior/reinventando-a-roda-criando-um-gerador-embeddings-do-zero-em-c-187j)** — Score: 5
+  `ai` `llm` `dotnet` `csharp`
+- **[Let a classifier pick your AI model: routing with Microsoft Decision-1](https://dev.to/expecho/let-a-classifier-pick-your-llm-model-routing-with-microsoft-decision-1-l85)** — Score: 1
+  `ai` `dotnet` `azure` `architecture`
+- **[Map vulnerable components to deployments before you prioritize patches](https://dev.to/reidmarlow/map-vulnerable-components-to-deployments-before-you-prioritize-patches-3ggf)** — Score: 1
+  `security` `dotnet` `devops` `ai`
+- **[Before You Compute a Midpoint: Crossed and Stale Quotes in a Backtest](https://dev.to/pouria_jamali/before-you-compute-a-midpoint-crossed-and-stale-quotes-in-a-backtest-3g9d)** — Score: 1
+  `algotrading` `backtesting` `dataengineering` `dotnet`
+- **[.NET has no built-in Ed25519 verifier, so choose the library and the key list deliberately in ASP.NET Core](https://dev.to/tayyab_hafiz_dev_0/net-has-no-built-in-ed25519-verifier-so-choose-the-library-and-the-key-list-deliberately-in-478j)** — Score: 1
+  `api` `csharp` `dotnet` `security`
+- **[Software that lives for one evening: architecture decisions behind a wedding app](https://dev.to/egorozh/software-that-lives-for-one-evening-architecture-decisions-behind-a-wedding-app-4oln)** — Score: 0
+  `dotnet` `flutter` `architecture` `webdev`
+- **[One VPS, ten languages: architecture decisions behind a marketplace I build alone](https://dev.to/egorozh/one-vps-ten-languages-architecture-decisions-behind-a-marketplace-i-build-alone-47d3)** — Score: 0
+  `dotnet` `postgres` `architecture` `webdev`
+- **[Porting Flutter's framework to C#: the architecture decisions behind Plumix](https://dev.to/egorozh/porting-flutters-framework-to-c-the-architecture-decisions-behind-plumix-401n)** — Score: 0
+  `dotnet` `csharp` `flutter` `architecture`
+- **[One interface, eleven storage backends: design notes from a cross-platform file manager in .NET](https://dev.to/egorozh/one-interface-eleven-storage-backends-design-notes-from-a-cross-platform-file-manager-in-net-3d52)** — Score: 0
+  `dotnet` `csharp` `architecture` `opensource`
+- **[List Query Conditions: Does Every Table Really Need Its Own Query DTO?](https://dev.to/jeff377/list-query-conditions-does-every-table-really-need-its-own-query-dto-2pjm)** — Score: 0
+  `dotnet` `sql` `erp` `architecture`
+- **[Build a Live Streaming Studio in C#: Mix Sources, Record to MP4 and Go Live on YouTube and Facebook](https://dev.to/roman_miniailovvisiofor/build-a-live-streaming-studio-in-c-mix-sources-record-to-mp4-and-go-live-on-youtube-and-facebook-pol)** — Score: 0
+  `csharp` `dotnet` `streaming` `video`
+- **[I Tried to Make WebView2's Background Transparent in WinUI 3. It Took a Custom Host.](https://dev.to/miura_acoustic_s1pro/i-tried-to-make-webview2s-background-transparent-in-winui-3-it-took-a-custom-host-1pl2)** — Score: 0
+  `csharp` `windows` `webview2` `showdev`
+- **[Dataverse Plug-in Stages: Which One for Which Job](https://dev.to/shehrozali/dataverse-plug-in-stages-which-one-for-which-job-5bbo)** — Score: 0
+  `dataverse` `powerplatform` `csharp` `dynamics365`
+- **[Dapper or EF Core 10 in .NET 10? Benchmarks Say the ORM Is Rarely Your Bottleneck](https://dev.to/lingamsuyambu/dapper-or-ef-core-10-in-net-10-benchmarks-say-the-orm-is-rarely-your-bottleneck-48m1)** — Score: 0
+  `dotnet` `csharp` `sqlserver` `performance`
+- **[Span-Based Regex Code Generator in .NET 10/11](https://dev.to/maayurdahake/span-based-regex-code-generator-in-net-1011-1be8)** — Score: 0
+  `dotnet` `csharp` `performance` `programming`
+- **[Why an iterator argument check fires late](https://dev.to/zero_heartbeat_06a3625d7a/why-an-iterator-argument-check-fires-late-i9m)** — Score: 0
+  `glassnet` `decompilation` `csharp` `il`
 
