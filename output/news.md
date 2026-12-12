@@ -1,98 +1,100 @@
 ﻿# Tech News Report
 
-> Gerado em: 11/12/2026 02:14 UTC | Total: 44 artigos
+> Gerado em: 12/12/2026 02:02 UTC | Total: 45 artigos
 
 ## Hacker News
 
-- **[GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)** — Score: 2913
-  `opensource` `career`
-- **[Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)** — Score: 1108
-  `cloud` `webdev`
-- **[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — Score: 660
-  `ai`
-- **[Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html)** — Score: 567
-  `Another`
-- **[Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)** — Score: 421
-  `ai`
-- **[Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)** — Score: 418
-  `Another`
-- **[GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)** — Score: 408
-  `security` `ai`
-- **[Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)** — Score: 346
-  `ai`
-- **[Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o)** — Score: 315
-  `Another`
-- **[Evangelion UI](https://www.ff.bio/ui/evangelion)** — Score: 304
-  `frontend` `webdev`
-- **[AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)** — Score: 275
-  `ai` `science`
-- **[Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)** — Score: 256
-  `hardware` `linux`
-- **[Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)** — Score: 249
-  `science`
-- **[The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)** — Score: 227
-  `security` `architecture`
-- **[Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)** — Score: 194
-  `hardware` `mobile`
-- **[Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)** — Score: 167
-  `ai` `opensource`
-- **[Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)** — Score: 151
-  `tutorial` `architecture`
-- **[Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)** — Score: 127
-  `rust` `opensource` `performance`
-- **[German restaurant serves up the full grandma experience](https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9)** — Score: 100
-  `Another`
-- **[MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2)** — Score: 91
-  `opensource` `csharp` `dotnet` `microsoft`
-- **[ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)** — Score: 90
-  `ai` `backend`
-- **[Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/)** — Score: 79
-  `Another`
-- **[Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)** — Score: 60
-  `security` `hardware`
-- **[How Boom Supersonic is building a jet engine from scratch [video]](https://www.youtube.com/watch?v=-ieJwYq4j-o)** — Score: 56
-  `hardware` `robotics` `science`
-- **[Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)** — Score: 32
-  `ai` `security` `testing`
-- **[Bots are spamming HN posters:(](https://eskibars.github.io/eskibars/HN-50694644/)** — Score: 20
-  `security` `ai`
-- **[Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus)** — Score: 17
-  `hardware` `robotics` `science`
-- **[Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)** — Score: 5
+- **[Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)** — Score: 1823
   `ai` `security`
-- **[Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)** — Score: 1
-  `ai` `backend` `cloud` `career`
+- **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** — Score: 1123
+  `ai`
+- **[OpenFace – A permanent archive for open-source AI models](https://openface.co/)** — Score: 882
+  `ai` `opensource`
+- **[MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)** — Score: 483
+  `security` `microsoft`
+- **[Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — Score: 477
+  `security`
+- **[A Statement from Cryptography Researchers](https://cryptography-letter.ai)** — Score: 355
+  `security`
+- **[Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885)** — Score: 343
+  `ai`
+- **[IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642)** — Score: 310
+  `Another`
+- **[Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)** — Score: 289
+  `opensource` `backend`
+- **[Radius](https://earendil.com/posts/radius/)** — Score: 249
+  `cloud` `architecture` `devops`
+- **[GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)** — Score: 239
+  `ai` `dotnet`
+- **[Portable Markdown – A PDF Alternative](https://portablemarkdown.com)** — Score: 204
+  `webdev`
+- **[Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)** — Score: 184
+  `Another`
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** — Score: 180
+  `ai` `python`
+- **[Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)** — Score: 173
+  `ai` `opensource`
+- **[Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)** — Score: 119
+  `science`
+- **[Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)** — Score: 109
+  `opensource` `csharp` `dotnet` `microsoft`
+- **[Drones that land on live power lines and recharge from the magnetic field](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/)** — Score: 108
+  `robotics` `hardware`
+- **[My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)** — Score: 99
+  `Another`
+- **[Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)** — Score: 93
+  `games` `hardware`
+- **[PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)** — Score: 87
+  `security` `opensource`
+- **[A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)** — Score: 84
+  `Another`
+- **[RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)** — Score: 83
+  `hardware` `architecture`
+- **[Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)** — Score: 80
+  `science`
+- **[Designing fault-tolerant industrial networks: Lessons learned the hard way](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)** — Score: 58
+  `architecture` `hardware` `robotics`
+- **[France's first electronic instrument library to open in Saint-Denis](https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis)** — Score: 28
+  `hardware`
+- **[vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu)** — Score: 23
+  `ai` `performance` `hardware`
+- **[Biology · Left to Solve](https://lefttosolve.com/biology)** — Score: 13
+  `science`
+- **[Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)** — Score: 8
+  `opensource` `devops` `cloud` `linux`
 
 ## Dev.to
 
-- **[Upgrading a C# Application to .NET 11: What Changed, What Broke, and What I Learned](https://dev.to/kevins1983/upgrading-a-c-application-to-net-11-what-changed-what-broke-and-what-i-learned-29ae)** — Score: 3
-  `dotnet` `csharp` `testing` `aspnetcore`
-- **[Verifying the payment signature isn't enough. I also check the amount.](https://dev.to/naheel0/verifying-the-payment-signature-isnt-enough-i-also-check-the-amount-4m4d)** — Score: 1
-  `dotnet` `csharp` `react` `showdev`
-- **[Amit Got Stuck in a Queue: Duplicate Detection Was On, the Card Was Charged Twice](https://dev.to/aiwisdomdev/amit-got-stuck-in-a-queue-duplicate-detection-was-on-the-card-was-charged-twice-2npm)** — Score: 0
-  `systemdesign` `azure` `dotnet` `architecture`
-- **[How I measured whether my MCP server finds the right answer](https://dev.to/simonzhao/how-i-measured-whether-my-mcp-server-finds-the-right-answer-5fhd)** — Score: 0
+- **[C# FFI, conectando con el mundo exterior](https://dev.to/baltasarq/c-ffi-conectando-con-el-mundo-exterior-1c2h)** — Score: 5
+  `spanish` `ffi` `csharp` `c`
+- **[Claude config: writing about my rules exposed six inconsistencies](https://dev.to/angelodotnet/claude-config-writing-about-my-rules-exposed-six-inconsistencies-8md)** — Score: 2
+  `ai` `claudecode` `dotnet` `angular`
+- **[The Null-Conditional Assignment That Swallowed My Side Effect](https://dev.to/ssukhpinder/the-null-conditional-assignment-that-swallowed-my-side-effect-2gg2)** — Score: 1
+  `csharp` `dotnet` `programming` `webdev`
+- **[An antivirus that reports nothing to anyone: building Rempart, a 100% local antivirus for Windows](https://dev.to/rempart/an-antivirus-that-reports-nothing-to-anyone-building-rempart-a-100-local-antivirus-for-windows-2b1i)** — Score: 1
+  `showdev` `opensource` `security` `dotnet`
+- **[Per-request cost caps, and what happens at the cap](https://dev.to/mdshafiuddinshajib/per-request-cost-caps-and-what-happens-at-the-cap-f23)** — Score: 1
+  `ai` `llm` `dotnet` `architecture`
+- **[One Default Made IndexOf Six Times Slower](https://dev.to/ssukhpinder/one-default-made-indexof-six-times-slower-7jf)** — Score: 0
+  `csharp` `dotnet` `programming` `webdev`
+- **[I built a software KVM for Windows: input hooks, edge crossing, keyboard layouts and a 6-digit pairing code](https://dev.to/samrowan_pq/i-built-a-software-kvm-for-windows-input-hooks-edge-crossing-keyboard-layouts-and-a-6-digit-1hk9)** — Score: 0
+  `csharp` `dotnet` `windows` `security`
+- **[Putting 10,000 orders through Azure Service Bus and Functions](https://dev.to/szymon_roek_04933f670404/putting-10000-orders-through-azure-service-bus-and-functions-769)** — Score: 0
+  `azure` `dotnet` `serverless` `performance`
+- **[Flutter, React Native, Ionic, KMP, MAUI: I Looked at the Data So You Can Stop Arguing](https://dev.to/roubachof/flutter-react-native-ionic-kmp-maui-i-looked-at-the-data-so-you-can-stop-arguing-al1)** — Score: 0
+  `flutter` `reactnative` `kotlin` `dotnet`
+- **[Hybrid search didn't beat embeddings on my MCP server](https://dev.to/simonzhao/hybrid-search-didnt-beat-embeddings-on-my-mcp-server-1o88)** — Score: 0
   `mcp` `csharp` `dotnet` `ai`
-- **[MQTT Explained: Why AI Agents Need an Event Bus](https://dev.to/romainod/mqtt-explained-why-ai-agents-need-an-event-bus-c4d)** — Score: 0
-  `ai` `mqtt` `dotnet` `eventdriven`
-- **[Your checkout page is now a legal requirement: accessibility tests for ASP.NET Core with Playwright and axe](https://dev.to/matt_the_coder/your-checkout-page-is-now-a-legal-requirement-accessibility-tests-for-aspnet-core-with-playwright-2d4e)** — Score: 0
-  `dotnet` `aspnetcore` `a11y` `testing`
-- **[What broke when my browser trucking game hit ~1.2M deliveries a day on a 2 vCPU server](https://dev.to/fatihkurtl/what-broke-when-my-browser-trucking-game-hit-12m-deliveries-a-day-on-a-2-vcpu-server-55pj)** — Score: 0
-  `postgres` `dotnet` `gamedev` `devops`
-- **[Spot the Bug: N+1 queries: count your database calls, not your lines](https://dev.to/theconklingroup/spot-the-bug-n1-queries-count-your-database-calls-not-your-lines-13hh)** — Score: 0
-  `dotnet` `csharp` `sql` `efcore`
-- **[From Fixing Issues to Contributing to .NET Runtime: My Open Source Journey](https://dev.to/skydevlab/from-fixing-issues-to-contributing-to-net-runtime-my-open-source-journey-1fmj)** — Score: 0
-  `dotnet` `opensource` `csharp` `programming`
-- **[Both webhooks parsed. Was the payment captured?](https://dev.to/pouria_jamali/both-webhooks-parsed-was-the-payment-captured-10k2)** — Score: 0
-  `dotnet` `testing` `architecture` `microservices`
-- **[Multi-Tenant ASP.NET Core on .NET 10: A Practical Guide](https://dev.to/kidchenko/multi-tenant-aspnet-core-on-net-10-a-practical-guide-1ci)** — Score: 0
-  `dotnet` `aspnet` `csharp` `database`
-- **[How I read Windows data usage from SRUM for a tiny desktop widget](https://dev.to/islam_mohamed_a3b21a96080/how-i-read-windows-data-usage-from-srum-for-a-tiny-desktop-widget-2ci1)** — Score: 0
-  `windows` `csharp` `dotnet` `showdev`
-- **[A MassTransit message failed on RabbitMQ: where it went and how to read it](https://dev.to/queuehunter/a-masstransit-message-failed-on-rabbitmq-where-it-went-and-how-to-read-it-2dgp)** — Score: 0
-  `rabbitmq` `dotnet` `csharp` `debugging`
-- **[How I Built a Free Pre-Import B2B CSV Hygiene Checker in .NET 10 & Angular](https://dev.to/mhmdahsan/how-i-built-a-free-pre-import-b2b-csv-hygiene-checker-in-net-10-angular-22i1)** — Score: 0
-  `dotnet` `csharp` `angular` `dataengineering`
-- **[I built a project health check for Unity. Then my own process broke it for 29 hours.](https://dev.to/hetianstudio/i-built-a-project-health-check-for-unity-then-my-own-process-broke-it-for-29-hours-3jkm)** — Score: 0
-  `unity3d` `gamedev` `csharp`
+- **[OpenAPI Contract Tests in .NET: Catch Breaking API Changes](https://dev.to/martin_oehlert/openapi-contract-tests-in-net-catch-breaking-api-changes-57be)** — Score: 0
+  `azure` `dotnet` `testing` `api`
+- **[Pasting text into any Windows app without wrecking the user's clipboard](https://dev.to/pineshortcut/pasting-text-into-any-windows-app-without-wrecking-the-users-clipboard-2bdn)** — Score: 0
+  `windows` `csharp` `showdev` `productivity`
+- **[Thai text that nobody could read: fixing small TextMesh Pro labels in a 16-language Unity mobile game](https://dev.to/ancoachstudio/thai-text-that-nobody-could-read-fixing-small-textmesh-pro-labels-in-a-16-language-unity-mobile-3ae6)** — Score: 0
+  `unity3d` `gamedev` `csharp` `mobile`
+- **[Local 24B as Corrector & Verifier Under a Senior Cloud Supervisor: 3-Tier Game AI + Zero-Restart Unity/Mono C# Hot-Reload](https://dev.to/lancer0076/local-24b-as-corrector-verifier-under-a-senior-cloud-supervisor-3-tier-game-ai-zero-restart-5gkj)** — Score: 0
+  `csharp` `unity3d` `gamedev` `ai`
+- **[Why "Keeping the Code Private" Is No Longer a Moat — And the Architecture Behind Our MIT .NET 10 Platform](https://dev.to/aclcore/why-keeping-the-code-private-is-no-longer-a-moat-and-the-architecture-behind-our-mit-net-10-1nee)** — Score: 0
+  `dotnet` `csharp` `opensource` `architecture`
+- **[Chroma Key and a Virtual Set in C#: Key a Green Screen Over a Live Video Mix](https://dev.to/roman_miniailovvisiofor/chroma-key-and-a-virtual-set-in-c-key-a-green-screen-over-a-live-video-mix-3jbg)** — Score: 0
+  `csharp` `dotnet` `video` `tutorial`
 
