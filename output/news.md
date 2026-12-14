@@ -1,114 +1,112 @@
 ﻿# Tech News Report
 
-> Gerado em: 13/12/2026 00:47 UTC | Total: 52 artigos
+> Gerado em: 14/12/2026 00:25 UTC | Total: 51 artigos
 
 ## Hacker News
 
-- **[Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)** — Score: 889
-  `security` `career`
-- **[How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)** — Score: 638
-  `Another`
-- **[The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)** — Score: 468
+- **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** — Score: 718
   `science`
-- **[MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)** — Score: 266
-  `security` `linux`
-- **[TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)** — Score: 258
-  `hardware` `games`
-- **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** — Score: 240
-  `science` `debugging`
-- **[Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)** — Score: 209
-  `opensource` `webdev`
-- **[Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)** — Score: 144
-  `security` `devops` `opensource`
-- **[Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)** — Score: 135
-  `hardware` `opensource`
-- **[OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)** — Score: 106
+- **[Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)** — Score: 383
+  `Another`
+- **[First steps on a new server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)** — Score: 377
+  `devops` `linux` `cloud`
+- **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** — Score: 376
+  `ai` `security`
+- **[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)** — Score: 312
   `ai`
-- **[Show HN: No Slop UI](https://no-slop-ui.dev/)** — Score: 97
-  `frontend` `webdev`
-- **[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)** — Score: 93
-  `ai` `science`
-- **[Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)** — Score: 93
-  `games`
-- **[Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)** — Score: 75
-  `hardware` `robotics`
-- **[Cat Petting Simulator](https://pet-the-cat.pages.dev/)** — Score: 71
-  `games`
-- **[Show HN: Turning an old iPad into an always-on wall dashboard](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html)** — Score: 69
-  `hardware` `mobile` `webdev`
-- **[Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html)** — Score: 63
-  `security` `hardware`
-- **[A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)** — Score: 62
+- **[Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)** — Score: 300
+  `linux` `hardware` `opensource`
+- **[I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)** — Score: 286
+  `games` `robotics`
+- **[Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)** — Score: 244
+  `science` `hardware`
+- **[Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)** — Score: 238
+  `ai` `opensource` `architecture`
+- **[The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)** — Score: 203
+  `mobile` `security` `ai`
+- **[Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)** — Score: 156
+  `rust` `architecture`
+- **[Global Azure Outage](https://azure.status.microsoft/en-us/status)** — Score: 152
+  `cloud` `microsoft` `devops`
+- **[Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)** — Score: 151
+  `mobile` `cloud`
+- **[Consider the Lobster (2004) [pdf]](https://www.columbia.edu/~col8/lobsterarticle.pdf)** — Score: 106
   `Another`
-- **[Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)** — Score: 57
-  `hardware` `robotics` `opensource`
-- **[Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)** — Score: 34
+- **[Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)** — Score: 84
+  `ai` `debugging`
+- **[Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)** — Score: 81
+  `hardware` `mobile`
+- **[A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)** — Score: 76
   `Another`
-- **[Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)** — Score: 28
-  `linux` `hardware`
-- **[BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)** — Score: 25
-  `hardware` `robotics`
-- **[Building a 3″ 1S Toothpick FPV Drone](https://www.jakobmaier.at/posts/3-inch-toothpick-drone/)** — Score: 24
-  `hardware` `robotics`
-- **[Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)** — Score: 22
+- **[A Language for Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)** — Score: 63
+  `Another`
+- **[Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026](https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/)** — Score: 62
+  `linux` `database` `architecture`
+- **[Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)** — Score: 57
   `science`
-- **[The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)** — Score: 15
-  `career`
-- **[How I spent 20 months making an ultra-cheap SLAM camera](https://mightycamera.com/story)** — Score: 5
-  `robotics` `hardware`
-- **[Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)** — Score: 5
-  `webdev` `frontend`
-- **[Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)** — Score: 3
-  `games`
+- **[An FSK radio on a tiny open-source chip](https://zerotoasiccourse.com/fsk-radio/)** — Score: 57
+  `hardware` `robotics` `opensource`
+- **[The first week of 23/5 overnight trading](https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading)** — Score: 30
+  `Another`
+- **[Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)** — Score: 24
+  `career` `linux`
+- **[TldrTLS: TLS in Plain English](https://tldrtls.com/)** — Score: 19
+  `security`
+- **[OpenDNS Service Unavailable to Users in Belgium](https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519)** — Score: 17
+  `security` `webdev`
+- **[Show HN: Factorio-Like with Unreliable Components](https://think-twice.me/public/rely/beta/)** — Score: 5
+  `games` `architecture` `opensource`
+- **[Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036)** — Score: 1
+  `ai` `career`
 
 ## Dev.to
 
-- **[I let an AI agent into my ERP's accounting. It couldn't move money without a human saying yes.](https://dev.to/elliot_brenya/i-let-an-ai-agent-into-my-erps-accounting-it-couldnt-move-money-without-a-human-saying-yes-38op)** — Score: 11
-  `ai` `python` `opensource` `security`
-- **[The Determinism Report: Three Runs, One Table, Zero Vibes](https://dev.to/debashish_ghosal/the-determinism-report-three-runs-one-table-zero-vibes-5fdl)** — Score: 9
-  `discuss` `ai` `sdlc` `testing`
-- **[I Added a Blacklisted Visitor. The Turnstile Still Opened](https://dev.to/umerfarooqofficial/i-added-a-blacklisted-visitor-the-turnstile-still-opened-djd)** — Score: 7
-  `csharp` `dotnet` `csadvent` `programming`
-- **[Day 2 of sharing projects I've made: I put an interview guide teleprompter in my MacBook's notch, say hello to "Peeka" 🦋](https://dev.to/darshsoni/day-2-of-sharing-projects-ive-made-i-put-an-interview-guide-teleprompter-in-my-macbooks-notch-5009)** — Score: 7
-  `ai` `buildinpublic` `showdev` `tools`
-- **[DocuMind: a PDF Q&A app with verifiable citations (FastAPI, LangChain, Gemini, RAGAS, React and Expo)](https://dev.to/aassabhiba/documind-a-pdf-qa-app-with-verifiable-citations-fastapi-langchain-gemini-ragas-react-and-48m0)** — Score: 7
-  `ai` `rag` `python` `langchain`
-- **[Make the agent use the existing Context Menu, not a homemade right-click panel](https://dev.to/sherotree/make-the-agent-use-the-existing-context-menu-not-a-homemade-right-click-panel-6jp)** — Score: 5
-  `frontend` `react` `a11y` `ai`
-- **[My Guard Flagged 52 of 72 Honest Requests. It Didn't Know Who Was Asking](https://dev.to/p0rt/my-guard-flagged-52-of-72-honest-requests-it-didnt-know-who-was-asking-1pmj)** — Score: 2
-  `devchallenge` `sentrychallenge` `ai` `agents`
-- **[Five Questions for Putting an LLM in Production](https://dev.to/tomerbendavid/five-questions-for-putting-an-llm-in-production-3hcp)** — Score: 2
-  `ai` `llm` `machinelearning` `mlops`
-- **[Half my runtime was components the page never uses](https://dev.to/edgarmesquita_rj/half-my-runtime-was-components-the-page-never-uses-3ejp)** — Score: 1
-  `dotnet` `csharp` `webdev` `opensource`
-- **[My Handler Test Ran 200x Faster Without a Server](https://dev.to/ssukhpinder/my-handler-test-ran-200x-faster-without-a-server-4dml)** — Score: 0
-  `aspnetcore` `dotnet` `csharp` `webdev`
-- **[A Stopwatch Per Item Allocated 381 MB to Measure Nothing](https://dev.to/ssukhpinder/a-stopwatch-per-item-allocated-381-mb-to-measure-nothing-1jnn)** — Score: 0
+- **[The Keynote Had Me at Hello](https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk)** — Score: 38
+  `ai` `google` `agents` `discuss`
+- **[Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30)** — Score: 37
+  `blender` `ai` `devops` `showdev`
+- **[NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk)** — Score: 29
+  `ai` `machinelearning` `deeplearning` `research`
+- **[Why my QA agent says INVALID when the tests pass, and what it caught](https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f)** — Score: 14
+  `ai` `testing` `programming` `automation`
+- **[Why a 30-60-90 Day Rollout Beats a $1.5M Big-Bang Platform](https://dev.to/debashish_ghosal/why-a-30-60-90-day-rollout-beats-a-15m-big-bang-platform-246k)** — Score: 13
+  `discuss` `ai` `productivity` `career`
+- **[Building a DSL-Powered API Testing Engine with Node.js: Six Months of Exploration](https://dev.to/nishikantaray/building-a-dsl-powered-api-testing-engine-with-nodejs-six-months-of-exploration-2lej)** — Score: 11
+  `ai` `dsl` `automation` `productivity`
+- **[I Built a Free AI Designer That Puts Giant Type Behind Your Head. It's Open Source and Runs in Claude](https://dev.to/elliot_brenya/i-built-a-free-ai-designer-that-puts-giant-type-behind-your-head-its-open-source-and-runs-in-4kni)** — Score: 8
+  `ai` `typescript` `mcp` `opensource`
+- **[Accessibility engine benchmark: 7 engines against 209 W3C cases published](https://dev.to/kinti/accessibility-engine-benchmark-7-engines-against-209-w3c-cases-published-1nk9)** — Score: 6
+  `a11y` `ai` `webdev` `benchmark`
+- **[I asked my AI agent for headings. It replied "Thank you for sharing."](https://dev.to/thevediwho/i-asked-my-ai-agent-for-headings-it-replied-thank-you-for-sharing-3j4l)** — Score: 3
+  `devchallenge` `sentrychallenge` `ai` `python`
+- **[693 MB to Match a Dozen Feature Flags](https://dev.to/ssukhpinder/693-mb-to-match-a-dozen-feature-flags-4ddd)** — Score: 1
   `csharp` `dotnet` `programming` `webdev`
-- **[Why EF Core’s SQLite Provider Skipped the First Four Characters of “abcdef”](https://dev.to/harsh_varudkar/why-ef-cores-sqlite-provider-skipped-the-first-four-characters-of-abcdef-1l8n)** — Score: 0
-  `dotnet` `efcore` `sqlite` `opensource`
-- **[De una pregunta en español a SQL seguro: construí un chatbot que consulta y modifica PostgreSQL con Gemini](https://dev.to/keylalopezz/de-una-pregunta-en-espanol-a-sql-seguro-construi-un-chatbot-que-consulta-y-modifica-postgresql-con-1g4l)** — Score: 0
-  `postgres` `ai` `sql` `dotnet`
-- **[Hybrid search came second twice, and still won](https://dev.to/simonzhao/hybrid-search-came-second-twice-and-still-won-48g9)** — Score: 0
-  `mcp` `csharp` `dotnet` `ai`
-- **[6–10x+ Faster Than AutoMapper With Direct Assignment in C# — Watch Them Race Live in Grafana](https://dev.to/mehmetyoldas/6-10x-faster-than-automapper-with-direct-assignment-in-c-watch-them-race-live-in-grafana-1pcd)** — Score: 0
-  `roslyn` `dotnet` `csharp` `performance`
-- **[Before we move Streetcode to .NET 10, I built the safety net](https://dev.to/oleksandr_devops/before-we-move-streetcode-to-net-10-i-built-the-safety-net-hi8)** — Score: 0
-  `devops` `dotnet` `aws` `ansible`
-- **[Safe Text-to-SQL in .NET: Validating AI Queries Before Execution](https://dev.to/gfrails/safe-text-to-sql-in-net-validating-ai-generated-t-sql-before-it-reaches-sql-server-3hhk)** — Score: 0
-  `dotnet` `csharp` `sqlserver` `ai`
-- **[Why a Discarded Polly Pipeline Could Still Reload](https://dev.to/harsh_varudkar/why-a-discarded-polly-pipeline-could-still-reload-57e3)** — Score: 0
-  `dotnet` `csharp` `concurrency` `opensource`
-- **[Making the compiler enforce C# standards in Azure Functions](https://dev.to/szymon_roek_04933f670404/making-the-compiler-enforce-c-standards-in-azure-functions-1ngi)** — Score: 0
-  `dotnet` `csharp` `azure` `codequality`
-- **[REPR in Action: Building a Real-Time Chat App Without SignalR (Part 1)](https://dev.to/randylahey/repr-in-action-building-a-real-time-chat-app-without-signalr-part-1-jl8)** — Score: 0
-  `csharp` `websocket`
-- **[Governing AI Agent Tool Calls in .NET](https://dev.to/gfrails/governing-ai-agent-tool-calls-in-net-5f6l)** — Score: 0
+- **[640 MB of Logs I Never Printed](https://dev.to/ssukhpinder/640-mb-of-logs-i-never-printed-46m3)** — Score: 1
+  `csharp` `dotnet` `programming` `webdev`
+- **[Agente de IA no WhatsApp com .NET: o guia completo, do webhook à produção](https://dev.to/hgmauri/agente-de-ia-no-whatsapp-com-net-o-guia-completo-do-webhook-a-producao-1mll)** — Score: 0
+  `dotnet` `ai` `whatsapp` `csharp`
+- **[MVC: What It Is and How It Works](https://dev.to/adrianbailador/mvc-what-it-is-and-how-it-works-2647)** — Score: 0
+  `dotnet` `csharp` `architecture` `productivity`
+- **[How to embed Power BI reports in a .NET 10 app with row-level security (App Owns Data)](https://dev.to/nuno_andr_df8dc43f16f8b4/how-to-embed-power-bi-reports-in-a-net-10-app-with-row-level-security-app-owns-data-5lp)** — Score: 0
+  `powerbi` `dotnet` `csharp` `azure`
+- **[Seu menu WPF abre à esquerda do botão? Confira o MenuDropAlignment](https://dev.to/guih/seu-menu-wpf-abre-a-esquerda-do-botao-confira-o-menudropalignment-1ajd)** — Score: 0
+  `csharp` `dotnet` `wpf` `windows`
+- **[Step away from your AI agent without hiding its progress: a see-through screen cover unlocked by Windows Hello](https://dev.to/guih/step-away-from-your-ai-agent-without-hiding-its-progress-a-see-through-screen-cover-unlocked-by-4nnl)** — Score: 0
+  `windows` `dotnet` `avalonia` `productivity`
+- **[Multi-Camera Switcher in C# .NET: NDI, RTSP and DeckLink Cameras, a Multiview and SDI Output](https://dev.to/roman_miniailovvisiofor/multi-camera-switcher-in-c-net-ndi-rtsp-and-decklink-cameras-a-multiview-and-sdi-output-4gcg)** — Score: 0
+  `csharp` `dotnet` `video` `tutorial`
+- **[Sair da mesa sem esconder o progresso do seu agente de IA: uma capa transparente destravada com Windows Hello](https://dev.to/guih/sair-da-mesa-sem-esconder-o-progresso-do-seu-agente-de-ia-uma-capa-transparente-destravada-com-5gka)** — Score: 0
+  `windows` `dotnet` `avalonia` `productivity`
+- **[Securing an End-to-End AI Refund Agent in C# with DataFence](https://dev.to/gfrails/securing-an-end-to-end-ai-refund-agent-in-c-with-datafence-7gh)** — Score: 0
   `dotnet` `csharp` `ai` `security`
-- **[The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us](https://dev.to/copyleftdev/the-cognitive-reallocation-hypothesis-when-machines-learn-to-think-with-us-m6)** — Score: 0
-  `ai` `programming` `career` `discuss`
-- **[Your AI Agent Lives in the Terminal. Make It a Good One.](https://dev.to/pavlosisaris/your-ai-agent-lives-in-the-terminal-make-it-a-good-one-1mfj)** — Score: 0
-  `linux` `zsh` `productivity` `ai`
-- **[Claude Code Auto Mode: why .claudeignore fails and how to lock it](https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0)** — Score: 0
-  `ai` `security` `programming` `devops`
+- **[A Windows tweak meant to hide News and Interests turned it back on: ShellFeedsTaskbarViewMode is 0, 1 or 2](https://dev.to/guih/a-windows-tweak-meant-to-hide-news-and-interests-turned-it-back-on-shellfeedstaskbarviewmode-is-0-3720)** — Score: 0
+  `windows` `csharp` `opensource` `registry`
+- **[Your WPF menu opens to the left of its button? Check MenuDropAlignment](https://dev.to/guih/your-wpf-menu-opens-to-the-left-of-its-button-check-menudropalignment-1lde)** — Score: 0
+  `csharp` `dotnet` `wpf` `windows`
+- **[From Repository Checks to Automated Fixes: Building RepoMedic with C#](https://dev.to/2bytes/from-repository-checks-to-automated-fixes-building-repomedic-with-c-1k7c)** — Score: 0
+  `csharp` `dotnet` `opensource` `github`
+- **[Protecting the Embedded Public Key and License Check from Patching](https://dev.to/permitcore/protecting-the-embedded-public-key-and-license-check-from-patching-1ofo)** — Score: 0
+  `security` `dotnet` `csharp` `python`
+- **[Learning From the Agent's Work: A Review-of-Work Skill](https://dev.to/bob-fornal/learning-from-the-agents-work-a-review-of-work-skill-384j)** — Score: 0
+  `ai` `claude` `mentoring` `beginners`
 
