@@ -1,100 +1,106 @@
 ﻿# Tech News Report
 
-> Gerado em: 15/12/2026 05:59 UTC | Total: 45 artigos
+> Gerado em: 16/12/2026 04:01 UTC | Total: 48 artigos
 
 ## Hacker News
 
-- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** — Score: 2020
-  `ai`
-- **[Skydive](https://openai.com/index/meet-skydive/)** — Score: 1264
-  `Another`
-- **[Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)** — Score: 758
-  `Another`
-- **[HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)** — Score: 600
-  `devops` `cloud` `security`
-- **[Gemini Agent](https://gemini.google/overview/agent/)** — Score: 487
-  `ai`
-- **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** — Score: 393
-  `ai`
-- **[No home](https://ethanmarcotte.com/wrote/no-home/)** — Score: 384
-  `Another`
-- **[I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)** — Score: 316
-  `debugging` `performance`
-- **[Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)** — Score: 302
-  `architecture` `career`
-- **[Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)** — Score: 281
-  `cloud` `microsoft`
-- **[MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)** — Score: 259
-  `hardware` `security`
-- **[I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)** — Score: 245
+- **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** — Score: 1891
+  `security` `mobile`
+- **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** — Score: 663
+  `robotics` `opensource`
+- **[We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)** — Score: 452
+  `ai` `opensource` `career`
+- **[Go Contributions in the LLM Era](https://go.dev/blog/llm-era)** — Score: 356
+  `go` `ai`
+- **[Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)** — Score: 347
   `security`
-- **[US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)** — Score: 242
-  `security` `csharp`
-- **[Simulating iOS and Android](https://peachsim.com/why)** — Score: 187
-  `mobile`
-- **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** — Score: 183
-  `opensource` `ai` `devops`
-- **[Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)** — Score: 177
-  `security`
-- **[NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)** — Score: 155
-  `science`
-- **[Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)** — Score: 145
+- **[Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)** — Score: 304
+  `testing` `hardware`
+- **[Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)** — Score: 264
   `ai`
-- **[LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)** — Score: 90
-  `ai` `python`
-- **[Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)** — Score: 76
-  `ai` `science`
-- **[How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)** — Score: 65
-  `security` `webdev`
-- **[Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)** — Score: 55
+- **[ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)** — Score: 218
   `opensource`
-- **[Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)** — Score: 55
-  `architecture` `cloud` `webdev`
-- **[360-JEPA: Latent Prediction Is All You Need (2026)](https://deepcybo-physai.github.io/360-JEPA/)** — Score: 50
-  `ai` `science`
-- **[A man who tastes 50 types of cheese a day](https://www.bbc.com/news/articles/ckvg2zlezq97o)** — Score: 36
+- **[The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)** — Score: 175
+  `go` `backend` `performance`
+- **[Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)** — Score: 173
   `Another`
-- **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** — Score: 26
-  `ai` `backend`
-- **[Go talks catalog: Explore Go conference talks](https://talks.antonz.org/)** — Score: 21
-  `go`
-- **[Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)** — Score: 9
-  `hardware` `mobile`
-- **[Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)** — Score: 9
-  `csharp` `security` `backend`
+- **[Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)** — Score: 156
+  `Another`
+- **[Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)** — Score: 152
+  `performance` `cpp`
+- **[Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)** — Score: 120
+  `games` `mobile`
+- **[AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)** — Score: 119
+  `ai` `cloud`
+- **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — Score: 119
+  `rust` `opensource` `hardware`
+- **[This weight does not spark joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)** — Score: 118
+  `Another`
+- **[Why scientists can't recreate the sound of Stradivarius violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)** — Score: 89
+  `science`
+- **[Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)** — Score: 84
+  `ai`
+- **[Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)** — Score: 79
+  `Another`
+- **[I found a bird in Gaussian primes](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)** — Score: 72
+  `science`
+- **[Why devs shouldn't concatenate translated strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)** — Score: 67
+  `frontend` `webdev`
+- **[Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)** — Score: 63
+  `Another`
+- **[Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)** — Score: 53
+  `hardware` `science`
+- **[Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)** — Score: 39
+  `ai` `performance`
+- **[AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)** — Score: 30
+  `ai` `security`
+- **[Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/)** — Score: 7
+  `hardware`
+- **[Understanding the limits of Python function inspection](https://dhruvahuja.me/posts/python-function-inspection/)** — Score: 7
+  `python` `backend`
 
 ## Dev.to
 
-- **[Reinventing the Wheel: Building a Vector Database from Scratch in C#](https://dev.to/angelobelchior/reinventing-the-wheel-building-a-vector-database-from-scratch-in-c-49dg)** — Score: 5
-  `ai` `llm` `machinelearning` `dotnet`
-- **[Reinventando a Roda: criando um banco vetorial do zero em C#](https://dev.to/angelobelchior/reinventando-a-roda-criando-um-banco-vetorial-do-zero-em-c-4dj0)** — Score: 5
-  `ai` `dotnet` `machinelearning` `llm`
-- **[I accidentally started an open-source org. No customers, no revenue but I have a half decent logo](https://dev.to/stphnwlsh/i-accidentally-started-an-open-source-org-no-customers-no-revenue-but-i-have-a-half-decent-logo-3f4f)** — Score: 3
-  `dotnet` `api` `csharp` `opensource`
-- **[I Copied Ten Million Ints Twenty-Three Times to Store Them Once](https://dev.to/ssukhpinder/i-copied-ten-million-ints-twenty-three-times-to-store-them-once-3a2f)** — Score: 1
+- **[The Third Cup: My AI Fixed the Test by Skipping It](https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5)** — Score: 61
+  `ai` `programming` `beginners` `discuss`
+- **[How to Check Ansible Playbooks Safely Before Production with the Exastro Dry Run](https://dev.to/exastro_comm/how-to-check-ansible-playbooks-safely-before-production-with-the-exastro-dry-run-n5c)** — Score: 39
+  `exastro` `ansible` `ai` `automation`
+- **[Works as Designed: Discarding Too Much of a CSS Rule](https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o)** — Score: 27
+  `webdev` `todayilearned` `css` `ai`
+- **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — Score: 24
+  `aws` `security` `ai` `devops`
+- **[Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One](https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0)** — Score: 24
+  `ai` `security` `discuss` `agents`
+- **[Building a Software Factory: Full Tutorial](https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd)** — Score: 22
+  `ai` `python` `langchain` `tutorial`
+- **[Bifrost MCP Server: Managing an AI gateway using Claude](https://dev.to/envitab/bifrost-mcp-server-managing-an-ai-gateway-using-claude-1ecn)** — Score: 16
+  `mcp` `ai` `devops` `claude`
+- **[Why my documenter agent starts from the diff, then checks its own draft](https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm)** — Score: 8
+  `ai` `agents` `documentation` `automation`
+- **[A Visual Guide to Query-Aware Filtered Vector Search & Semantic Recall on AlloyDB Express & SCaNN](https://dev.to/gde/a-visual-guide-to-query-aware-filtered-vector-search-semantic-recall-on-alloydb-express-scann-f4p)** — Score: 7
+  `googlecloud` `postgres` `ai` `vectorsearch`
+- **[The Job Listing Was Fake. The Interviewer Was AI. The Scam Was Real](https://dev.to/faraz_farhan_83ed23a154a2/the-job-listing-was-fake-the-interviewer-was-ai-the-scam-was-real-80e)** — Score: 3
+  `ai` `cybersecurity` `jobs` `scams`
+- **[CodeTown: I turned a C# codebase into a 3D city with Roslyn and Three.js](https://dev.to/omerozkurt/codetown-i-turned-a-c-codebase-into-a-3d-city-with-roslyn-and-threejs-54on)** — Score: 0
+  `csharp` `dotnet` `threejs` `visualization`
+- **[The outbox pattern in .NET without a framework (and the 3 bugs it prevents)](https://dev.to/hng_dngquang_3291dac4/the-outbox-pattern-in-net-without-a-framework-and-the-3-bugs-it-prevents-1c37)** — Score: 0
+  `dotnet` `csharp` `kafka` `postgres`
+- **[An Initializer Slipped -7 Past My Setter](https://dev.to/ssukhpinder/an-initializer-slipped-7-past-my-setter-30e6)** — Score: 0
   `csharp` `dotnet` `programming` `webdev`
-- **[I Allocated 134 MB to Build a 58 MB Lookup](https://dev.to/ssukhpinder/i-allocated-134-mb-to-build-a-58-mb-lookup-4nhh)** — Score: 1
+- **[I Allocated 682 MB of Tasks on a Path That Never Went Async](https://dev.to/ssukhpinder/i-allocated-682-mb-of-tasks-on-a-path-that-never-went-async-lj0)** — Score: 0
   `csharp` `dotnet` `programming` `webdev`
-- **[Two small fixes in other people's .NET projects, and why each bug survived](https://dev.to/ahmed_manai/two-small-fixes-in-other-peoples-net-projects-and-why-each-bug-survived-hd3)** — Score: 1
-  `dotnet` `opensource` `ai` `testing`
-- **[Before Shopify enforces an IP allowlist on your .NET custom app, give it one known outbound address on Azure](https://dev.to/tayyab_hafiz_dev_0/before-shopify-enforces-an-ip-allowlist-on-your-net-custom-app-give-it-one-known-outbound-address-3ea6)** — Score: 1
-  `azure` `backend` `cloud` `dotnet`
-- **[The id is a question, not an answer: fixing IDOR in ASP.NET Core minimal APIs](https://dev.to/matt_the_coder/the-id-is-a-question-not-an-answer-fixing-idor-in-aspnet-core-minimal-apis-gdc)** — Score: 0
-  `dotnet` `csharp` `security` `aspnetcore`
-- **[Azure Bicep, Graph Resilience, Foundry Routing, Containers, and Agents](https://dev.to/karleeov/azure-bicep-graph-resilience-foundry-routing-containers-and-agents-5akc)** — Score: 0
-  `azure` `dotnet` `ai` `devops`
-- **[What my software factory built: 35 libraries, from a database engine to a game engine](https://dev.to/recursiveai/what-my-software-factory-built-35-libraries-from-a-database-engine-to-a-game-engine-351p)** — Score: 0
-  `ai` `dotnet` `opensource` `agents`
-- **[Health Bars for Hundreds of Enemies in Unity: uGUI Canvas Partitioning vs. Shader and GPU Instancing](https://dev.to/toanlb_dev/health-bars-for-hundreds-of-enemies-in-unity-ugui-canvas-partitioning-vs-shader-and-gpu-instancing-57no)** — Score: 0
-  `unity3d` `gamedev` `csharp` `ui`
-- **[Why a Dapper query missed Kyiv even though it passed the right parameter](https://dev.to/tyb0d/why-a-dapper-query-missed-kyiv-even-though-it-passed-the-right-parameter-4h90)** — Score: 0
-  `dotnet` `csharp` `sql` `sqlite`
-- **[Building onepdf-csharp with a team of AI agents](https://dev.to/recursiveai/building-onepdf-csharp-with-a-team-of-ai-agents-5ff1)** — Score: 0
-  `dotnet` `csharp` `pdf` `ai`
-- **[ScriptPorter Unilang v2.0 — A Symbolic Programming Language & Windows IDE.](https://dev.to/atk_alex/scriptporter-unilang-v20-a-symbolic-programming-language-windows-ide-1bia)** — Score: 0
-  `programming` `microsoft` `csharp` `javascript`
+- **[Blocked by CORS Policy: Fixing It on ASP.NET Core and IIS](https://dev.to/kausarraza/blocked-by-cors-policy-fixing-it-on-aspnet-core-and-iis-cja)** — Score: 0
+  `webdev` `dotnet` `iis` `cors`
+- **[Building a production-ready MCP server in .NET](https://dev.to/velkumar_santhanaraj_9f8e/building-a-production-ready-mcp-server-in-net-23mb)** — Score: 0
+  `dotnet` `csharp` `ai` `security`
+- **[We re-ran our FastEndpoints vs Minimal API vs Controllers benchmark. The headline didn't hold up.](https://dev.to/codemajestytechllc/we-re-ran-our-fastendpoints-vs-minimal-api-vs-controllers-benchmark-the-headline-didnt-hold-up-29lo)** — Score: 0
+  `dotnet` `csharp` `performance` `webdev`
+- **[When Contains() Gets Complicated: Fixing Generic Type Resolution and Overload Matching in EF Core](https://dev.to/skydevlab/when-contains-gets-complicated-fixing-generic-type-resolution-and-overload-matching-in-ef-core-4p87)** — Score: 0
+  `dotnet` `csharp` `opensource` `entityframework`
 - **[The Phantom 500: Why My ASP.NET Core Health Check Passed But the App Was Dying](https://dev.to/developerimranahmed/the-phantom-500-why-my-aspnet-core-health-check-passed-but-the-app-was-dying-1cp7)** — Score: 0
   `backend` `csharp` `dotnet` `monitoring`
-- **[Channels no .NET: filas, backpressure e cancelamento](https://dev.to/lzocate-li/channels-no-net-filas-backpressure-e-cancelamento-53p8)** — Score: 0
-  `portuguese` `dotnet` `dotnet10` `csharp`
+- **[Convert JSON to C# classes: System.Text.Json vs Newtonsoft attributes](https://dev.to/syed_fahadali/convert-json-to-c-classes-systemtextjson-vs-newtonsoft-attributes-14g2)** — Score: 0
+  `csharp` `dotnet` `json` `webdev`
+- **[The N+1 Query Problem in EF Core: Why Your .NET API Is Slow (and the One-Line Fix)](https://dev.to/winlogictech/the-n1-query-problem-in-ef-core-why-your-net-api-is-slow-and-the-one-line-fix-19ie)** — Score: 0
+  `dotnet` `csharp` `efcore` `performance`
 
