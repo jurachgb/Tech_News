@@ -1,92 +1,88 @@
 ﻿# Tech News Report
 
-> Gerado em: 21/12/2026 18:30 UTC | Total: 41 artigos
+> Gerado em: 22/12/2026 16:25 UTC | Total: 39 artigos
 
 ## Hacker News
 
-- **[Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739)** — Score: 1198
-  `career`
-- **[I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)** — Score: 759
+- **["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)** — Score: 2610
   `ai`
-- **[Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)** — Score: 584
-  `ai` `architecture`
-- **[Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)** — Score: 519
-  `ai` `science`
-- **[OpenAI Voyager](https://openai.com/index/voyager/)** — Score: 403
-  `ai` `python`
-- **[Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)** — Score: 357
-  `rust` `webdev` `opensource`
-- **[Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)** — Score: 352
-  `security` `ai`
-- **[Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)** — Score: 322
-  `science` `architecture`
-- **[Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)** — Score: 284
-  `mobile` `career`
-- **[GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)** — Score: 243
-  `ai` `science`
-- **[Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)** — Score: 241
-  `robotics` `science`
-- **[Pi Roam](https://pi.dev/roam)** — Score: 230
-  `robotics` `hardware`
-- **[Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)** — Score: 194
-  `security` `opensource` `hardware`
-- **[Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)** — Score: 165
-  `opensource` `linux`
-- **[A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)** — Score: 153
+- **[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)** — Score: 1338
+  `ai` `security`
+- **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** — Score: 1262
+  `ai`
+- **[DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)** — Score: 1025
+  `ai` `security`
+- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** — Score: 890
+  `ai` `opensource`
+- **[Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)** — Score: 817
+  `ai`
+- **[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)** — Score: 637
+  `ai`
+- **[Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)** — Score: 369
+  `linux` `hardware`
+- **[Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)** — Score: 285
+  `backend` `cloud` `webdev`
+- **[Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)** — Score: 252
+  `cloud` `backend`
+- **[Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)** — Score: 226
   `science`
-- **[The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)** — Score: 150
-  `ai`
-- **[4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)** — Score: 148
-  `security` `ai`
-- **[Free the Firmware](https://freethefirmware.org/)** — Score: 140
-  `opensource` `hardware` `linux`
-- **[I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)** — Score: 120
+- **[A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)** — Score: 205
+  `science`
+- **[Simulated Violin](https://www.virtu.is/p/simulated-violin)** — Score: 139
+  `games` `science`
+- **[Zotero 11](https://www.zotero.org/blog/zotero-11/)** — Score: 131
+  `opensource`
+- **[A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)** — Score: 81
   `Another`
-- **[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)** — Score: 119
+- **[I'm in Love with the Logo](https://hitogata.neocities.org/Logo)** — Score: 81
+  `Another`
+- **[Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)** — Score: 65
+  `backend` `performance`
+- **[A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)** — Score: 64
+  `ai` `python`
+- **[A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)** — Score: 60
+  `science` `webdev`
+- **[OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/)** — Score: 46
+  `security` `linux` `opensource`
+- **[The Sword Polisher Who Chooses Not to Finish](https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish)** — Score: 39
+  `Another`
+- **[26,435 numbers: how small a neural TTS can get](https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/)** — Score: 24
+  `ai` `python`
+- **[Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)** — Score: 15
+  `opensource` `webdev`
+- **[Quantifier Elimination](https://www.strandmark.net/noquant.html)** — Score: 10
+  `science`
+- **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** — Score: 7
   `ai` `science`
-- **[Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)** — Score: 94
-  `Another`
-- **[Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery](https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html)** — Score: 54
-  `Another`
-- **[Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)** — Score: 47
-  `ai`
-- **[A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html)** — Score: 44
-  `security` `architecture`
-- **[Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)](https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be)** — Score: 34
-  `Another`
-- **[Basic Beep Theory](https://blog.coredump.cx/p/basic-beep-theory)** — Score: 16
-  `hardware`
-- **[Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)** — Score: 13
-  `mobile`
-- **[Show HN: Rumio Assets, the physics layer for SIM-ready objects](https://tryrumio.com/assets)** — Score: 5
-  `games` `architecture`
 
 ## Dev.to
 
-- **[How I Went From 93.6% Failed Requests to Zero in FastJobs](https://dev.to/godwin_oluowho_1029677c27/how-i-went-from-936-failed-requests-to-zero-in-fastjobs-b4)** — Score: 2
-  `dotnet` `opensource` `csharp` `performance`
-- **[I Rebuilt JsonSerializerOptions on Every Call to See If It Still Hurt](https://dev.to/ssukhpinder/i-rebuilt-jsonserializeroptions-on-every-call-to-see-if-it-still-hurt-706)** — Score: 1
+- **[The year my side projects met: 2026 in review](https://dev.to/florianrappl/the-year-my-side-projects-met-2026-in-review-58f3)** — Score: 6
+  `opensource` `dotnet` `ai` `webdev`
+- **[Before adding a vector index to my RAG server, I measured where search time went](https://dev.to/ahmed_manai/before-adding-a-vector-index-to-my-rag-server-i-measured-where-search-time-went-39c2)** — Score: 1
+  `dotnet` `rag` `performance` `sqlite`
+- **[Looking for a Swagger UI or Scalar Alternative for ASP.NET Core?](https://dev.to/anushervon/looking-for-a-swagger-ui-or-scalar-alternative-for-aspnet-core-llm)** — Score: 1
+  `csharp` `opensource` `dotnet` `aspnet`
+- **[Every CSV Line Allocated an Array I Barely Touched](https://dev.to/ssukhpinder/every-csv-line-allocated-an-array-i-barely-touched-2ab5)** — Score: 0
   `csharp` `dotnet` `programming` `webdev`
-- **[Coding is dead, long live the coding!](https://dev.to/pstadnicki/coding-is-dead-long-live-the-coding-501k)** — Score: 1
-  `fsharp` `ai` `functional` `dotnet`
-- **[The Format String I Reparsed Five Million Times](https://dev.to/ssukhpinder/the-format-string-i-reparsed-five-million-times-4b87)** — Score: 1
+- **[The Lock That Quietly Downgraded Itself to Monitor](https://dev.to/ssukhpinder/the-lock-that-quietly-downgraded-itself-to-monitor-1kn3)** — Score: 0
   `csharp` `dotnet` `programming` `webdev`
-- **[Graphic Raycaster and Raycast Target in Unity uGUI: Hidden CPU Overhead and Clean Hit-Testing Architecture](https://dev.to/toanlb_dev/graphic-raycaster-and-raycast-target-in-unity-ugui-hidden-cpu-overhead-and-clean-hit-testing-36hb)** — Score: 1
-  `unity3d` `gamedev` `csharp` `ui`
-- **[I built a C# CMS where plugins hot swap at runtime (no restart, no locked DLLs)](https://dev.to/voidbornlog/i-built-a-c-cms-where-plugins-hot-swap-at-runtime-no-restart-no-locked-dlls-2pj)** — Score: 0
-  `csharp` `dotnet` `opensource` `webdev`
-- **[A public AI demo on Azure for $0: every limit stops instead of billing](https://dev.to/simonzhao/a-public-ai-demo-on-azure-for-0-every-limit-stops-instead-of-billing-66n)** — Score: 0
-  `azure` `dotnet` `ai` `postgres`
-- **[Gzip in .NET 11 and Python: Speed vs. Size](https://dev.to/milliseconds/gzip-in-net-11-and-python-speed-vs-size-2gip)** — Score: 0
-  `dotnet` `csharp` `performance` `python`
+- **[How I Built an EF Core & SQL Server Migration Safety Gate with Roslyn and Microsoft ScriptDom](https://dev.to/pratikcghag/how-i-built-an-ef-core-sql-server-migration-safety-gate-with-roslyn-and-microsoft-scriptdom-5dk9)** — Score: 0
+  `dotnet` `efcore` `sqlserver` `devops`
+- **[Why OBJECT_DEFINITION() String Diffs Lie: Auditing 1-to-N SQL Server Fleet Drift with ScriptDom](https://dev.to/bigmonty/why-objectdefinition-string-diffs-lie-auditing-1-to-n-sql-server-fleet-drift-with-scriptdom-ep6)** — Score: 0
+  `sqlserver` `dotnet` `csharp` `database`
+- **[What Happens at Exactly 12%? Raising "The WHY" Above the Code](https://dev.to/vinh_nguyen_stewie/what-happens-at-exactly-12-raising-the-why-above-the-code-2if5)** — Score: 0
+  `fsharp` `dotnet` `csharp` `architecture`
 - **[Can We Prove AI-Generated Code Is Correct? From Anthropic's Rattle to C#](https://dev.to/venyabrodetskiy/can-we-prove-ai-generated-code-is-correct-from-anthropics-rattle-to-c-4dmi)** — Score: 0
   `dotnet` `csharp` `ai` `testing`
-- **[How to stop one customer (or one agent loop) from blowing up your OpenAI bill in .NET](https://dev.to/ak409/how-to-stop-one-customer-or-one-agent-loop-from-blowing-up-your-openai-bill-in-net-226k)** — Score: 0
-  `dotnet` `ai` `openai` `llm`
-- **[Async Validation in ASP.NET Core 11: Checking the Database Before Your Endpoint Runs](https://dev.to/deepctech/async-validation-in-aspnet-core-11-checking-the-database-before-your-endpoint-runs-2cj3)** — Score: 0
-  `dotnet` `aspnetcore` `csharp` `webdev`
-- **[Game recall is a data problem, not a video problem](https://dev.to/agolho/game-recall-is-a-data-problem-not-a-video-problem-2oke)** — Score: 0
-  `csharp` `unity3d` `gamedev` `architecture`
-- **[The December .NET Patch: 3 Fixes Your Runtime Update Didn't Apply](https://dev.to/winlogictech/the-december-net-patch-3-fixes-your-runtime-update-didnt-apply-553i)** — Score: 0
-  `dotnet` `security` `csharp` `aspnetcore`
+- **[Angular Signals + a .NET Web API: a small, typed pattern for loading data](https://dev.to/growvatech/angular-signals-a-net-web-api-a-small-typed-pattern-for-loading-data-5e8a)** — Score: 0
+  `angular` `dotnet` `typescript` `webdev`
+- **[Turning 30 Days of Sales into a Buying List: Reorder Suggestions in C# and SQL Server](https://dev.to/solverteam_2bfcd15809a73c/turning-30-days-of-sales-into-a-buying-list-reorder-suggestions-in-c-and-sql-server-p90)** — Score: 0
+  `backend` `csharp` `database` `sql`
+- **[Upscale, Denoise and Deblur Video on an NVIDIA RTX GPU in C#](https://dev.to/roman_miniailovvisiofor/upscale-denoise-and-deblur-video-on-an-nvidia-rtx-gpu-in-c-1p2a)** — Score: 0
+  `dotnet` `csharp` `nvidia` `video`
+- **[Migrating Java JXLS 3.x Excel Templates to .NET with Jxls.Net (v3.1.0)](https://dev.to/tadatrolai/migrating-java-jxls-3x-excel-templates-to-net-with-jxlsnet-v310-4b3i)** — Score: 0
+  `dotnet` `csharp` `excel` `opensource`
+- **[EF Core Interceptors: What Each Hook Sees, and What It Misses](https://dev.to/jgomezdev/ef-core-interceptors-what-each-hook-sees-and-what-it-misses-3i2f)** — Score: 0
+  `dotnet` `csharp` `efcore` `postgres`
 

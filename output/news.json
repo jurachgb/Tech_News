@@ -18361,5 +18361,459 @@
         ]
       }
     ]
+  },
+  {
+    "DataNoticia": "2026-12-22T16:25:55.8326625Z",
+    "NumeroArtigos": 39,
+    "Artigo": [
+      {
+        "Titulo": "Linux on Apple Silicon M1-M6",
+        "Url": "https://aurorasilicon.org/",
+        "Fonte": "Hacker News",
+        "Score": 369,
+        "Data": "2026-12-22T16:25:55.7664132Z",
+        "Tag": [
+          "linux",
+          "hardware"
+        ]
+      },
+      {
+        "Titulo": "Endometriosis: A Cancer-Like Phenomenon",
+        "Url": "https://www.intechopen.com/chapters/1241764",
+        "Fonte": "Hacker News",
+        "Score": 226,
+        "Data": "2026-12-22T16:25:55.8125127Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Claude won\u0027t finish an XSS audit on my own website without \u201CDefense Access\u201D",
+        "Url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "Fonte": "Hacker News",
+        "Score": 1338,
+        "Data": "2026-12-22T16:25:55.8155764Z",
+        "Tag": [
+          "ai",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "Bosch launches official heat pump APIs for local and remote access",
+        "Url": "https://developer.bosch-homecomfortgroup.com/",
+        "Fonte": "Hacker News",
+        "Score": 252,
+        "Data": "2026-12-22T16:25:55.8131461Z",
+        "Tag": [
+          "cloud",
+          "backend"
+        ]
+      },
+      {
+        "Titulo": "\u0022I can\u0027t give you that tokenizer\u0022",
+        "Url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "Fonte": "Hacker News",
+        "Score": 2610,
+        "Data": "2026-12-22T16:25:55.8111353Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+        "Url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+        "Fonte": "Hacker News",
+        "Score": 65,
+        "Data": "2026-12-22T16:25:55.8108359Z",
+        "Tag": [
+          "backend",
+          "performance"
+        ]
+      },
+      {
+        "Titulo": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "Url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "Fonte": "Hacker News",
+        "Score": 1025,
+        "Data": "2026-12-22T16:25:55.8158672Z",
+        "Tag": [
+          "ai",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "Url": "https://mistral.ai/news/mistral-discovery/",
+        "Fonte": "Hacker News",
+        "Score": 7,
+        "Data": "2026-12-22T16:25:55.8124146Z",
+        "Tag": [
+          "ai",
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Kimi K3.2 Flash",
+        "Url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "Fonte": "Hacker News",
+        "Score": 817,
+        "Data": "2026-12-22T16:25:55.8124499Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "OpenWrt 25.12.7 fixes critical vulnerability",
+        "Url": "https://lwn.net/Articles/1115634/",
+        "Fonte": "Hacker News",
+        "Score": 46,
+        "Data": "2026-12-22T16:25:55.8154494Z",
+        "Tag": [
+          "security",
+          "linux",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "Opus 5.6 and Sonnet 5.6",
+        "Url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "Fonte": "Hacker News",
+        "Score": 1262,
+        "Data": "2026-12-22T16:25:55.8104734Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Simulated Violin",
+        "Url": "https://www.virtu.is/p/simulated-violin",
+        "Fonte": "Hacker News",
+        "Score": 139,
+        "Data": "2026-12-22T16:25:55.8103743Z",
+        "Tag": [
+          "games",
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "Url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "Fonte": "Hacker News",
+        "Score": 637,
+        "Data": "2026-12-22T16:25:55.8132439Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Quantifier Elimination",
+        "Url": "https://www.strandmark.net/noquant.html",
+        "Fonte": "Hacker News",
+        "Score": 10,
+        "Data": "2026-12-22T16:25:55.813154Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Upload your agent logs to accelerate open-source LLM research",
+        "Url": "https://commontraces.org/",
+        "Fonte": "Hacker News",
+        "Score": 890,
+        "Data": "2026-12-22T16:25:55.8130487Z",
+        "Tag": [
+          "ai",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "A simple shot shows promise to reverse osteoarthritis within weeks",
+        "Url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+        "Fonte": "Hacker News",
+        "Score": 205,
+        "Data": "2026-12-22T16:25:55.8137656Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "The Sword Polisher Who Chooses Not to Finish",
+        "Url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
+        "Fonte": "Hacker News",
+        "Score": 39,
+        "Data": "2026-12-22T16:25:55.8185158Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+        "Url": "https://apollo.rokas.dev/",
+        "Fonte": "Hacker News",
+        "Score": 15,
+        "Data": "2026-12-22T16:25:55.8186006Z",
+        "Tag": [
+          "opensource",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "A Language Model Built by Hand",
+        "Url": "https://www.vals.ai/research/hand-built-language-model",
+        "Fonte": "Hacker News",
+        "Score": 64,
+        "Data": "2026-12-22T16:25:55.8158637Z",
+        "Tag": [
+          "ai",
+          "python"
+        ]
+      },
+      {
+        "Titulo": "A Little Gift: Inboxctl",
+        "Url": "https://xlii.space/eng/little-gift-inboxctl/",
+        "Fonte": "Hacker News",
+        "Score": 81,
+        "Data": "2026-12-22T16:25:55.817969Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+        "Url": "https://sparcero.com/apis/eu-uk-exchanges/",
+        "Fonte": "Hacker News",
+        "Score": 285,
+        "Data": "2026-12-22T16:25:55.8180817Z",
+        "Tag": [
+          "backend",
+          "cloud",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "A map of almost 40k places in the US that have been renamed",
+        "Url": "https://www.beautifulpublicdata.com/places-renamed/",
+        "Fonte": "Hacker News",
+        "Score": 60,
+        "Data": "2026-12-22T16:25:55.8226429Z",
+        "Tag": [
+          "science",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Zotero 11",
+        "Url": "https://www.zotero.org/blog/zotero-11/",
+        "Fonte": "Hacker News",
+        "Score": 131,
+        "Data": "2026-12-22T16:25:55.8185761Z",
+        "Tag": [
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "I\u0027m in Love with the Logo",
+        "Url": "https://hitogata.neocities.org/Logo",
+        "Fonte": "Hacker News",
+        "Score": 81,
+        "Data": "2026-12-22T16:25:55.8169325Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "26,435 numbers: how small a neural TTS can get",
+        "Url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+        "Fonte": "Hacker News",
+        "Score": 24,
+        "Data": "2026-12-22T16:25:55.8172869Z",
+        "Tag": [
+          "ai",
+          "python"
+        ]
+      },
+      {
+        "Titulo": "The year my side projects met: 2026 in review",
+        "Url": "https://dev.to/florianrappl/the-year-my-side-projects-met-2026-in-review-58f3",
+        "Fonte": "Dev.to",
+        "Score": 6,
+        "Data": "2026-12-22T16:25:55.6550556Z",
+        "Tag": [
+          "opensource",
+          "dotnet",
+          "ai",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Every CSV Line Allocated an Array I Barely Touched",
+        "Url": "https://dev.to/ssukhpinder/every-csv-line-allocated-an-array-i-barely-touched-2ab5",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6551697Z",
+        "Tag": [
+          "csharp",
+          "dotnet",
+          "programming",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "The Lock That Quietly Downgraded Itself to Monitor",
+        "Url": "https://dev.to/ssukhpinder/the-lock-that-quietly-downgraded-itself-to-monitor-1kn3",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6551735Z",
+        "Tag": [
+          "csharp",
+          "dotnet",
+          "programming",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Before adding a vector index to my RAG server, I measured where search time went",
+        "Url": "https://dev.to/ahmed_manai/before-adding-a-vector-index-to-my-rag-server-i-measured-where-search-time-went-39c2",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-22T16:25:55.6551811Z",
+        "Tag": [
+          "dotnet",
+          "rag",
+          "performance",
+          "sqlite"
+        ]
+      },
+      {
+        "Titulo": "How I Built an EF Core \u0026 SQL Server Migration Safety Gate with Roslyn and Microsoft ScriptDom",
+        "Url": "https://dev.to/pratikcghag/how-i-built-an-ef-core-sql-server-migration-safety-gate-with-roslyn-and-microsoft-scriptdom-5dk9",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6551839Z",
+        "Tag": [
+          "dotnet",
+          "efcore",
+          "sqlserver",
+          "devops"
+        ]
+      },
+      {
+        "Titulo": "Why OBJECT_DEFINITION() String Diffs Lie: Auditing 1-to-N SQL Server Fleet Drift with ScriptDom",
+        "Url": "https://dev.to/bigmonty/why-objectdefinition-string-diffs-lie-auditing-1-to-n-sql-server-fleet-drift-with-scriptdom-ep6",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6552203Z",
+        "Tag": [
+          "sqlserver",
+          "dotnet",
+          "csharp",
+          "database"
+        ]
+      },
+      {
+        "Titulo": "What Happens at Exactly 12%? Raising \u0022The WHY\u0022 Above the Code",
+        "Url": "https://dev.to/vinh_nguyen_stewie/what-happens-at-exactly-12-raising-the-why-above-the-code-2if5",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6552231Z",
+        "Tag": [
+          "fsharp",
+          "dotnet",
+          "csharp",
+          "architecture"
+        ]
+      },
+      {
+        "Titulo": "Looking for a Swagger UI or Scalar Alternative for ASP.NET Core?",
+        "Url": "https://dev.to/anushervon/looking-for-a-swagger-ui-or-scalar-alternative-for-aspnet-core-llm",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-22T16:25:55.6552279Z",
+        "Tag": [
+          "csharp",
+          "opensource",
+          "dotnet",
+          "aspnet"
+        ]
+      },
+      {
+        "Titulo": "Can We Prove AI-Generated Code Is Correct? From Anthropic\u0027s Rattle to C#",
+        "Url": "https://dev.to/venyabrodetskiy/can-we-prove-ai-generated-code-is-correct-from-anthropics-rattle-to-c-4dmi",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6552306Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "ai",
+          "testing"
+        ]
+      },
+      {
+        "Titulo": "Angular Signals \u002B a .NET Web API: a small, typed pattern for loading data",
+        "Url": "https://dev.to/growvatech/angular-signals-a-net-web-api-a-small-typed-pattern-for-loading-data-5e8a",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.6552334Z",
+        "Tag": [
+          "angular",
+          "dotnet",
+          "typescript",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Turning 30 Days of Sales into a Buying List: Reorder Suggestions in C# and SQL Server",
+        "Url": "https://dev.to/solverteam_2bfcd15809a73c/turning-30-days-of-sales-into-a-buying-list-reorder-suggestions-in-c-and-sql-server-p90",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.7257005Z",
+        "Tag": [
+          "backend",
+          "csharp",
+          "database",
+          "sql"
+        ]
+      },
+      {
+        "Titulo": "Upscale, Denoise and Deblur Video on an NVIDIA RTX GPU in C#",
+        "Url": "https://dev.to/roman_miniailovvisiofor/upscale-denoise-and-deblur-video-on-an-nvidia-rtx-gpu-in-c-1p2a",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.7257053Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "nvidia",
+          "video"
+        ]
+      },
+      {
+        "Titulo": "Migrating Java JXLS 3.x Excel Templates to .NET with Jxls.Net (v3.1.0)",
+        "Url": "https://dev.to/tadatrolai/migrating-java-jxls-3x-excel-templates-to-net-with-jxlsnet-v310-4b3i",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.7257079Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "excel",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "EF Core Interceptors: What Each Hook Sees, and What It Misses",
+        "Url": "https://dev.to/jgomezdev/ef-core-interceptors-what-each-hook-sees-and-what-it-misses-3i2f",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-22T16:25:55.7257105Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "efcore",
+          "postgres"
+        ]
+      }
+    ]
   }
 ]
