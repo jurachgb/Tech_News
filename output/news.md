@@ -1,120 +1,98 @@
 ﻿# Tech News Report
 
-> Gerado em: 23/12/2026 16:12 UTC | Total: 55 artigos
+> Gerado em: 24/12/2026 16:02 UTC | Total: 44 artigos
 
 ## Hacker News
 
-- **[Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)** — Score: 1616
-  `hardware`
-- **[Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)** — Score: 333
-  `ai`
-- **[Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)** — Score: 307
-  `Another`
-- **[UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)** — Score: 297
-  `mobile`
-- **[Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)** — Score: 227
-  `games`
-- **[Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)** — Score: 201
-  `ai`
-- **[GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)** — Score: 163
-  `ai` `opensource`
-- **[Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)** — Score: 151
-  `microsoft` `cloud` `ai`
-- **[Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)** — Score: 132
-  `devops` `linux`
-- **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — Score: 122
-  `rust` `ai` `performance`
-- **[The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)** — Score: 114
-  `science`
-- **[Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)** — Score: 99
-  `ai` `performance`
-- **[WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)** — Score: 87
-  `webdev` `architecture`
-- **[Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)** — Score: 82
-  `science`
-- **[Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/)** — Score: 62
-  `ai`
-- **[How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)** — Score: 60
-  `hardware`
-- **[The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)** — Score: 56
-  `webdev` `opensource`
-- **[Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)** — Score: 55
-  `security` `architecture`
-- **[C Appreciation: Curl](https://aartaka.me/curl.html)** — Score: 54
-  `Another`
-- **[Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)** — Score: 46
+- **[Shellvetica](https://eieio.games/shellvetica/)** — Score: 1228
+  `linux`
+- **[Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)** — Score: 950
   `hardware` `mobile`
-- **[Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)** — Score: 45
-  `Another`
-- **[Show HN: Cubicles](https://karimmaassen.com/cubicles/)** — Score: 39
-  `opensource`
-- **[What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)** — Score: 19
+- **[We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)** — Score: 813
+  `ai` `architecture`
+- **[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)** — Score: 581
+  `ai` `hardware`
+- **[Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)** — Score: 573
   `ai`
-- **[Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)** — Score: 18
+- **[Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)** — Score: 567
+  `ai`
+- **[Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)** — Score: 482
+  `hardware` `security`
+- **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** — Score: 473
+  `ai` `opensource`
+- **[Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)** — Score: 449
+  `ai` `performance`
+- **[Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)** — Score: 403
+  `rust` `performance` `ai`
+- **[Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)** — Score: 270
+  `hardware`
+- **[The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)** — Score: 242
+  `mobile` `hardware`
+- **[OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)** — Score: 201
+  `ai`
+- **[Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)** — Score: 196
   `Another`
-- **[Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js](https://sunfield.dev/alexandria)** — Score: 16
-  `webdev` `games` `javascript`
+- **[Sale of Meta glasses banned in the Netherlands](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden)** — Score: 194
+  `Another`
+- **[New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)** — Score: 151
+  `Another`
+- **[A Former Student Tricked Me for a NYT Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)** — Score: 125
+  `ai`
+- **[New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)** — Score: 123
+  `science`
+- **[Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)** — Score: 114
+  `opensource`
+- **[ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)** — Score: 97
+  `frontend` `webdev`
+- **[Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)** — Score: 90
+  `csharp` `dotnet` `performance`
+- **[Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)** — Score: 88
+  `science`
+- **[Loyal Puli 1.5](https://loyal.ai/puli1.5)** — Score: 85
+  `Another`
+- **[Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)** — Score: 73
+  `rust`
+- **[Community Sans: an average of crowdsourced handwriting](https://communitysans.com/)** — Score: 50
+  `opensource`
+- **[The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)** — Score: 34
+  `hardware` `linux` `opensource`
+- **[Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)** — Score: 22
+  `linux` `backend`
+- **[French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf)** — Score: 18
+  `security` `linux`
+- **[Pontiac Made Just 72 of the Last Great Muscle Car](https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/)** — Score: 15
+  `Another`
+- **[OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)** — Score: 1
+  `career`
 
 ## Dev.to
 
-- **[The ICO says a rubber stamp is not a human in the loop](https://dev.to/ndcodes/the-ico-says-a-rubber-stamp-is-not-a-human-in-the-loop-1caa)** — Score: 46
-  `ai` `discuss` `startup` `privacy`
-- **[Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.](https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o)** — Score: 27
-  `ai` `security` `llm` `python`
-- **[We Bought a Rocket Engine & Bolted it to a Horse Carriage](https://dev.to/debashish_ghosal/we-bought-a-rocket-engine-bolted-it-to-a-horse-carriage-3aei)** — Score: 21
-  `ai` `tooling` `discuss` `productivity`
-- **[I gave OpenClaw a broken checkout and took away its shell](https://dev.to/holasoymalva/i-gave-openclaw-a-broken-checkout-and-took-away-its-shell-eie)** — Score: 16
-  `openclawchallenge` `openclaw` `devchallenge` `ai`
-- **[I run four agents from four files. Here is every line of the setup.](https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og)** — Score: 10
-  `ai` `agents` `claudecode` `programming`
-- **[We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw](https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9)** — Score: 3
-  `openclawchallenge` `devchallenge` `ai` `productivity`
-- **[Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool](https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e)** — Score: 3
-  `javascript` `debugging` `webdev` `ai`
-- **[IIS Zero-Day CVE-2026-105519: Patched NemesIIS? Patch Again](https://dev.to/raxis/iis-zero-day-cve-2026-105519-patched-nemesiis-patch-again-497j)** — Score: 2
-  `security` `dotnet` `webdev` `cybersecurity`
-- **[How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra](https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki)** — Score: 2
-  `ai` `voiceai` `python` `performance`
-- **[Managing Conversational Memory in My Voice-Powered Game](https://dev.to/blackgirlbytes/managing-conversational-memory-in-my-voice-powered-game-3464)** — Score: 2
-  `ai` `voiceai` `gamedev` `agents`
-- **[Shipping Windows Beta 1: What It Took to Package an ASP.NET Core + Flutter Desktop App](https://dev.to/g00ds0ul/shipping-windows-beta-1-what-it-took-to-package-an-aspnet-core-flutter-desktop-app-4il3)** — Score: 1
-  `dotnet` `flutter` `windows` `showdev`
-- **[Looking for a Swagger UI or Scalar Alternative for ASP.NET Core?](https://dev.to/anushervon/looking-for-a-swagger-ui-or-scalar-alternative-for-aspnet-core-llm)** — Score: 1
-  `csharp` `opensource` `dotnet` `aspnet`
-- **[Building a Baby Registry with My Voice](https://dev.to/blackgirlbytes/building-a-baby-registry-with-my-voice-1d8g)** — Score: 1
-  `ai` `voiceai` `deepgram` `webdev`
-- **[I Allocated 343 MB to Ignore Case](https://dev.to/ssukhpinder/i-allocated-343-mb-to-ignore-case-4ali)** — Score: 0
-  `csharp` `dotnet` `programming` `webdev`
-- **[20 MB of Enumerators I Only Boxed When the Types Mixed](https://dev.to/ssukhpinder/20-mb-of-enumerators-i-only-boxed-when-the-types-mixed-a43)** — Score: 0
-  `csharp` `dotnet` `programming` `webdev`
-- **[Six people sent 14 pull requests to my RAG server in December: how the issues were written](https://dev.to/ahmed_manai/six-people-sent-14-pull-requests-to-my-rag-server-in-december-how-the-issues-were-written-16e8)** — Score: 0
-  `opensource` `dotnet` `rag` `github`
-- **[How I built Yotill: pay with any token, priced in naira](https://dev.to/ogheneyonvwe_oghome/how-i-built-yotill-pay-with-any-token-priced-in-naira-39mb)** — Score: 0
-  `solana` `coingecko` `dotnet` `web3`
-- **[How I stopped an event ticketing app from overselling seats in .NET 10](https://dev.to/sholabash/how-i-stopped-an-event-ticketing-app-from-overselling-seats-in-net-10-3gf1)** — Score: 0
-  `dotnet` `csharp` `postgres` `webdev`
-- **[Building a multi-currency wallet with a double-entry ledger in .NET 10](https://dev.to/sholabash/building-a-multi-currency-wallet-with-a-double-entry-ledger-in-net-10-15h2)** — Score: 0
-  `dotnet` `csharp` `postgres` `fintech`
-- **[Four ways a .NET RabbitMQ app loses or duplicates messages, shown on Microsoft's eShop](https://dev.to/hng_dngquang_3291dac4/four-ways-a-net-rabbitmq-app-loses-or-duplicates-messages-shown-on-microsofts-eshop-2mci)** — Score: 0
-  `dotnet` `csharp` `rabbitmq` `architecture`
-- **[The C# compiler releases the wrong lock: lock, catch when, and a Release build](https://dev.to/rinat_kozin/the-c-compiler-releases-the-wrong-lock-lock-catch-when-and-a-release-build-1g4g)** — Score: 0
-  `csharp` `async` `debugging` `dotnet`
-- **[Every CSV Line Allocated an Array I Barely Touched](https://dev.to/ssukhpinder/every-csv-line-allocated-an-array-i-barely-touched-2ab5)** — Score: 0
-  `csharp` `dotnet` `programming` `webdev`
-- **[The Lock That Quietly Downgraded Itself to Monitor](https://dev.to/ssukhpinder/the-lock-that-quietly-downgraded-itself-to-monitor-1kn3)** — Score: 0
-  `csharp` `dotnet` `programming` `webdev`
-- **[Why OBJECT_DEFINITION() String Diffs Lie: Auditing 1-to-N SQL Server Fleet Drift with ScriptDom](https://dev.to/bigmonty/why-objectdefinition-string-diffs-lie-auditing-1-to-n-sql-server-fleet-drift-with-scriptdom-ep6)** — Score: 0
-  `sqlserver` `dotnet` `csharp` `database`
-- **[What Happens at Exactly 12%? Raising "The WHY" Above the Code](https://dev.to/vinh_nguyen_stewie/what-happens-at-exactly-12-raising-the-why-above-the-code-2if5)** — Score: 0
-  `fsharp` `dotnet` `csharp` `architecture`
-- **[Can We Prove AI-Generated Code Is Correct? From Anthropic's Rattle to C#](https://dev.to/venyabrodetskiy/can-we-prove-ai-generated-code-is-correct-from-anthropics-rattle-to-c-4dmi)** — Score: 0
-  `dotnet` `csharp` `ai` `testing`
-- **[Turning 30 Days of Sales into a Buying List: Reorder Suggestions in C# and SQL Server](https://dev.to/solverteam_2bfcd15809a73c/turning-30-days-of-sales-into-a-buying-list-reorder-suggestions-in-c-and-sql-server-p90)** — Score: 0
-  `backend` `csharp` `database` `sql`
-- **[Upscale, Denoise and Deblur Video on an NVIDIA RTX GPU in C#](https://dev.to/roman_miniailovvisiofor/upscale-denoise-and-deblur-video-on-an-nvidia-rtx-gpu-in-c-1p2a)** — Score: 0
-  `dotnet` `csharp` `nvidia` `video`
-- **[Migrating Java JXLS 3.x Excel Templates to .NET with Jxls.Net (v3.1.0)](https://dev.to/tadatrolai/migrating-java-jxls-3x-excel-templates-to-net-with-jxlsnet-v310-4b3i)** — Score: 0
-  `dotnet` `csharp` `excel` `opensource`
-- **[EF Core Interceptors: What Each Hook Sees, and What It Misses](https://dev.to/jgomezdev/ef-core-interceptors-what-each-hook-sees-and-what-it-misses-3i2f)** — Score: 0
+- **[Nine Query Params, One Record, and the Slowdown I Kept Anyway](https://dev.to/ssukhpinder/nine-query-params-one-record-and-the-slowdown-i-kept-anyway-1ca3)** — Score: 2
+  `aspnetcore` `dotnet` `csharp` `webdev`
+- **[The Gzipped Request Body My API Refused to Read](https://dev.to/ssukhpinder/the-gzipped-request-body-my-api-refused-to-read-12k)** — Score: 1
+  `aspnetcore` `dotnet` `csharp` `webdev`
+- **[Argument Injection in .NET CLI Wrappers: Missing Option Terminator Before Positional Arguments](https://dev.to/ahmedfaruk/argument-injection-in-net-cli-wrappers-missing-option-terminator-before-positional-arguments-1jl7)** — Score: 1
+  `dotnet` `csharp` `security` `cli`
+- **[Claude config 3.8.0: tools to see what the kit is doing](https://dev.to/angelodotnet/claude-config-380-tools-to-see-what-the-kit-is-doing-63h)** — Score: 1
+  `claude` `ai` `dotnet` `angular`
+- **[Layout Group and ContentSizeFitter in Unity uGUI: Recursive 2-Pass Overhead and 4 Production Alternatives](https://dev.to/toanlb_dev/layout-group-and-contentsizefitter-in-unity-ugui-recursive-2-pass-overhead-and-4-production-4e91)** — Score: 1
+  `unity3d` `gamedev` `csharp` `ui`
+- **[Idempotency Keys for Deposit Endpoints in ASP.NET Core](https://dev.to/fadyfaresibrahim2004/idempotency-keys-for-deposit-endpoints-in-aspnet-core-27c9)** — Score: 0
+  `dotnet` `csharp` `aspnetcore` `sqlserver`
+- **[Skip/Take vs keyset pagination in EF Core, benchmarked: 28x faster on deep pages](https://dev.to/ak409/skiptake-vs-keyset-pagination-in-ef-core-benchmarked-28x-faster-on-deep-pages-52bp)** — Score: 0
+  `dotnet` `efcore` `performance` `database`
+- **[Why the actor model is a great fit for AI agents (and what Orleans gives you for free)](https://dev.to/expecho/why-the-actor-model-is-a-great-fit-for-ai-agents-and-what-orleans-gives-you-for-free-30hk)** — Score: 0
+  `dotnet` `ai` `orleans` `architecture`
+- **[Migrations Do Not Belong in Application Startup](https://dev.to/fadyfaresibrahim2004/migrations-do-not-belong-in-application-startup-3go8)** — Score: 0
+  `dotnet` `efcore` `sqlserver` `devops`
+- **["The BackgroundService Startup Race: When a Missing Database Crashes Your Pod"](https://dev.to/developerimranahmed/the-backgroundservice-startup-race-when-a-missing-database-crashes-your-pod-5a63)** — Score: 0
+  `architecture` `csharp` `devops` `dotnet`
+- **[Interceptores de EF Core: qué ve cada hook y qué se le escapa](https://dev.to/jgomezdev/interceptores-de-ef-core-que-ve-cada-hook-y-que-se-le-escapa-4hbe)** — Score: 0
   `dotnet` `csharp` `efcore` `postgres`
+- **[The Why of Unions in C#: The Christmas Edition](https://dev.to/johan_smarius_47fd0824314/the-why-of-unions-in-c-the-christmas-edition-14o4)** — Score: 0
+  `csharp` `dotnet`
+- **[From EDS files to PDO maps: working with CANopen device descriptions in EdsDcf Studio](https://dev.to/dborgards/from-eds-files-to-pdo-maps-working-with-canopen-device-descriptions-in-edsdcf-studio-2d1f)** — Score: 0
+  `canopen` `dotnet` `csharp` `opensource`
+- **[Convert Word to PDF in C# without Office or Interop](https://dev.to/twinpage_team/convert-word-to-pdf-in-c-without-office-or-interop-35j0)** — Score: 0
+  `dotnet` `csharp` `pdf` `aspnetcore`
 
