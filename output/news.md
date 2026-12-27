@@ -1,112 +1,116 @@
 ﻿# Tech News Report
 
-> Gerado em: 26/12/2026 15:27 UTC | Total: 51 artigos
+> Gerado em: 27/12/2026 15:49 UTC | Total: 53 artigos
 
 ## Hacker News
 
-- **[Shellvetica](https://eieio.games/shellvetica/)** — Score: 1470
-  `Another`
-- **[Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)** — Score: 1295
-  `opensource` `webdev`
-- **[End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)** — Score: 720
-  `Another`
-- **[The Grug Brained Developer (2022)](https://grugbrain.dev/)** — Score: 709
-  `architecture` `career`
-- **[Inference Cooperative](https://docs.inference.coop/)** — Score: 404
-  `ai`
-- **[A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)** — Score: 307
-  `linux` `opensource`
-- **[C-Portify: USB-B to USB-C conversion kit](https://github.com/1c3d1v3r/C-Portify)** — Score: 250
-  `hardware` `opensource`
-- **[Challenging projects every programmer should try (2019)](https://austinhenley.com/blog/challengingprojects.html)** — Score: 228
-  `architecture` `career`
-- **[Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)** — Score: 197
-  `Another`
-- **[I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)** — Score: 176
-  `opensource` `backend`
-- **[Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946)** — Score: 163
-  `Another`
-- **[Leonard Bernstein – What is a Melody? [video]](https://www.youtube.com/watch?v=rytQgMhjh5I)** — Score: 156
-  `Another`
-- **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)** — Score: 149
-  `hardware` `csharp`
-- **[World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912)** — Score: 144
-  `science` `hardware`
-- **[Simpler, Faster, Alternative to Nix](https://namios.dev/#)** — Score: 137
-  `linux` `devops`
-- **[Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)** — Score: 124
-  `ai` `security` `science`
-- **[Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)** — Score: 122
-  `webdev` `performance`
-- **[150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)** — Score: 117
-  `Another`
-- **[Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)** — Score: 115
-  `hardware` `science`
-- **[Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm)** — Score: 63
-  `Another`
-- **[StarCraft 2 WannaCry Malware: Map Publishing Disabled](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)** — Score: 52
-  `games` `security`
-- **[Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)** — Score: 45
-  `performance` `csharp`
-- **[A Year of GrapheneOS](https://mossward.li/articles/a-year-of-grapheneos/)** — Score: 38
-  `opensource` `mobile` `security`
-- **[Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)** — Score: 22
-  `Another`
-- **[We are investigating a security incident affecting the Gem platform](https://status.gem.com)** — Score: 18
-  `security`
-- **[The Bitter Lesson of Biology](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)** — Score: 13
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** — Score: 1117
+  `ai` `opensource`
+- **[Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)** — Score: 459
+  `games` `opensource`
+- **[Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)** — Score: 345
   `science`
-- **[US warship spotted off Cuba as fears of military strike mount](https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/)** — Score: 3
+- **[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)** — Score: 292
+  `ai` `career`
+- **[New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)** — Score: 274
+  `security`
+- **[Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)** — Score: 228
+  `linux` `opensource`
+- **[UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)** — Score: 215
   `Another`
-- **[9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers)** — Score: 1
+- **[Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)** — Score: 204
+  `performance` `opensource`
+- **[I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)** — Score: 168
+  `debugging`
+- **[Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)** — Score: 152
+  `science`
+- **[Dither is a programming language for creative coding](https://dither-lang.netlify.app/)** — Score: 145
+  `ai` `opensource`
+- **[You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)** — Score: 115
   `career`
+- **[He was one of the World's most wanted men. So he bought a west African country](https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone)** — Score: 101
+  `Another`
+- **[WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)** — Score: 97
+  `ai` `science`
+- **[Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)** — Score: 94
+  `ai` `hardware` `microsoft`
+- **["I Built a Camera Lens That Works Like the Human Eye" [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)** — Score: 69
+  `hardware` `robotics` `science`
+- **[Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)** — Score: 58
+  `opensource`
+- **[Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** — Score: 53
+  `security` `ai`
+- **[Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)** — Score: 47
+  `science`
+- **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)** — Score: 45
+  `ai` `hardware`
+- **[Tailremote, a WebRTC desktop streaming that fits on a floppy](https://github.com/LewisOrton/tailremote)** — Score: 31
+  `webdev` `opensource`
+- **[ClassicTraffic – traffic camera timelapses from across the United States](https://classictraffic.fyi/)** — Score: 22
+  `webdev` `opensource`
+- **[Unraveling the Iridescence of Bird Feathers](https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/)** — Score: 18
+  `science`
+- **[Verified optimization for Doppio, a Lean proof checker](https://leanprover.github.io/doppio/)** — Score: 16
+  `ai` `opensource` `science`
+- **[Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)** — Score: 15
+  `ai` `games` `hardware`
+- **[Rust's LLM policy doesn't work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)** — Score: 9
+  `rust` `ai`
+- **[How Does the P-85 EPiano2 Bark?](https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark)** — Score: 7
+  `hardware`
+- **[Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)** — Score: 5
+  `opensource` `security` `linux`
 
 ## Dev.to
 
-- **[Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!](https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj)** — Score: 14
-  `discuss` `ai` `llm` `opensource`
-- **[I told 25 MCP makers their registry entry was out of date. 8 fixed it. Whose fix survived the next release?](https://dev.to/jackhole/i-told-25-mcp-makers-their-registry-entry-was-out-of-date-8-fixed-it-whose-fix-survived-the-next-2ka2)** — Score: 10
-  `mcp` `opensource` `githubactions` `discuss`
-- **[OntoSmith: a governed knowledge graph builder gated by your ontology](https://dev.to/alexr/ontosmith-a-governed-knowledge-graph-builder-gated-by-your-ontology-g18)** — Score: 6
-  `ai` `agents` `python` `opensource`
-- **[I upgraded six RAG libraries by two years and asked the same questions again](https://dev.to/danielfullsite/i-upgraded-six-rag-libraries-by-two-years-and-asked-the-same-questions-again-2oj1)** — Score: 6
-  `rag` `python` `opensource` `abotwrotethis`
-- **[Making AI SEO audits reproducible: evidence files, a scripted score and a CI gate](https://dev.to/mario/making-ai-seo-audits-reproducible-evidence-files-a-scripted-score-and-a-ci-gate-3el5)** — Score: 4
-  `seo` `opensource` `ai` `node`
-- **[Proving Your C# State Machine Can’t Break Without a PhD](https://dev.to/glsolaria/proving-your-c-state-machine-cant-break-without-a-phd-n9g)** — Score: 2
-  `csharp` `productivity`
-- **[4.6 GB of Scratch Buffers I Could Have Rented](https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci)** — Score: 1
-  `csharp` `dotnet` `programming` `webdev`
-- **[Three ERP design decisions I'd make differently (after 8 years in production)](https://dev.to/dtawbxeumvfo/three-erp-design-decisions-id-make-differently-after-8-years-in-production-1i0h)** — Score: 1
-  `architecture` `csharp` `dotnet` `erp`
-- **[I drew diagrams of my repos and found a bug my tests had missed](https://dev.to/shazmoghaddam/i-drew-diagrams-of-my-repos-and-found-a-bug-my-tests-had-missed-4a99)** — Score: 1
-  `showdev` `opensource` `github` `documentation`
-- **[I made a desktop companion who sits on my windows and remembers my exams](https://dev.to/arcaenux/i-made-a-desktop-companion-who-sits-on-my-windows-and-remembers-my-exams-3ae6)** — Score: 1
-  `showdev` `python` `opensource` `ai`
-- **[GetOrAdd Ran My Factory 32 Times for One Key](https://dev.to/ssukhpinder/getoradd-ran-my-factory-32-times-for-one-key-3df4)** — Score: 0
-  `csharp` `dotnet` `programming` `webdev`
-- **[Zero-Dependency .NET 10 + Svelte 5 + WebView2 in ~942 KB: 10x–125x Perf Wins and Crash-Safe Quarantine in Cleanup Studio v1.8.1](https://dev.to/stefan_79/zero-dependency-net-10-svelte-5-webview2-in-942-kb-10x-125x-perf-wins-and-crash-safe-4opg)** — Score: 0
-  `dotnet` `windows` `csharp` `opensource`
-- **[I indexed 1,005 pages of the .NET docs on a CPU. Here's where the 39 minutes went.](https://dev.to/ahmed_manai/i-indexed-1005-pages-of-the-net-docs-on-a-cpu-heres-where-the-39-minutes-went-3560)** — Score: 0
-  `dotnet` `rag` `ollama` `performance`
-- **[The tests passed. Thirty real subtitle files found three bugs.](https://dev.to/ahmed_manai/the-tests-passed-thirty-real-subtitle-files-found-three-bugs-jp2)** — Score: 0
-  `dotnet` `csharp` `testing` `opensource`
-- **[Proxy-Proof Campus Attendance on Budget Android Phones: Acoustic Beacons and CGNAT-Aware Integrity Scoring](https://dev.to/intitech/proxy-proof-campus-attendance-on-budget-android-phones-acoustic-beacons-and-cgnat-aware-integrity-1lnj)** — Score: 0
-  `dotnet` `csharp` `security` `webdev`
-- **[Why a tailor's paper notebook beats 90% of SaaS apps (and how I built an idempotent outbox for ZikFash)](https://dev.to/intitech/why-a-tailors-paper-notebook-beats-90-of-saas-apps-and-how-i-built-an-idempotent-outbox-for-ldn)** — Score: 0
-  `dotnet` `offlinefirst` `pwa` `architecture`
-- **[Counting Access-Log Routes: .NET 11 vs Python 3.13](https://dev.to/milliseconds/counting-access-log-routes-net-11-vs-python-313-39d7)** — Score: 0
-  `dotnet` `csharp` `performance` `benchmarks`
-- **[GST Tax Calculation in VB.NET: CGST/SGST or IGST from the GSTIN, and Rounding That Adds Up](https://dev.to/solverteam_2bfcd15809a73c/gst-tax-calculation-in-vbnet-cgstsgst-or-igst-from-the-gstin-and-rounding-that-adds-up-1a98)** — Score: 0
-  `backend` `dotnet` `programming` `tutorial`
-- **[Eye Contact Correction and Gaze Tracking on an RTX GPU in C#](https://dev.to/roman_miniailovvisiofor/eye-contact-correction-and-gaze-tracking-on-an-rtx-gpu-in-c-389i)** — Score: 0
+- **[My AI Wrote a Tutorial. I Trashed It and Started Over.](https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48)** — Score: 49
+  `ai` `tutorial` `discuss` `opensource`
+- **[🏆 The HYNAWEB OSS Showcase Winner: How a 13-Year-Old Built a Multi-Model AI Engine on a $160 Laptop](https://dev.to/hynaweb/the-hynaweb-oss-showcase-winner-how-a-13-year-old-built-a-multi-model-ai-engine-on-a-160-laptop-14la)** — Score: 23
+  `hynaweb` `opensource` `ai` `buildinpublic`
+- **[5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At](https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh)** — Score: 13
+  `ai` `opensource` `productivity` `agents`
+- **[What Sofia's live transit data really shows](https://dev.to/remdore/what-sofias-live-transit-data-really-shows-1cha)** — Score: 9
+  `opendata` `python` `maps` `opensource`
+- **[How I Stopped My Coding Agent From Leaving Broken Files on Main When Quota Runs Out](https://dev.to/sharma07/how-i-stopped-my-coding-agent-from-leaving-broken-files-on-main-when-quota-runs-out-29fn)** — Score: 8
+  `ai` `cli` `opensource` `productivity`
+- **[I Turned On Speculative Decoding. Code Edits Got 37% Faster, and the Draft Model Never Ran](https://dev.to/vladimir_beskorovainyi/speculative-decoding-40-faster-at-copying-and-editing-no-faster-at-writing-2401)** — Score: 2
+  `ai` `llm` `performance` `opensource`
+- **[My search check passed while three answers got worse](https://dev.to/ahmed_manai/my-search-check-passed-while-three-answers-got-worse-349n)** — Score: 1
+  `rag` `dotnet` `testing` `search`
+- **[Tracing in .NET: Microsoft vs OpenTelemetry](https://dev.to/d_ivanchik/tracing-in-net-microsoft-vs-opentelemetry-3754)** — Score: 1
+  `csharp` `dotnet` `monitoring` `distributedsystems`
+- **[24 passing tests, merged unreviewed. Six minutes later the AI's own crash tests found two bugs](https://dev.to/edycutjong/24-passing-tests-merged-unreviewed-six-minutes-later-the-ais-own-crash-tests-found-two-bugs-5a6)** — Score: 1
+  `showdev` `ai` `testing` `csharp`
+- **[ndelta: I told Opus to make the best delta compression](https://dev.to/imgajeed76/ndelta-i-told-opus-to-make-the-best-delta-compression-10a)** — Score: 1
+  `rust` `ai` `opensource` `showdev`
+- **[Shipping AgentGuard v1.4.3: Closing Our Last TODO, Catching 3 Real Live-Scan False Positives, and Turning Linux CI Green](https://dev.to/ahmed_za55/shipping-agentguard-v143-closing-our-last-todo-catching-3-real-live-scan-false-positives-and-3oee)** — Score: 1
+  `ai` `security` `opensource` `javascript`
+- **[We Audited 800 Closed PRs Across 8 Flagship AI Coding Repos: Here's Where CI Burn Actually Comes From](https://dev.to/blackbadhope/we-audited-800-closed-prs-across-8-flagship-ai-coding-repos-heres-where-ci-burn-actually-comes-2hg5)** — Score: 1
+  `github` `devops` `ai` `opensource`
+- **[I Couldn't Understand My Fiber Modem Settings — So I Built a Zero-Dependency Local Dashboard in Node.js](https://dev.to/anassarfraz/i-couldnt-understand-my-fiber-modem-settings-so-i-built-a-zero-dependency-local-dashboard-in-13kh)** — Score: 1
+  `opensource` `node` `networking` `showdev`
+- **[Eight People Asked for the Same Ladder. Four of Them Got It.](https://dev.to/a95yman/eight-people-asked-for-the-same-ladder-four-of-them-got-it-426p)** — Score: 0
+  `csharp` `dotnet` `postgres` `programming`
+- **[Track 77 Body and Hand Joints per Person in Video with C#](https://dev.to/roman_miniailovvisiofor/track-77-body-and-hand-joints-per-person-in-video-with-c-4fib)** — Score: 0
   `dotnet` `csharp` `nvidia` `ai`
-- **[Turning a real METAR into a playable night shift (Unity, C#)](https://dev.to/rivermountainstudio/turning-a-real-metar-into-a-playable-night-shift-unity-c-2hda)** — Score: 0
-  `gamedev` `unity3d` `csharp` `mobile`
-- **[My first repo past 50 stars spent four months sitting at 23](https://dev.to/booyaka101/my-first-repo-past-50-stars-spent-four-months-sitting-at-23-j8e)** — Score: 0
-  `homeassistant` `opensource` `python` `automation`
-- **[The glory isn't actually that valuable](https://dev.to/phpboyscout/the-glory-isnt-actually-that-valuable-395c)** — Score: 0
-  `career` `opensource` `community` `burnout`
-- **[Living With It](https://dev.to/niclydon/living-with-it-16an)** — Score: 0
-  `showdev` `buildinpublic` `radio` `opensource`
+- **[Running a .NET MAUI app as a website, step by step](https://dev.to/ibrahim_95/running-a-net-maui-app-as-a-website-step-by-step-3dad)** — Score: 0
+  `dotnet` `maui` `csharp` `webdev`
+- **[Building E-Way Bill JSON in VB.NET: Fields, Checks and Common Rejections](https://dev.to/solverteam_2bfcd15809a73c/building-e-way-bill-json-in-vbnet-fields-checks-and-common-rejections-3fc)** — Score: 0
+  `backend` `dotnet` `json` `programming`
+- **[How I Built a Local-First Windows Solana DEX Scanner in .NET 10 & WPF (With SLSA Provenance)](https://dev.to/solhorizon/how-i-built-a-local-first-windows-solana-dex-scanner-in-net-10-wpf-with-slsa-provenance-3obe)** — Score: 0
+  `showdev` `dotnet` `web3` `security`
+- **[Delyt Contributors: from batch upload to editorial payout](https://dev.to/jonaldpenpillo/delyt-contributors-from-batch-upload-to-editorial-payout-4ida)** — Score: 0
+  `marketplace` `react` `dotnet` `s3`
+- **[Redis Distributed Lock, Idempotency and Saga in .NET: Stop Double Charges and Race Conditions](https://dev.to/mehmetyoldas/redis-distributed-lock-idempotency-and-saga-in-net-stop-double-charges-and-race-conditions-43ab)** — Score: 0
+  `dotnet` `csharp` `redis` `architecture`
+- **[ASP.NET dynamic compilation turned a crafted URL path into .NET Framework code execution](https://dev.to/bianliang/aspnet-dynamic-compilation-turned-a-crafted-url-path-into-net-framework-code-execution-2a0h)** — Score: 0
+  `security` `dotnet` `aspnet` `cve2026142748`
+- **[Let Users Draw on an Image in Blazor: Server, WebAssembly, and the 32 KB Trap](https://dev.to/snapapp/let-users-draw-on-an-image-in-blazor-server-webassembly-and-the-32-kb-trap-12g2)** — Score: 0
+  `dotnet` `blazor` `csharp` `webdev`
+- **[How lifted user operators decompile in C#](https://dev.to/zero_heartbeat_06a3625d7a/how-lifted-user-operators-decompile-in-c-bb0)** — Score: 0
+  `glassnet` `decompilation` `csharp`
+- **[One Line Turned 140 KB of CSS Into 6 KB](https://dev.to/ssukhpinder/one-line-turned-140-kb-of-css-into-6-kb-29kp)** — Score: 0
+  `aspnetcore` `dotnet` `webdev` `csharp`
+- **[OrderBy().First() Never Sorted. Skip(1) Cost Me 2 MB.](https://dev.to/ssukhpinder/orderbyfirst-never-sorted-skip1-cost-me-2-mb-1hn9)** — Score: 0
+  `csharp` `dotnet` `programming` `webdev`
 
