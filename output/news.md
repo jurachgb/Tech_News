@@ -1,132 +1,96 @@
 ﻿# Tech News Report
 
-> Gerado em: 28/12/2026 19:40 UTC | Total: 61 artigos
+> Gerado em: 29/12/2026 16:54 UTC | Total: 43 artigos
 
 ## Hacker News
 
-- **[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)** — Score: 2469
-  `ai` `security`
-- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)** — Score: 1348
-  `ai` `security`
-- **[Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)** — Score: 755
-  `Another`
-- **[US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)** — Score: 562
-  `Another`
-- **[OpenSSH 10.7](https://www.openssh.org/releasenotes.html)** — Score: 414
-  `devops` `security` `linux`
-- **[SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)** — Score: 350
-  `ai` `career`
-- **[Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)** — Score: 334
-  `science`
-- **[Claymation with Three.js](https://github.com/fournarin/claymation)** — Score: 323
-  `javascript` `webdev` `frontend`
-- **[University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)** — Score: 215
-  `security`
-- **[A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)** — Score: 212
-  `security`
-- **[Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)** — Score: 198
-  `security` `devops` `opensource`
-- **[NetHack 5.0.1](https://www.nethack.org/common/index.html)** — Score: 186
-  `games` `opensource`
-- **[Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)** — Score: 173
+- **[Time to DeClaude](https://de-claude.net/)** — Score: 1967
+  `ai` `csharp`
+- **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)** — Score: 998
   `ai`
-- **[A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)** — Score: 146
-  `ai` `science`
-- **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** — Score: 142
-  `python` `backend` `ai`
-- **[Playing chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)** — Score: 139
-  `ai` `games`
-- **[Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban)** — Score: 133
-  `ai` `opensource`
-- **[QBasically](https://www.qbasically.com/)** — Score: 122
-  `Another`
-- **[Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)** — Score: 76
-  `webdev` `opensource`
-- **[Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)** — Score: 53
+- **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)** — Score: 819
+  `ai` `career`
+- **[Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** — Score: 671
   `ai` `security`
-- **[Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560)** — Score: 46
-  `ai` `games` `hardware`
-- **[Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)** — Score: 33
-  `opensource` `mobile`
-- **[Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)** — Score: 32
-  `career`
-- **[File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)** — Score: 22
-  `csharp` `dotnet` `microsoft`
-- **[Chemical from car tires might disrupt human brain cells and promote dementia](https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/)** — Score: 19
-  `science`
-- **[Unbricking a Fiio Echo Mini](https://anarc.at/blog/2026-12-26-fiio-unbrick/)** — Score: 18
-  `hardware` `linux`
-- **[Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks](https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z)** — Score: 17
-  `security`
-- **[The current president of MIT faked her cancer research](https://twitter.com/friknjoebravo77/status/2137209652924629044)** — Score: 15
+- **[OpenRouter for Uncensored Models](https://openuncensored.com)** — Score: 595
+  `ai`
+- **[What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)** — Score: 565
   `Another`
-- **[R12288 Coordinates to Die (From the Antikythera Journal)](https://coordinates.antikythera.org/)** — Score: 11
+- **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)** — Score: 473
+  `ai` `games`
+- **[Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)** — Score: 398
+  `ai` `security`
+- **[The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)** — Score: 333
+  `security`
+- **[Humane](https://www.yanirnulman.com/humane)** — Score: 315
+  `Another`
+- **[I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)** — Score: 307
+  `ai`
+- **[Times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)** — Score: 212
+  `Another`
+- **[Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)** — Score: 182
+  `career`
+- **[Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)** — Score: 143
+  `science`
+- **[Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)** — Score: 115
+  `ai` `csharp` `dotnet`
+- **[Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)** — Score: 97
+  `ai` `opensource` `security`
+- **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** — Score: 95
+  `ai` `performance`
+- **[Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)** — Score: 94
   `science` `hardware`
+- **[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)** — Score: 93
+  `ai` `opensource`
+- **[ReBIOS: Get legacy BIOS back on UEFI-only systems](https://github.com/ReBIOS-Project/ReBIOS)** — Score: 83
+  `hardware` `linux` `security`
+- **[ESPC386: An ESP32-Powered PC Emulator](https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/)** — Score: 75
+  `hardware` `robotics` `opensource`
+- **[What is "Glistening Summit"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)** — Score: 60
+  `security` `ai`
+- **[1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)** — Score: 53
+  `Another`
+- **[In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)** — Score: 41
+  `Another`
+- **[Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%](https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/)** — Score: 36
+  `Another`
+- **[PocketNT: Run Windows on ARM64 programs natively on Android](https://github.com/everettjf/PocketNT)** — Score: 33
+  `mobile` `architecture`
+- **[The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages](https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/)** — Score: 10
+  `opensource` `linux`
+- **[AI Company Thinks It Should Run the World [video]](https://www.youtube.com/watch?v=X0w_iz7OM_o)** — Score: 7
+  `ai`
+- **[Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)** — Score: 5
+  `ai` `tutorial`
 
 ## Dev.to
 
-- **[Over 400 comments fixed my AI audit record](https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7)** — Score: 61
-  `ai` `discuss` `security` `startup`
-- **[Nobody Writes Epitaphs Anymore](https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9)** — Score: 23
-  `discuss` `ai` `git` `programming`
-- **[I Built an AI Agent for Blender. Then the Phone Rang.](https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh)** — Score: 21
-  `blender` `ai` `mcp` `tutorial`
-- **[Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)](https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3)** — Score: 21
-  `buildinpublic` `fullstack` `react` `webdev`
-- **[My agent scored all 10 jobs, then submitted an empty list. The status said success.](https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7)** — Score: 15
-  `ai` `llm` `agents` `discuss`
-- **[One $120 approval, two refunds. Tracing the retry in Sentry](https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e)** — Score: 14
-  `devchallenge` `sentrychallenge` `typescript` `ai`
-- **[Trying to Get Hired While AI Writes the Code?](https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7)** — Score: 13
-  `codenewbie` `career` `ai` `beginners`
-- **[Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers](https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm)** — Score: 13
-  `googlecloud` `firebase` `ai` `antigravity`
-- **[My AI agent said it watched the page for ten minutes. It looked twice.](https://dev.to/arqamwd/my-ai-agent-said-it-watched-the-page-for-ten-minutes-it-looked-twice-2j04)** — Score: 12
-  `devchallenge` `sentrychallenge` `ai` `observability`
-- **[Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8)** — Score: 11
-  `ai` `agents` `softwareengineering` `productivity`
-- **[AsyncLocalStorage Explained: Request Context Without Drilling Props](https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4)** — Score: 7
-  `node` `javascript` `backend` `webdev`
-- **[From Cassette Tapes to AI](https://dev.to/headzoo/from-cassette-tapes-to-ai-b3g)** — Score: 7
-  `history` `ai` `webdev`
-- **[Your AI Agent's New Skill Could Be Malware](https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9)** — Score: 7
-  `ai` `security` `webdev` `programming`
-- **[AI made Internet more accessible](https://dev.to/gdg/ai-made-internet-more-accessible-5dcd)** — Score: 6
-  `webdev` `a11y` `agents` `webmcp`
-- **[My refund agent timed out twice. Would you show a “Try again” button?](https://dev.to/raju_dandigam/my-refund-agent-timed-out-twice-would-you-show-a-try-again-button-554b)** — Score: 5
-  `codenewbiestory` `codenewbie` `ai` `beginners`
-- **[“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome](https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7)** — Score: 5
-  `webdev` `javascript` `ux` `ai`
-- **[Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations](https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907)** — Score: 5
-  `webdev` `cybersecurity` `ai` `javascript`
-- **[NET 11 Gems](https://dev.to/karenpayneoregon/net-11-gems-2eng)** — Score: 3
-  `csharp` `dotnetcore`
-- **[Programming Systemic Stealth: Sandbox AI Architecture](https://dev.to/whitecubestudios/programming-systemic-stealth-sandbox-ai-architecture-1ehm)** — Score: 1
-  `gamedev` `ai` `csharp` `unity3d`
-- **[JavaScript `Array.fromAsync`: Collecting Paginated Streams Without a Manual Loop](https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf)** — Score: 1
-  `javascript` `webdev` `react` `programming`
-- **[My List of Structs Kept Handing Me Copies](https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj)** — Score: 0
+- **[Zero-GC gameplay loops in Unity 6 URP — how we measured 0 B over 1,302 cozy shop simulation steps](https://dev.to/yaotao3000/zero-gc-gameplay-loops-in-unity-6-urp-how-we-measured-0-b-over-1302-cozy-shop-simulation-steps-3n03)** — Score: 2
+  `unity3d` `csharp` `gamedev` `performance`
+- **[My sanctions screener found "Medstandart LLC" but missed "Limited Liability Company Medstandart"](https://dev.to/krunal_solanki_f19a805b67/my-sanctions-screener-found-medstandart-llc-but-missed-limited-liability-company-medstandart-4ej0)** — Score: 1
+  `opensource` `dotnet` `testing` `security`
+- **[I Sorted Ten Million Rows to Keep Ten](https://dev.to/ssukhpinder/i-sorted-ten-million-rows-to-keep-ten-36kp)** — Score: 0
   `csharp` `dotnet` `programming` `webdev`
-- **[I Parsed 218 KB of JSON to Read One Field](https://dev.to/ssukhpinder/i-parsed-218-kb-of-json-to-read-one-field-5b1e)** — Score: 0
-  `csharp` `dotnet` `programming` `webdev`
-- **[Section names helped my RAG search. Two releases later, they didn't.](https://dev.to/ahmed_manai/section-names-helped-my-rag-search-two-releases-later-they-didnt-g3g)** — Score: 0
-  `rag` `dotnet` `search` `testing`
-- **[The rate limiter that kept every test host alive](https://dev.to/eslamashraf/the-rate-limiter-that-kept-every-test-host-alive-32g8)** — Score: 0
-  `dotnet` `csharp` `aspnetcore` `performance`
-- **[محدِّد المعدل الذي أبقى كل مضيف اختبار على قيد الحياة](https://dev.to/eslamashraf/l-rate-limiter-lly-kn-bykhlwy-kl-test-host-ysh-1hpk)** — Score: 0
-  `dotnet` `csharp` `aspnetcore` `performance`
-- **[We let AI agents migrate our database. Here is how we checked their work](https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b)** — Score: 0
-  `dotnet` `ai` `postgres` `testing`
 - **[Your one-time coupon works ten times: fixing race conditions in EF Core](https://dev.to/matt_the_coder/your-one-time-coupon-works-ten-times-fixing-race-conditions-in-ef-core-4n97)** — Score: 0
   `security` `webdev` `dotnet` `csharp`
-- **[Prompt Injection in .NET AI Agents: How a Chatbot's Tool Call Can Become a BOLA Bypass](https://dev.to/adrianbailador/prompt-injection-in-net-ai-agents-how-a-chatbots-tool-call-can-become-a-bola-bypass-j7m)** — Score: 0
-  `dotnet` `csharp` `security` `ai`
-- **[Test What Your Legacy Code Does, Not What It Should Do](https://dev.to/aranadedoros/test-what-your-legacy-code-does-not-what-it-should-do-2df5)** — Score: 0
-  `dotnet` `csharp` `testing` `legacy`
-- **[Thermal Receipt Printing in VB.NET with ESC/POS Raw Commands](https://dev.to/solverteam_2bfcd15809a73c/thermal-receipt-printing-in-vbnet-with-escpos-raw-commands-27p3)** — Score: 0
-  `code` `dotnet` `software`
-- **[Flaky Playwright Tests in Azure DevOps: A Triage System That Saves Sprint Hours](https://dev.to/qacraftlab/flaky-playwright-tests-in-azure-devops-a-triage-system-that-saves-sprint-hours-9)** — Score: 0
-  `playwright` `csharp` `testing` `devops`
-- **[Everyone is building an app and nobody is using it. Here's what I'd do before writing code.](https://dev.to/manthanbhatt/everyone-is-building-an-app-and-nobody-is-using-it-heres-what-id-do-before-writing-code-1jci)** — Score: 0
-  `startup` `webdev` `ai` `productivity`
+- **[Marvel Universe — One Problem, Five Stacks, and What Changed With AI](https://dev.to/necmettincimen/marvel-universe-one-problem-five-stacks-and-what-changed-with-ai-3hbh)** — Score: 0
+  `ai` `dotnet` `angular` `vue`
+- **[We let AI agents migrate our database. Here is how we checked their work](https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b)** — Score: 0
+  `dotnet` `ai` `postgres` `testing`
+- **[Laravel Octane vs Laravel Rust vs ASP.NET Core: One Booking API on One CPU Core](https://dev.to/siva_codes/laravel-octane-vs-laravel-rust-vs-aspnet-core-one-booking-api-on-one-cpu-core-n64)** — Score: 0
+  `laravel` `php` `rust` `dotnet`
+- **[At-least-once is a promise the engine cannot keep alone](https://dev.to/eslamashraf/at-least-once-is-a-promise-the-engine-cannot-keep-alone-2adf)** — Score: 0
+  `dotnet` `csharp` `architecture` `programming`
+- **[لماذا رفض MemoryCache عنصرًا يتّسع له الحد الأقصى؟](https://dev.to/eslamashraf/lmdh-rfd-memorycache-nsran-ytws-lh-lhd-lqs-5142)** — Score: 0
+  `dotnet` `csharp` `performance` `dotnetcore`
+- **[MemoryCache refused an entry that fit](https://dev.to/eslamashraf/memorycache-refused-an-entry-that-fit-4pko)** — Score: 0
+  `dotnet` `csharp` `performance` `dotnetcore`
+- **[The 404 My OpenAPI Doc Forgot to Mention](https://dev.to/ssukhpinder/the-404-my-openapi-doc-forgot-to-mention-32l6)** — Score: 0
+  `aspnetcore` `dotnet` `csharp` `webdev`
+- **[I turned my phone into a Windows webcam: Camera2, Media Foundation and the OBS virtual camera without OBS](https://dev.to/oleg_che_e5f5713b4bf33876/i-turned-my-phone-into-a-windows-webcam-camera2-media-foundation-and-the-obs-virtual-camera-4574)** — Score: 0
+  `android` `csharp` `opensource` `showdev`
+- **[Teaching a Local 24B LLM to Play RimWorld on an RTX 3090: Sockets, Bugs, and Macro Control](https://dev.to/lancer0076/teaching-a-local-24b-llm-to-play-rimworld-on-an-rtx-3090-sockets-bugs-and-macro-control-nnm)** — Score: 0
+  `ai` `llm` `gamedev` `csharp`
+- **[Designing Typed Boundaries: Call Python engines in C#](https://dev.to/grantwatsondev/designing-typed-boundaries-call-python-engines-in-c-elg)** — Score: 0
+  `architecture` `csharp` `dotnet` `python`
 

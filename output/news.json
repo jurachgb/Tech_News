@@ -17180,5 +17180,503 @@
         ]
       }
     ]
+  },
+  {
+    "DataNoticia": "2026-12-29T16:54:47.8674506Z",
+    "NumeroArtigos": 43,
+    "Artigo": [
+      {
+        "Titulo": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "Url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "Fonte": "Hacker News",
+        "Score": 671,
+        "Data": "2026-12-29T16:54:47.589952Z",
+        "Tag": [
+          "ai",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "Url": "https://github.com/simeronAI/marlin",
+        "Fonte": "Hacker News",
+        "Score": 95,
+        "Data": "2026-12-29T16:54:47.6347987Z",
+        "Tag": [
+          "ai",
+          "performance"
+        ]
+      },
+      {
+        "Titulo": "Sony updates PlayStation privacy policy with AI rules users can\u0027t opt out of",
+        "Url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "Fonte": "Hacker News",
+        "Score": 473,
+        "Data": "2026-12-29T16:54:47.6243287Z",
+        "Tag": [
+          "ai",
+          "games"
+        ]
+      },
+      {
+        "Titulo": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+        "Url": "https://kantiai.com/",
+        "Fonte": "Hacker News",
+        "Score": 93,
+        "Data": "2026-12-29T16:54:47.6336601Z",
+        "Tag": [
+          "ai",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+        "Url": "https://github.com/constantterm/gln",
+        "Fonte": "Hacker News",
+        "Score": 143,
+        "Data": "2026-12-29T16:54:47.6226313Z",
+        "Tag": [
+          "science"
+        ]
+      },
+      {
+        "Titulo": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
+        "Url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
+        "Fonte": "Hacker News",
+        "Score": 36,
+        "Data": "2026-12-29T16:54:47.632196Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "I\u0027m starting to feel like I need a lawyer present when talking to Claude",
+        "Url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+        "Fonte": "Hacker News",
+        "Score": 307,
+        "Data": "2026-12-29T16:54:47.6244491Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Times the US military tried to shoot down the planet Venus",
+        "Url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+        "Fonte": "Hacker News",
+        "Score": 212,
+        "Data": "2026-12-29T16:54:47.6368938Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Taming Reward Seeking in Inkling 2 Small and Mini",
+        "Url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+        "Fonte": "Hacker News",
+        "Score": 115,
+        "Data": "2026-12-29T16:54:47.6366987Z",
+        "Tag": [
+          "ai",
+          "csharp",
+          "dotnet"
+        ]
+      },
+      {
+        "Titulo": "PocketNT: Run Windows on ARM64 programs natively on Android",
+        "Url": "https://github.com/everettjf/PocketNT",
+        "Fonte": "Hacker News",
+        "Score": 33,
+        "Data": "2026-12-29T16:54:47.6254426Z",
+        "Tag": [
+          "mobile",
+          "architecture"
+        ]
+      },
+      {
+        "Titulo": "Removing a fraud prevention test from Claude",
+        "Url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "Fonte": "Hacker News",
+        "Score": 998,
+        "Data": "2026-12-29T16:54:47.6413935Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+        "Url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+        "Fonte": "Hacker News",
+        "Score": 10,
+        "Data": "2026-12-29T16:54:47.639603Z",
+        "Tag": [
+          "opensource",
+          "linux"
+        ]
+      },
+      {
+        "Titulo": "OpenRouter for Uncensored Models",
+        "Url": "https://openuncensored.com",
+        "Fonte": "Hacker News",
+        "Score": 595,
+        "Data": "2026-12-29T16:54:47.6420339Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Anthropic removes Claude feature that silently scanned your devices",
+        "Url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "Fonte": "Hacker News",
+        "Score": 398,
+        "Data": "2026-12-29T16:54:47.6271889Z",
+        "Tag": [
+          "ai",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "Be careful, you cannot trust vibe coded projects even if they are open source",
+        "Url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+        "Fonte": "Hacker News",
+        "Score": 97,
+        "Data": "2026-12-29T16:54:47.6282379Z",
+        "Tag": [
+          "ai",
+          "opensource",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "What is \u0022Glistening Summit\u0022? Evidence of more fingerprinting inside Claude",
+        "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "Fonte": "Hacker News",
+        "Score": 60,
+        "Data": "2026-12-29T16:54:47.6347681Z",
+        "Tag": [
+          "security",
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "Building language models from scratch [video]",
+        "Url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+        "Fonte": "Hacker News",
+        "Score": 5,
+        "Data": "2026-12-29T16:54:47.6313991Z",
+        "Tag": [
+          "ai",
+          "tutorial"
+        ]
+      },
+      {
+        "Titulo": "In a first, top Asian automakers set to outsell Detroit\u0027s Big 3 in U.S.",
+        "Url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+        "Fonte": "Hacker News",
+        "Score": 41,
+        "Data": "2026-12-29T16:54:47.6413358Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "The Mind of a DeepSeek Engineer",
+        "Url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "Fonte": "Hacker News",
+        "Score": 819,
+        "Data": "2026-12-29T16:54:47.6417763Z",
+        "Tag": [
+          "ai",
+          "career"
+        ]
+      },
+      {
+        "Titulo": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+        "Url": "https://github.com/ReBIOS-Project/ReBIOS",
+        "Fonte": "Hacker News",
+        "Score": 83,
+        "Data": "2026-12-29T16:54:47.6961942Z",
+        "Tag": [
+          "hardware",
+          "linux",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "What will enter the public domain in 2027?",
+        "Url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "Fonte": "Hacker News",
+        "Score": 565,
+        "Data": "2026-12-29T16:54:47.639589Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "1700 rave tapes uploaded to the Internet Archive",
+        "Url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+        "Fonte": "Hacker News",
+        "Score": 53,
+        "Data": "2026-12-29T16:54:47.6429619Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Gratitude in the Time of Private Equity",
+        "Url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+        "Fonte": "Hacker News",
+        "Score": 182,
+        "Data": "2026-12-29T16:54:47.6368459Z",
+        "Tag": [
+          "career"
+        ]
+      },
+      {
+        "Titulo": "The recovery of the Morris Worm\u0027s original source code, after 38 years",
+        "Url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        "Fonte": "Hacker News",
+        "Score": 333,
+        "Data": "2026-12-29T16:54:47.6351179Z",
+        "Tag": [
+          "security"
+        ]
+      },
+      {
+        "Titulo": "Humane",
+        "Url": "https://www.yanirnulman.com/humane",
+        "Fonte": "Hacker News",
+        "Score": 315,
+        "Data": "2026-12-29T16:54:47.6504458Z",
+        "Tag": [
+          "Another"
+        ]
+      },
+      {
+        "Titulo": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+        "Url": "https://iamtechartist.com/medical-imaging/",
+        "Fonte": "Hacker News",
+        "Score": 94,
+        "Data": "2026-12-29T16:54:47.6371215Z",
+        "Tag": [
+          "science",
+          "hardware"
+        ]
+      },
+      {
+        "Titulo": "Time to DeClaude",
+        "Url": "https://de-claude.net/",
+        "Fonte": "Hacker News",
+        "Score": 1967,
+        "Data": "2026-12-29T16:54:47.6333914Z",
+        "Tag": [
+          "ai",
+          "csharp"
+        ]
+      },
+      {
+        "Titulo": "ESPC386: An ESP32-Powered PC Emulator",
+        "Url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+        "Fonte": "Hacker News",
+        "Score": 75,
+        "Data": "2026-12-29T16:54:47.6339736Z",
+        "Tag": [
+          "hardware",
+          "robotics",
+          "opensource"
+        ]
+      },
+      {
+        "Titulo": "AI Company Thinks It Should Run the World [video]",
+        "Url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+        "Fonte": "Hacker News",
+        "Score": 7,
+        "Data": "2026-12-29T16:54:47.6322926Z",
+        "Tag": [
+          "ai"
+        ]
+      },
+      {
+        "Titulo": "I Sorted Ten Million Rows to Keep Ten",
+        "Url": "https://dev.to/ssukhpinder/i-sorted-ten-million-rows-to-keep-ten-36kp",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5244065Z",
+        "Tag": [
+          "csharp",
+          "dotnet",
+          "programming",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Your one-time coupon works ten times: fixing race conditions in EF Core",
+        "Url": "https://dev.to/matt_the_coder/your-one-time-coupon-works-ten-times-fixing-race-conditions-in-ef-core-4n97",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5245811Z",
+        "Tag": [
+          "security",
+          "webdev",
+          "dotnet",
+          "csharp"
+        ]
+      },
+      {
+        "Titulo": "Marvel Universe \u2014 One Problem, Five Stacks, and What Changed With AI",
+        "Url": "https://dev.to/necmettincimen/marvel-universe-one-problem-five-stacks-and-what-changed-with-ai-3hbh",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5245872Z",
+        "Tag": [
+          "ai",
+          "dotnet",
+          "angular",
+          "vue"
+        ]
+      },
+      {
+        "Titulo": "My sanctions screener found \u0022Medstandart LLC\u0022 but missed \u0022Limited Liability Company Medstandart\u0022",
+        "Url": "https://dev.to/krunal_solanki_f19a805b67/my-sanctions-screener-found-medstandart-llc-but-missed-limited-liability-company-medstandart-4ej0",
+        "Fonte": "Dev.to",
+        "Score": 1,
+        "Data": "2026-12-29T16:54:47.5245961Z",
+        "Tag": [
+          "opensource",
+          "dotnet",
+          "testing",
+          "security"
+        ]
+      },
+      {
+        "Titulo": "We let AI agents migrate our database. Here is how we checked their work",
+        "Url": "https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5246209Z",
+        "Tag": [
+          "dotnet",
+          "ai",
+          "postgres",
+          "testing"
+        ]
+      },
+      {
+        "Titulo": "Laravel Octane vs Laravel Rust vs ASP.NET Core: One Booking API on One CPU Core",
+        "Url": "https://dev.to/siva_codes/laravel-octane-vs-laravel-rust-vs-aspnet-core-one-booking-api-on-one-cpu-core-n64",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5246257Z",
+        "Tag": [
+          "laravel",
+          "php",
+          "rust",
+          "dotnet"
+        ]
+      },
+      {
+        "Titulo": "At-least-once is a promise the engine cannot keep alone",
+        "Url": "https://dev.to/eslamashraf/at-least-once-is-a-promise-the-engine-cannot-keep-alone-2adf",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5246384Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "architecture",
+          "programming"
+        ]
+      },
+      {
+        "Titulo": "\u0644\u0645\u0627\u0630\u0627 \u0631\u0641\u0636 MemoryCache \u0639\u0646\u0635\u0631\u064B\u0627 \u064A\u062A\u0651\u0633\u0639 \u0644\u0647 \u0627\u0644\u062D\u062F \u0627\u0644\u0623\u0642\u0635\u0649\u061F",
+        "Url": "https://dev.to/eslamashraf/lmdh-rfd-memorycache-nsran-ytws-lh-lhd-lqs-5142",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5246432Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "performance",
+          "dotnetcore"
+        ]
+      },
+      {
+        "Titulo": "MemoryCache refused an entry that fit",
+        "Url": "https://dev.to/eslamashraf/memorycache-refused-an-entry-that-fit-4pko",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5246477Z",
+        "Tag": [
+          "dotnet",
+          "csharp",
+          "performance",
+          "dotnetcore"
+        ]
+      },
+      {
+        "Titulo": "The 404 My OpenAPI Doc Forgot to Mention",
+        "Url": "https://dev.to/ssukhpinder/the-404-my-openapi-doc-forgot-to-mention-32l6",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.5246518Z",
+        "Tag": [
+          "aspnetcore",
+          "dotnet",
+          "csharp",
+          "webdev"
+        ]
+      },
+      {
+        "Titulo": "Zero-GC gameplay loops in Unity 6 URP \u2014 how we measured 0 B over 1,302 cozy shop simulation steps",
+        "Url": "https://dev.to/yaotao3000/zero-gc-gameplay-loops-in-unity-6-urp-how-we-measured-0-b-over-1302-cozy-shop-simulation-steps-3n03",
+        "Fonte": "Dev.to",
+        "Score": 2,
+        "Data": "2026-12-29T16:54:47.7421275Z",
+        "Tag": [
+          "unity3d",
+          "csharp",
+          "gamedev",
+          "performance"
+        ]
+      },
+      {
+        "Titulo": "I turned my phone into a Windows webcam: Camera2, Media Foundation and the OBS virtual camera without OBS",
+        "Url": "https://dev.to/oleg_che_e5f5713b4bf33876/i-turned-my-phone-into-a-windows-webcam-camera2-media-foundation-and-the-obs-virtual-camera-4574",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.7421335Z",
+        "Tag": [
+          "android",
+          "csharp",
+          "opensource",
+          "showdev"
+        ]
+      },
+      {
+        "Titulo": "Teaching a Local 24B LLM to Play RimWorld on an RTX 3090: Sockets, Bugs, and Macro Control",
+        "Url": "https://dev.to/lancer0076/teaching-a-local-24b-llm-to-play-rimworld-on-an-rtx-3090-sockets-bugs-and-macro-control-nnm",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.7421381Z",
+        "Tag": [
+          "ai",
+          "llm",
+          "gamedev",
+          "csharp"
+        ]
+      },
+      {
+        "Titulo": "Designing Typed Boundaries: Call Python engines in C#",
+        "Url": "https://dev.to/grantwatsondev/designing-typed-boundaries-call-python-engines-in-c-elg",
+        "Fonte": "Dev.to",
+        "Score": 0,
+        "Data": "2026-12-29T16:54:47.7421424Z",
+        "Tag": [
+          "architecture",
+          "csharp",
+          "dotnet",
+          "python"
+        ]
+      }
+    ]
   }
 ]
